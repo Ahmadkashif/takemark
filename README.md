@@ -2,11 +2,11 @@
 
 Remote audiobook direction: the director's take marks stay pinned to the narrator's words.
 
-P17 of the voice AI study track: **Turn-taking Over the Network**. Private repo.
+P17 of a 20-build voice AI portfolio: **Turn-taking Over the Network**. Written with Claude Code; `CLAUDE.md` holds the rules the agent follows.
 
 **Customer:** Publishers' in-house audiobook directors and production houses.
 
-**Their pain:** "The director in New York marks retakes on a PDF while the narrator records in LA."
+**The problem, in their words** (paraphrased from research notes): "The director in New York marks retakes on a PDF while the narrator records in LA."
 
 **Status:** Not started.
 
@@ -19,7 +19,7 @@ From this folder, once it is built:
 ./vl -m pytest p17_turntaking -q
 ```
 
-`./vl` runs the shared voicelab environment on 8 of the 16 cores at low priority.
+`./vl` runs the shared environment of the study-track workspace on 8 of the 16 cores at low priority. Outside that workspace, use any Python 3.12 environment with numpy, scipy, torch (CPU) and the packages in `requirements-extra.txt`.
 
 ## Read more
 
@@ -27,3 +27,7 @@ From this folder, once it is built:
 - `docs/SPEC.md`: the full project spec from the roadmap.
 - Deck: `../../study-track/tours/p17.html`
 - `CLAUDE.md`: the rules the building agent follows.
+
+## Licence
+
+Code and docs: MIT (see `LICENSE`). Third-party data and anything derived from it keep their own licences, listed in `NOTICE.md`.

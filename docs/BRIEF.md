@@ -1,14 +1,14 @@
 # Customer brief: P17 Turn-taking Over the Network (Takemark)
 
-From `learning/research_notes/project-customer-briefs.md`, written 22 Dec 2026 around the user's pick. Page: https://claude.ai/artifact/QxpTtjo35z6ZncwyL9KsLu
+Written 22 Dec 2026. The customer problem was picked from a research vault of real-world problems; this brief aims the build at it.
 
 **Scope:** Small add-on
 
 **Customer:** Publishers' in-house audiobook directors and production houses
 
-**Their pain:** "The director in New York marks retakes on a PDF while the narrator records in LA."
+**The problem, as the customer would put it** (a paraphrase from research notes, not a quote from a real person): "The director in New York marks retakes on a PDF while the narrator records in LA."
 
-**Evidence:** Sourced industry · fit inferred. Vault entry `niches/recording-studios/frontlist-narration-casting/buy.md` in `~/Desktop/code/problem-discovery-index/problem-index/`.
+**Evidence:** Sourced industry · fit inferred. Research vault entry `niches/recording-studios/frontlist-narration-casting/buy.md`.
 
 ## What changes in the build
 
@@ -29,7 +29,7 @@ Alignment error (ms) between a mark and its audio at 0, 2 and 5% loss and at 150
 
 > Audio quality was already solved for these teams; the hard part is keeping a click in New York pinned to a word recorded in LA when the network wobbles.
 
-## Before saying it in public
+## Limits and guardrails
 
 - The vault says the audio is solved and the pain is everything around it. Linking that to WebRTC sync is my inference.
 - The vault gives no figure for the hours lost.
