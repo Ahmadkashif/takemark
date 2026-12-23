@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 from functools import lru_cache
 from pathlib import Path
 
@@ -98,11 +99,24 @@ class AudioModel(nn.Module):
         return self.eval()
 
 
-def low_states(model: AudioModel, clips: Clips, name: str, batch: int = 16) -> np.ndarray:
+class Rows:
+    """Reads chosen rows from a big .npy file. A memory map would do the same, and count 1.5 GB as ours."""
+
+    def __init__(self, path: Path) -> None:
+        shape = np.load(path, mmap_mode="r")
+        self.shape, self.dtype, self.offset, self.file = shape.shape, shape.dtype, shape.offset, open(path, "rb")
+        self.size = int(np.prod(self.shape[1:])) * self.dtype.itemsize
+
+    def __getitem__(self, rows) -> np.ndarray:
+        raw = b"".join(os.pread(self.file.fileno(), self.size, self.offset + int(i) * self.size) for i in rows)
+        return np.frombuffer(raw, dtype=self.dtype).reshape(len(rows), *self.shape[1:])
+
+
+def low_states(model: AudioModel, clips: Clips, name: str, batch: int = 16) -> Rows:
     """The frozen layers' output for every clip, worked out once and kept on disk as half floats."""
     path = STORE_DIR / "states" / f"{name}.npy"
     note = path.with_suffix(".json")
-    stamp = {"clips": len(clips), "sound": hashlib.sha256(clips.sound.tobytes()).hexdigest()[:16]}
+    stamp = {"clips": len(clips), "sound": hashlib.sha256(clips.sound).hexdigest()[:16]}
     if not note.exists() or json.loads(note.read_text()) != stamp:
         path.parent.mkdir(parents=True, exist_ok=True)
         out = np.lib.format.open_memmap(path, mode="w+", dtype=np.float16, shape=(len(clips), STATES, WIDTH))
@@ -112,4 +126,4 @@ def low_states(model: AudioModel, clips: Clips, name: str, batch: int = 16) -> n
                 out[i:i + len(part)] = model.low(mel(part)).numpy().astype(np.float16)
         out.flush()
         note.write_text(json.dumps(stamp))              # written last: a run that was cut short starts again
-    return np.load(path, mmap_mode="r")
+    return Rows(path)

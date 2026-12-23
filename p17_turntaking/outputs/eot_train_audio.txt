@@ -1,0 +1,8 @@
+4484 clips to learn from, 483 held back, starting at epoch 1
+epoch 1: loss 0.370, held back 0.223, right 91.1%, 491 s
+epoch 2: loss 0.188, held back 0.247, right 89.6%, 843 s
+time is up; run it again to go on
+judge                               clips   right      95% interval   cut in   missed
+held back                             483   91.1%     88.4% to 93.6%    9.0%     8.8%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 14:36.34
+	Maximum resident set size (kbytes): 3995004

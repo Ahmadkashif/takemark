@@ -5,7 +5,7 @@ import pytest
 
 from p16_agent.stages import SpeechEvent
 from p17_turntaking.line import HoldLine
-from p17_turntaking.turns.ears import HoldEars, is_backchannel
+from p17_turntaking.turns.ears import LONG_SPEECH_S, HoldEars, is_backchannel
 
 FRAME = bytes(640)
 
@@ -41,12 +41,12 @@ def play(events, text="", talking=True, frames=80, think_frames=5):
 HUM = [(10, "start", 0.1), (25, "pause", 0.3)]
 
 
-@pytest.mark.parametrize("text", ["Mm-hmm.", "Okay.", "Yeah, right.", "Uh-huh", "", "[BLANK_AUDIO]", "(coughs)"])
+@pytest.mark.parametrize("text", ["Mm-hmm.", "Okay.", "Yeah, right.", "Uh-huh", "", "[BLANK_AUDIO]", "(coughs)", "mmmhum", "in Mamham", "and memhums"])
 def test_listening_words_are_not_interruptions(text):
     assert is_backchannel(text)
 
 
-@pytest.mark.parametrize("text", ["Wait.", "Stop", "No.", "Okay, but wait", "Yeah, no"])
+@pytest.mark.parametrize("text", ["Wait.", "Stop", "No.", "Okay, but wait", "Yeah, no", "Mm-hmm, no", "Mm-hmm, wait"])
 def test_words_that_take_the_floor(text):
     assert not is_backchannel(text)
 
@@ -65,7 +65,7 @@ def test_a_short_wait_is_passed_on_with_its_end():
 def test_long_speech_is_an_interruption_before_it_ends():
     seen, _, ears = play([(10, "start", 0.1)])
     assert [k for _, k in seen] == ["held", "start"] and ears.log[0]["why"] == "long"
-    assert seen[1][0] * 0.02 == pytest.approx(0.1 + 0.6, abs=0.03)
+    assert seen[1][0] * 0.02 == pytest.approx(0.1 + LONG_SPEECH_S + 0.2, abs=0.03)
 
 
 def test_speaking_again_before_the_verdict_takes_the_floor():
@@ -87,3 +87,89 @@ def test_a_held_line_keeps_its_place():
         line.resume()
         assert line.take(0.0) != FRAME
     asyncio.run(run())
+
+
+def mind(score, events):
+    from p17_turntaking.turns.mind import MindEars
+
+    class Detector:
+        n = 0
+
+        def push(self, audio):
+            self.n += 1
+            return [(kind, at) for n, kind, at in events if n == self.n]
+    ears = MindEars(lambda sound: score, fallback_ms=1200, detector="ours")
+    ears.detector = Detector()
+    return ears, [(n, e.kind) for n in range(1, 100) for e in ears.push(FRAME)]
+
+
+TALK = [(5, "speech_start", 0.06), (30, "speech_end", 0.4)]
+
+
+def test_a_yes_ends_the_turn_in_the_same_frame():
+    ears, seen = mind(1.0, TALK)
+    assert seen == [(5, "start"), (30, "pause"), (30, "end")] and len(ears.asked) == 1
+
+
+def test_a_no_waits_for_the_fallback_timer():
+    ears, seen = mind(-1.0, TALK)
+    assert seen[:2] == [(5, "start"), (30, "pause")]
+    assert seen[2][1] == "end" and seen[2][0] == pytest.approx((0.4 + 1.2) / 0.02, abs=1)
+
+
+def test_a_no_is_forgotten_when_they_go_on():
+    _, seen = mind(-1.0, [*TALK, (50, "speech_start", 0.98)])
+    assert (50, "start") in seen and not any(kind == "end" for _, kind in seen)
+
+
+def test_the_30_sentences_each_have_one_pause_and_no_real_number():
+    from p17_turntaking.run_turns import PAUSE_SENTENCES
+
+    assert len(set(PAUSE_SENTENCES)) == 30 and all(s.count("|") == 1 for s in PAUSE_SENTENCES)
+    assert all("zero one" in s for s in PAUSE_SENTENCES if "five five five" in s)
+
+
+def test_pages_are_served_on_this_machine_only_and_a_click_comes_back():
+    import json
+
+    from websockets.asyncio.client import connect
+    from websockets.exceptions import InvalidStatus
+
+    from p17_turntaking.web.server import Tabs
+
+    async def go():
+        tabs, clicks = Tabs(), []
+        tabs.on_click = clicks.append
+        server = await tabs.serve(8719)
+        assert [s.getsockname()[0] for s in server.sockets] == ["127.0.0.1"]
+        reader, writer = await asyncio.open_connection("127.0.0.1", 8719)
+        writer.write(b"GET /director HTTP/1.1\r\nHost: 127.0.0.1:8719\r\n\r\n")
+        head = (await reader.readline()).decode()
+        writer.close()
+        tabs.tell("scene", net="clean", title="")
+        async with connect("ws://127.0.0.1:8719/ws/director", origin="http://127.0.0.1:8719", proxy=None) as tab:
+            first = json.loads(await tab.recv())
+            await tab.send(json.dumps({"kind": "click", "rtp": 960}))
+            await asyncio.sleep(0.05)
+        with pytest.raises(InvalidStatus):              # another site's page can't listen in
+            await connect("ws://127.0.0.1:8719/ws/director", origin="http://example.com", proxy=None)
+        server.close()
+        return head, first["kind"], clicks
+    head, kind, clicks = asyncio.run(go())
+    assert "200" in head and kind == "scene" and clicks == [960.0]
+
+
+def test_the_tabs_never_open_a_microphone_or_their_own_webrtc():
+    from p17_turntaking.web.server import HERE
+
+    code = "".join(p.read_text() for p in [*HERE.glob("*.html"), *HERE.glob("*.js")])
+    assert not any(word in code for word in ("getUserMedia", "mediaDevices", "RTCPeerConnection", "https://"))
+
+
+def test_the_voice_heard_in_tuning_is_in_no_headline_row():
+    from p17_turntaking.run_turns import TUNED_VOICE, overlap_table
+
+    row = lambda kind, voice, stops: {"id": f"{kind}-Uh-huh.-{voice}", "kind": kind, "voice": voice, "vad_stops": True, "stops": stops, "quiet_after_s": 0.1, "holds": []}
+    text = overlap_table([row("hum", TUNED_VOICE, True), row("hum", "af_bella", False), row("floor", "af_bella", True), row("floor", TUNED_VOICE, True)]).splitlines()
+    assert text[1].split()[:4] == ["hum", "1", "1", "0"]
+    assert any(line.startswith("hum, voice used in tuning") and line.split()[-4:-1] == ["1", "1", "1"] for line in text)

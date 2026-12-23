@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Takemark: director</title><link rel="stylesheet" href="/style.css">
+<header><div><h1>Director</h1><p id="title" class="muted">You hear the narrator over the network. Click when you want a word again.</p></div><div id="net">not connected</div></header>
+<p><button id="go">Begin</button> <button id="mark" disabled>Mark this moment (M)</button></p>
+<div id="words"></div><p id="last" class="muted"></p><div id="log"></div>
+<script src="/common.js"></script>
+<script>
+let audio = null, next = 0, playing = [], words = [];
+// The peer's sound, played a little later here. Each piece keeps its RTP time, so a click can name it.
+function onSound(buffer) {
+  if (!audio) return;
+  const [rtp, rate, filled] = new Uint32Array(buffer.slice(0, 12)), pcm = new Int16Array(buffer.slice(12)), b = audio.createBuffer(1, pcm.length, rate), out = b.getChannelData(0);
+  for (let i = 0; i < pcm.length; i++) out[i] = pcm[i] / 32768;
+  if (next < audio.currentTime + 0.01) next = audio.currentTime + 0.06;
+  const s = audio.createBufferSource(); s.buffer = b; s.connect(audio.destination); s.start(next);
+  playing.push({ rtp, from: next, length: b.duration }); next += b.duration; if (playing.length > 200) playing.shift();
+}
+function heardNow() {
+  const now = audio.currentTime - (audio.outputLatency || 0), p = [...playing].reverse().find((q) => q.from <= now);
+  return p ? p.rtp + Math.min(now - p.from, p.length) * 48000 : null;
+}
+$("go").onclick = () => { audio = new AudioContext({ latencyHint: "interactive" }); socket.send(JSON.stringify({ kind: "begin" })); $("go").disabled = true; };
+const click = () => { const rtp = audio && heardNow(); if (rtp !== null && !$("mark").disabled) socket.send(JSON.stringify({ kind: "click", rtp })); };
+$("mark").onclick = click; addEventListener("keydown", (e) => { if (e.key.toLowerCase() === "m" && !e.repeat) click(); });
+handlers.take = (e) => { words = e.words; $("words").replaceChildren(...words.flatMap((w) => { const s = document.createElement("span"); s.textContent = w.text.toLowerCase(); return [s, " "]; })); $("mark").disabled = false; };
+handlers.heard = (e) => { const s = $("words").querySelectorAll("span"); words.forEach((w, i) => { if (w.start_s <= e.s) s[i].classList.add("heard"); }); };
+handlers.mark = (e) => { const s = $("words").querySelectorAll("span"); if (s[e.index]) s[e.index].classList.add("marked"); $("last").textContent = `Retake from "${e.word.toLowerCase()}". It landed ${Math.abs(e.error_ms["audio time"])} ms from the word's start.`; };
+handlers.done = () => { $("mark").disabled = true; };
+connect("director", onSound);
+</script></html>

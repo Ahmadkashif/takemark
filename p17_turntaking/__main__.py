@@ -7,9 +7,13 @@ import importlib
 from p17_turntaking.fetch import GROUPS
 from p17_turntaking.marks import REPEATS
 from p17_turntaking.net.jitter import BUFFER_MS
+from p17_turntaking.net.links import LINKS
 from p17_turntaking.net.relay import CONDITIONS
+from p17_turntaking.run_agent import EARS, FEW_CONDITIONS
 from p17_turntaking.run_marks import FAULTS, TOGETHER
 from p17_turntaking.run_transport import KINDS
+from p17_turntaking.run_turns import ARMS
+from p17_turntaking.turns.mind import FALLBACK_MS
 
 
 def add_network(sub) -> None:
@@ -47,6 +51,29 @@ def add_network(sub) -> None:
 
 
 def add_turns(sub) -> None:
+    p = sub.add_parser("demo", help="two tabs, one story")
+    p.add_argument("--take", default="dev01", help="dev01 to dev04; the test takes stay unseen")
+    p.add_argument("--condition", nargs="+", choices=CONDITIONS, metavar="NAME", default=["clean", "loss 5%, jitter, RTT"])
+    p.add_argument("--port", type=int, default=8717)
+    p.add_argument("--threads", type=int, default=4, help="for Whisper")
+    p.add_argument("--stay-s", type=float, default=30, help="how long the tabs stay alive after the story")
+    p.add_argument("--no-browser", action="store_true", help="tell the story in the terminal only")
+    p = sub.add_parser("plots", help="draw the deck's figures from saved results")
+    p.add_argument("--name", default="main", help="which of our models")
+    p = sub.add_parser("agent", help="P16's whole agent, across a network")
+    p.add_argument("--kind", nargs="+", choices=tuple(LINKS), default=list(LINKS))
+    p.add_argument("--condition", nargs="+", choices=CONDITIONS, metavar="NAME", default=list(FEW_CONDITIONS))
+    p.add_argument("--ears", nargs="+", choices=EARS, default=["hold"])
+    p.add_argument("--calls", type=int, default=4)
+    p.add_argument("--seed", type=int, default=1)
+    p.add_argument("--name", default="main", help="which of our audio models")
+    p.add_argument("--show", action="store_true")
+    p = sub.add_parser("turns", help="does it cut people off, and does a hum stop it?")
+    p.add_argument("--set", choices=("pauses", "backchannel"), default="pauses")
+    p.add_argument("--arm", nargs="+", choices=ARMS, default=list(ARMS))
+    p.add_argument("--fallback-ms", type=int, default=FALLBACK_MS, help="how long to wait after the judge says no")
+    p.add_argument("--threads", type=int, default=4, help="for Whisper")
+    p.add_argument("--name", default="main", help="which of our audio models")
     eot = sub.add_parser("eot", help="is the speaker finished? Data, training and tests").add_subparsers(dest="step", required=True)
     p = eot.add_parser("clips", help="take the clips out of the downloads")
     p.add_argument("--keep", action="store_true", help="don't delete the downloads afterwards")
@@ -56,6 +83,22 @@ def add_turns(sub) -> None:
     p.add_argument("--minutes", type=float, default=18)
     p.add_argument("--threads", type=int, default=6)
     p.add_argument("--languages", nargs="+", choices=("en", "es"), default=["en", "es"])
+    p.add_argument("--name", default="main")
+    p.add_argument("--states-only", action="store_true", help="only work out the frozen layers' output, which one thread can do")
+    p = eot.add_parser("words", help="write down the English clips with Whisper, for the text model")
+    p.add_argument("--splits", nargs="+", choices=("train", "test", "pauses"), default=["train", "test", "pauses"])
+    p.add_argument("--threads", type=int, default=1)
+    p = eot.add_parser("train-text", help="train the text model")
+    p.add_argument("--epochs", type=int, default=4)
+    p.add_argument("--minutes", type=float, default=18)
+    p.add_argument("--threads", type=int, default=6)
+    p.add_argument("--name", default="main")
+    p = eot.add_parser("fuse", help="join sound, words and pitch, then test every judge")
+    p.add_argument("--threads", type=int, default=1)
+    p.add_argument("--name", default="main")
+    p = eot.add_parser("export", help="the audio model as int8 ONNX, checked and timed")
+    p.add_argument("--threads", type=int, nargs="+", default=[1, 4])
+    p.add_argument("--count", type=int, default=200, help="clips to time")
     p.add_argument("--name", default="main")
 
 
@@ -67,8 +110,8 @@ def build_parser() -> argparse.ArgumentParser:
     return parser
 
 
-HOMES = {"fetch": "fetch", "align": "run_align", "marks": "run_marks", "channel": "run_channel", "transport": "run_transport"}
-STEPS = {"clips": "data", "anchor": "evaluate", "train-audio": "train_audio"}
+HOMES = {"fetch": "fetch", "align": "run_align", "marks": "run_marks", "channel": "run_channel", "transport": "run_transport", "turns": "run_turns", "agent": "run_agent", "demo": "demo", "plots": "plots"}
+STEPS = {"clips": "data", "anchor": "evaluate", "train-audio": "train_audio", "words": "train_text", "train-text": "train_text", "fuse": "fusion", "export": "export"}
 
 
 def main() -> None:

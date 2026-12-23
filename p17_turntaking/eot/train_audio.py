@@ -23,9 +23,13 @@ def predict(model: AudioModel, states: np.ndarray, rows: np.ndarray, batch: int 
 # [S24] The epoch that does best on clips held back from training is the one that is kept.
 def run_train_audio(args) -> None:
     torch.set_num_threads(args.threads)
-    clips = load("train").keep(lambda f: f["language"] in args.languages)
+    clips = load("train", args.languages[0] if len(args.languages) == 1 else None)
     model = AudioModel()
     states = low_states(model, clips, "train-" + "-".join(sorted(args.languages)))
+    if args.states_only:
+        print(f"saved the frozen layers' output for {len(clips)} clips")
+        return
+    clips.sound = np.zeros(0, dtype=np.int16)           # 1 GB that is not needed any more
     done = np.array([f["done"] for f in clips.facts], dtype=np.float32)
     held = np.array([is_held_back(f) for f in clips.facts])
     train_rows, held_rows = np.flatnonzero(~held), np.flatnonzero(held)

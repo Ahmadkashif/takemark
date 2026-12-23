@@ -98,13 +98,26 @@ def load_file(path: Path) -> Clips:
 
 
 def load(split: str, language: str | None = None) -> Clips:
-    """`train`, `test` or `pauses`."""
-    parts = [load_file(p) for p in sorted(CLIP_DIR.glob(f"{split}-?.npz"))]
-    if not parts:
+    """`train`, `test` or `pauses`. Each file is copied into its place and let go, so memory holds the sound about once."""
+    paths = sorted(CLIP_DIR.glob(f"{split}-?.npz"))
+    if not paths:
         raise SystemExit(f"no {split} clips yet: run `fetch`, then `eot clips`")
-    shift = np.cumsum([0, *(len(p.sound) for p in parts[:-1])])
-    every = Clips(np.concatenate([p.sound for p in parts]), np.concatenate([p.ends + s for p, s in zip(parts, shift)]), [f for p in parts for f in p.facts])
-    return every.keep(lambda f: f["language"] == language) if language else every
+    tables = []
+    for path in paths:
+        with np.load(path) as f:
+            facts, ends = json.loads(f["facts"].tobytes()), f["ends"]
+        tables.append((path, facts, ends, [i for i, x in enumerate(facts) if language in (None, x["language"])]))
+    lengths = [np.diff(ends, prepend=0)[rows] for _, _, ends, rows in tables]
+    out = Clips(np.zeros(int(sum(n.sum() for n in lengths)), dtype=np.int16), np.cumsum(np.concatenate(lengths)).astype(np.int64), [facts[i] for _, facts, _, rows in tables for i in rows])
+    at = 0
+    for path, _, ends, rows in tables:
+        with np.load(path) as f:
+            sound = f["sound"]
+        for i in rows:
+            part = sound[ends[i - 1] if i else 0:ends[i]]
+            out.sound[at:at + len(part)] = part
+            at += len(part)
+    return out
 
 
 def run_clips(args) -> None:

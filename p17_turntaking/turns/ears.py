@@ -2,7 +2,7 @@
 
 What it is: ears for P16's agent. When someone speaks over the agent, the
 sound is held at once, but the agent is not told yet. If the speech goes on
-past 0.6 s it is an interruption. If it ends sooner, the words decide.
+past 0.9 s it is an interruption. If it ends sooner, the words decide.
 Why it exists in a voice agent: people hum and say "okay" while they listen.
 An agent that stops each time never finishes a sentence. The price is a short
 gap in the agent's voice, and that gap is measured.
@@ -14,18 +14,22 @@ import re
 from typing import Awaitable, Callable
 
 from p16_agent import FRAME_MS
-from p16_agent.ears import TurnEars
+from p16_agent.ears import PAUSE_MS, TurnEars
 from p16_agent.stages import SpeechEvent
 
-LONG_SPEECH_S = 0.6                     # nobody hums for longer than this
+LONG_SPEECH_S = 0.9                     # a hum can last 0.7 s. The first setting, 0.6, stopped the agent for one
 KEEP_FRAMES = 15                        # 300 ms from before the detector fired
 DECIDE_LIMIT_S = 1.5                    # with no verdict by then, let the caller have the floor
-LISTENING_WORDS = {"mm", "mmm", "hmm", "hm", "mhm", "mhmm", "uh", "huh", "uhhuh", "um", "ah", "oh", "okay", "ok", "yeah", "yep", "yes", "right", "sure", "alright"}
+LISTENING_WORDS = {"mm", "mmm", "hmm", "hm", "mhm", "mhmm", "uh", "huh", "uhhuh", "um", "ah", "oh", "okay", "ok", "yeah", "yep", "yes", "right", "write", "sure", "alright"}
+FLOOR_WORDS = {"wait", "stop", "no", "hold", "sorry", "cut", "again", "but", "what"}
+HUMMED = re.compile(r"m[\W_]*p?h", re.I)        # Whisper has no good spelling for a hum: "mmmhum", "Mamham", "memhums"
 
 
 # [S20] Only listening words, or no words at all, let the agent go on.
 def is_backchannel(text: str) -> bool:
     words = re.findall(r"[a-z]+", re.sub(r"\[.*?\]|\(.*?\)|\*.*?\*", " ", text.lower()).replace("'", ""))
+    if HUMMED.search(text) and not FLOOR_WORDS & set(words):
+        return True
     return all(word in LISTENING_WORDS for word in words)
 
 
@@ -67,7 +71,8 @@ class HoldEars:
 
     def _decide(self) -> list[SpeechEvent]:
         if self.verdict is None:
-            return self._interrupted("long") if self.now_s - self.start.at_s > self.long_s else []
+            # a pause is only sure PAUSE_MS after the speech ended, so that much is not speech
+            return self._interrupted("long") if self.now_s - self.start.at_s > self.long_s + PAUSE_MS / 1000 else []
         if self.verdict.done():
             text = self.verdict.result()
             return self._go_on(text) if is_backchannel(text) else self._interrupted(text)

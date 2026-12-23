@@ -42,3 +42,62 @@ def test_sound_is_right_aligned():
     short = mel([tone])[0]
     assert short.shape == (80, 800)
     assert short[:, 710:790].mean() > short[:, :600].mean()
+
+
+@pytest.mark.parametrize("move, sign", [(-6, -1), (6, 1)])
+def test_pitch_slope_has_the_right_sign_and_size(move, sign):
+    from p17_turntaking.eot.fusion import pitch_facts
+
+    t = np.arange(16000) / 16000
+    f0 = 150 * 2 ** (move * t / 12)
+    slope, _, none = pitch_facts(np.sin(2 * np.pi * np.cumsum(f0) / 16000))
+    assert none == 0 and np.sign(slope) == sign and abs(slope - move) < 1.5
+
+
+def test_silence_has_no_pitch():
+    from p17_turntaking.eot.fusion import pitch_facts
+
+    assert pitch_facts(np.zeros(16000)) == (0.0, 0.0, 1.0)
+
+
+def test_fusion_learns_which_judge_to_trust():
+    from p17_turntaking.eot.fusion import fit, score
+
+    rng = np.random.default_rng(0)
+    done = rng.random(600) < 0.5
+    x = np.column_stack([rng.normal(size=600) + 3 * done, rng.normal(size=600)])
+    both = fit(x, done.astype(float), (0, 1))
+    assert both["weights"][0] > 5 * abs(both["weights"][1])
+    assert ((score(both, x) > 0) == done).mean() > 0.9
+
+
+def test_choosing_on_one_half_and_scoring_on_the_other():
+    from p17_turntaking.eot.evaluate import best_pair
+
+    rng = np.random.default_rng(1)
+    facts = [{"done": bool(k % 2), "pause_s": 3.5 if k % 2 else 0.9, "group": str(k)} for k in range(400)]
+    sharp = np.array([4.0 if f["done"] else -4.0 for f in facts]) + rng.normal(size=400)
+    out = best_pair(sharp, facts, most_cut_in=0.05)
+    assert 100 < len(out["test"]) < 300
+    assert out["cut_in"] <= 0.1 and out["wait_s"] < 0.4                 # knows the answer, so it waits 200 ms almost always
+
+
+def test_rows_reads_the_same_numbers_as_the_file(tmp_path):
+    from p17_turntaking.eot.audio_model import Rows
+
+    x = np.random.default_rng(0).normal(size=(9, 4, 3)).astype(np.float16)
+    np.save(tmp_path / "x.npy", x)
+    assert np.array_equal(Rows(tmp_path / "x.npy")[np.array([7, 0, 3])], x[[7, 0, 3]])
+
+
+def test_load_joins_files_and_can_take_one_language(tmp_path, monkeypatch):
+    from p17_turntaking.eot import data
+
+    monkeypatch.setattr(data, "CLIP_DIR", tmp_path)
+    clip = lambda n, language: (np.full(n, n, dtype=np.int16), {"id": n, "language": language})
+    data.save(bundle([clip(3, "en"), clip(5, "es")]), tmp_path / "train-0.npz")
+    data.save(bundle([clip(2, "es"), clip(4, "en")]), tmp_path / "train-1.npz")
+    for language, want in ((None, [3, 5, 2, 4]), ("en", [3, 4])):
+        clips = data.load("train", language)
+        assert [f["id"] for f in clips.facts] == want
+        assert [round(float(clips.clip(i)[-1]) * 32768) for i in range(len(want))] == want == [len(clips.clip(i)) for i in range(len(want))]

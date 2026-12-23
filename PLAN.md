@@ -273,3 +273,7 @@ If time runs short, the text model shrinks first, then Spanish. The headline, th
 - **One call at a time.** The test grid takes about 105 minutes plus reruns, not 85.
 - **The mark channel was measured by itself**, with 400 messages in each mode, because 20 marks are too few to show a loss.
 - **First tries are the headline (decided 23 December, after 106 test calls).** The stall rule stopped the grid at 2% loss, with 8 of 22 calls stalled. The orchestrator then chose the first try of each of the 252 planned calls as the headline, with steady calls beside it, and dropped the reruns. No test call had been run twice. Both rows had been seen when that choice was made. This replaces the stall rule above.
+- **"Mm-hmm" may last 0.9 s, not 0.6 s.** The first try of the playback, with one synthetic hum of 0.67 s, stopped the agent. The limit was raised, and a rule for hums that Whisper misspells ("mmmhum") was added. Both were set on six voices outside the measured set and one hum from a voice inside it (`am_michael`), then frozen before the measured set was run. No clip of that voice counts in the headline. It has its own rows.
+- **A wait after the judge says no: 1.2 s.** Chosen from the real pauses with Smart Turn's scores, before the 30 sentences were made.
+- **The audio model kept its first epoch.** The second did worse on the held-back clips. So 91.1% on those clips is not a test score.
+- **Training used more memory than planned:** 4.0 GB at its peak, not 1.5 GB. At least part of that is the saved layers' file, read through the page cache.

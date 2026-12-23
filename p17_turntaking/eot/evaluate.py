@@ -7,6 +7,7 @@ made. Cutting in is rude. Waiting is slow. The caller feels both.
 """
 from __future__ import annotations
 
+import hashlib
 import json
 
 import numpy as np
@@ -18,6 +19,7 @@ SMART_TURN = STORE_DIR / "smart-turn-v3.2-cpu.onnx"
 SMART_TURN_PUBLISHED = 0.9426           # English, from the makers' own table, on their whole test set
 FALLBACK_S = 3.0                        # after this much silence every judge answers anyway
 TIMERS_S = (0.3, 0.5, 0.8, 1.2)
+FALLBACKS_S = (0.4, 0.5, 0.6, 0.8, 1.0, 1.2, 1.5, 2.0, 3.0)
 
 
 def cached(name: str, make) -> np.ndarray:
@@ -65,12 +67,37 @@ def score_table(scores: dict[str, tuple[np.ndarray, list[dict]]]) -> str:
 
 
 # [S25] The trade: how often it cuts in, against how long a finished caller waits.
-def trade(logits: np.ndarray | None, facts: list[dict], limit: float = 0.0, timer_s: float | None = None) -> tuple[float, float]:
+def trade(logits: np.ndarray | None, facts: list[dict], limit: float = 0.0, timer_s: float | None = None, fallback_s: float = FALLBACK_S) -> tuple[float, float]:
     """(share of pauses cut in on, mean wait in seconds). A judge decides 200 ms in, and says yes or waits for the fallback."""
     done = np.array([f["done"] for f in facts])
     pause = np.array([f["pause_s"] for f in facts])
-    wait = np.full(len(facts), timer_s) if logits is None else np.where(logits > limit, QUIET_S, FALLBACK_S)
+    wait = np.full(len(facts), timer_s) if logits is None else np.where(logits > limit, QUIET_S, fallback_s)
     return float((wait[~done] < pause[~done]).mean() if logits is None else ((wait[~done] <= pause[~done] + 1e-6)).mean()), float(wait[done].mean())
+
+
+def best_pair(logits: np.ndarray, facts: list[dict], most_cut_in: float, points: int = 40) -> dict:
+    """The limit and the fallback timer with the shortest wait that cuts in no more than a plain timer does.
+
+    Both are chosen on one half of the recordings and scored on the other half, so the choice can't flatter itself.
+    """
+    first = np.array([int(hashlib.sha256(f["group"].encode()).hexdigest()[8:16], 16) % 2 == 0 for f in facts])
+    pick, test = [f for f, a in zip(facts, first) if a], [f for f, a in zip(facts, first) if not a]
+    tries = [(*trade(logits[first], pick, float(limit), fallback_s=t), float(limit), t) for limit in np.quantile(logits[first], np.linspace(0, 1, points)) for t in FALLBACKS_S]
+    _, _, limit, fallback = min((t for t in tries if t[0] <= most_cut_in), key=lambda t: t[1], default=(1.0, 0.0, float(logits.max()), FALLBACK_S))
+    cut, wait = trade(logits[~first], test, limit, fallback_s=fallback)
+    return {"limit": limit, "fallback_s": fallback, "cut_in": cut, "wait_s": wait, "test": test}
+
+
+def pair_table(judges: dict[str, np.ndarray], facts: list[dict]) -> str:
+    """Judge plus fallback timer against a plain timer, on the same held-out half."""
+    lines = [f"{'against a plain timer of':<26}{'cut in':>8}{'wait':>8}   judge with its own fallback timer"]
+    for t in TIMERS_S[1:]:
+        for k, (name, logits) in enumerate(judges.items()):
+            r = best_pair(logits, facts, trade(None, facts, timer_s=t)[0])
+            cut, wait = trade(None, r["test"], timer_s=t)
+            lead = f"{f'{t} s':<26}{cut:>8.1%}{wait:>6.2f} s" if k == 0 else " " * 42
+            lines.append(f"{lead}   {name}: {r['cut_in']:.1%}, {r['wait_s']:.2f} s (fallback {r['fallback_s']} s)")
+    return "\n".join(lines)
 
 
 def curve(logits: np.ndarray, facts: list[dict], points: int = 60) -> list[tuple[float, float, float]]:
@@ -88,7 +115,7 @@ def run_anchor(args) -> None:
     pick = lambda keep: (np.array([x for x, f in zip(logits, clips.facts) if keep(f)]), [f for f in clips.facts if keep(f)])
     print(score_table({"Smart Turn, English": pick(lambda f: f["language"] == "en"), "  English, synthetic": pick(lambda f: f["language"] == "en" and f["synthetic"]),
                        "  English, real people": pick(lambda f: f["language"] == "en" and not f["synthetic"]), "Smart Turn, Spanish": pick(lambda f: f["language"] == "es")}))
-    print(f"published for English: {SMART_TURN_PUBLISHED:.2%}, on all 10 test files. This is 2 of them.")
+    print(f"published for English: {SMART_TURN_PUBLISHED:.2%}, on all 10 test files. Not reproduced here: we ran 2 of the 10, and the cause of the difference was not found.")
     pauses = load("pauses")
     logits = cached("smart-turn_pauses", lambda: smart_turn(pauses))
     print("\n" + score_table({"Smart Turn, real pauses": (logits, pauses.facts)}))
@@ -97,4 +124,6 @@ def run_anchor(args) -> None:
     for t in TIMERS_S:
         cut, wait = trade(None, pauses.facts, timer_s=t)
         print(f"{f'timer {t} s':<34}{cut:>9.1%}{wait:>10.2f} s")
-    print(f"a judge that says no waits for {FALLBACK_S:.0f} s of silence, then answers. Its own thinking time is not in the wait.")
+    print("\nlimit and fallback timer chosen on half of the recordings, scored on the other half")
+    print(pair_table({"Smart Turn": logits}, pauses.facts))
+    print(f"a judge that says no waits for {FALLBACK_S:.0f} s of silence, then answers, unless a table says otherwise. Its own thinking time is not in the wait.")
