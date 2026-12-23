@@ -80,6 +80,40 @@ def through(sdp: str, port: int) -> str:
     return CANDIDATE.sub(lambda m: f"{m[1]}{LOOPBACK} {port}{m[4]}", sdp)
 
 
+def address_of(sdp: str) -> tuple[str, int]:
+    found = CANDIDATE.search(sdp)
+    if found is None or found[2] != LOOPBACK:
+        raise RuntimeError("a peer offered an address outside this machine")
+    return found[2], int(found[3])
+
+
+# [S13] Offer and answer. Each side is given the relay's address instead of the other's.
+async def shake_hands(offerer, answerer, relay: Relay) -> None:
+    from aiortc import RTCSessionDescription
+
+    await offerer.setLocalDescription(await offerer.createOffer())
+    offer = offerer.localDescription
+    await answerer.setRemoteDescription(RTCSessionDescription(through(offer.sdp, relay.sides["a"].port), offer.type))
+    await answerer.setLocalDescription(await answerer.createAnswer())
+    answer = answerer.localDescription
+    relay.sides["a"].peer, relay.sides["b"].peer = address_of(answer.sdp), address_of(offer.sdp)
+    await offerer.setRemoteDescription(RTCSessionDescription(through(answer.sdp, relay.sides["b"].port), answer.type))
+
+
+async def join(track_a, track_b, relay: Relay, players: dict[str, Player] | None) -> dict:
+    """Two peers that both speak. Without players, the library keeps its own buffers."""
+    peers = {"a": peer_connection(), "b": peer_connection()}
+    peers["a"].addTrack(track_a)
+    peers["b"].addTrack(track_b)
+    ready = asyncio.Event()
+    peers["b"].on("connectionstatechange", lambda: ready.set() if peers["b"].connectionState == "connected" else None)
+    await shake_hands(peers["b"], peers["a"], relay)
+    for name, player in (players or {}).items():
+        install_tap(peers[name].getReceivers()[0], player)
+    await asyncio.wait_for(ready.wait(), CONNECT_LIMIT_S)
+    return peers
+
+
 class Pair:
     """Narrator, relay, director."""
 
@@ -92,31 +126,14 @@ class Pair:
         self.channel = self.director.createDataChannel("marks", **({} if reliable else {"ordered": False, "maxRetransmits": 0}))
         self.narrator.on("datachannel", lambda c: c.on("message", on_mark))
 
-    # [S13] Offer and answer, each with the relay's address in it.
     async def connect(self) -> None:
-        from aiortc import RTCSessionDescription
-
         opened = asyncio.Event()
         self.channel.on("open", opened.set)
         self.director.addTransceiver("audio", direction="recvonly")
-        await self.director.setLocalDescription(await self.director.createOffer())
-        offer = self.director.localDescription
-        await self.narrator.setRemoteDescription(RTCSessionDescription(through(offer.sdp, self.relay.sides["a"].port), offer.type))
-        await self.narrator.setLocalDescription(await self.narrator.createAnswer())
-        answer = self.narrator.localDescription
-        self.relay.sides["a"].peer = self._address(answer.sdp)
-        self.relay.sides["b"].peer = self._address(offer.sdp)
-        await self.director.setRemoteDescription(RTCSessionDescription(through(answer.sdp, self.relay.sides["b"].port), answer.type))
+        await shake_hands(self.director, self.narrator, self.relay)
         for transceiver in self.director.getTransceivers():
             install_tap(transceiver.receiver, self.player)
         await asyncio.wait_for(opened.wait(), CONNECT_LIMIT_S)
-
-    @staticmethod
-    def _address(sdp: str) -> tuple[str, int]:
-        found = CANDIDATE.search(sdp)
-        if found is None or found[2] != LOOPBACK:
-            raise RuntimeError("a peer offered an address outside this machine")
-        return found[2], int(found[3])
 
     async def close(self) -> None:
         self.player.running = False

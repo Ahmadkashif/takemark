@@ -102,7 +102,7 @@ class Player:
             rtp, sound = self._take()
             self.frames.append((due, rtp, sound))
             if self.on_frame:
-                self.on_frame(due, rtp, sound)
+                self.on_frame(due, rtp, sound, self.missing_run > 0)
             tick += 1
 
     # [S5] What is in the ear at this moment, in RTP time.
