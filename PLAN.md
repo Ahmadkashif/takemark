@@ -264,3 +264,12 @@ All runs use cores 0-7 at low priority. Measured today, on one thread with those
 9. Tabs, demo, deck, README, report, PR.
 
 If time runs short, the text model shrinks first, then Spanish. The headline, the backchannel test and the Smart Turn comparison stay.
+
+## l. What changed after approval
+
+- **The stall rule (approved 23 December).** Section i said runs on a busy machine would be marked, not removed. Now a call counts in the "steady" rows only if our own sound clocks never fell more than 40 ms behind. Every table also shows all calls made, and the count set aside. Above 1 in 5 in any condition, the run stops. The rule came after the first dev runs, which were spoiled and discarded, and before any test call.
+- **The word start.** CTC alone was about 75 ms late. The start is now the quietest point just before the first letter. Chosen on one half of the digit clips, checked on the other.
+- **59 test marks, not 60.** One take had room for only four spaced words.
+- **One call at a time.** The test grid takes about 105 minutes plus reruns, not 85.
+- **The mark channel was measured by itself**, with 400 messages in each mode, because 20 marks are too few to show a loss.
+- **First tries are the headline (decided 23 December, after 106 test calls).** The stall rule stopped the grid at 2% loss, with 8 of 22 calls stalled. The orchestrator then chose the first try of each of the 252 planned calls as the headline, with steady calls beside it, and dropped the reruns. No test call had been run twice. Both rows had been seen when that choice was made. This replaces the stall rule above.

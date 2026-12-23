@@ -9,6 +9,7 @@ from p17_turntaking.marks import REPEATS
 from p17_turntaking.net.jitter import BUFFER_MS
 from p17_turntaking.net.relay import CONDITIONS
 from p17_turntaking.run_marks import FAULTS, TOGETHER
+from p17_turntaking.run_transport import KINDS
 
 
 def add_network(sub) -> None:
@@ -35,6 +36,14 @@ def add_network(sub) -> None:
     p.add_argument("--condition", nargs="+", choices=CONDITIONS, metavar="NAME")
     p.add_argument("--messages", type=int, default=400)
     p.add_argument("--seed", type=int, default=1)
+    p = sub.add_parser("transport", help="WebRTC against a WebSocket, with a stand-in agent")
+    p.add_argument("--kind", nargs="+", choices=KINDS)
+    p.add_argument("--condition", nargs="+", choices=CONDITIONS, metavar="NAME")
+    p.add_argument("--rounds", type=int, default=30)
+    p.add_argument("--seed", type=int, default=1)
+    p.add_argument("--buffer-ms", type=float, default=BUFFER_MS)
+    p.add_argument("--tag", default="", help="a name for a separate results file")
+    p.add_argument("--show", action="store_true")
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -44,7 +53,7 @@ def build_parser() -> argparse.ArgumentParser:
     return parser
 
 
-HOMES = {"fetch": "fetch", "align": "run_align", "marks": "run_marks", "channel": "run_channel"}
+HOMES = {"fetch": "fetch", "align": "run_align", "marks": "run_marks", "channel": "run_channel", "transport": "run_transport"}
 
 
 def main() -> None:

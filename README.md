@@ -30,11 +30,18 @@ From this folder, once it is built:
 
 ## Which runs count
 
-A call counts in the "steady" rows only if this machine's own sound clocks never fell more than 40 ms behind. The rule never looks at where the marks landed.
+**The headline uses the first try of every planned call: 7 conditions, 3 seeds, 12 readings, 252 calls.** No call is left out and none is chosen.
 
-The rule came after the first dev runs, not before them. In those runs other work held the CPU, and our own audio source stalled for up to 750 ms, which looked like packet loss. Those early dev files were discarded. The rule was then fixed in code before any test clip was played through the network.
+Beside it, a second row shows only the "steady" calls. In those, this machine's own sound clocks never fell more than 40 ms behind. Both rows say how many calls they hold.
 
-Every table shows two rows: the steady calls, and every call that was made. It also counts the calls set aside in each condition. If that is more than 1 in 5, the run stops.
+How it came to be this way:
+
+1. In the first dev runs other work held the CPU. Our own audio source stalled for up to 750 ms, which looked like packet loss. Those early dev files were discarded.
+2. So a stall rule was fixed in code before any test call. A stalled call would be set aside and run again later. Too many of them would stop the run.
+3. The rule stopped the test grid at 2% loss, where 8 of 22 calls had stalled. By then 106 of the 252 planned calls had been made, once each. The run stopped before any was run again.
+4. The project's orchestrator then moved the headline to first tries, and dropped the reruns. **Both rows had been seen when that choice was made.** The stalled calls stay in the results file and in the headline.
+
+One marked word, `test02-4`, was missed in every call so far, on a clean line too. Its best match was 0.38 to 0.39, and the scripted director needs 0.55. That is a limit of the director, not of the network. The word counts as a miss in every share.
 
 ## Local only
 

@@ -155,34 +155,39 @@ def test_slates_do_not_overlap_the_take():
     assert SLATE_AT_S[-1] + 0.12 < TAKE_AT_S and math.isclose(len(slate(0, 48_000)) / 48_000, 0.12)
 
 
-def rows_of(stalls: list[bool], name: str = "clean") -> list[dict]:
-    return [{"condition": name, "seed": 1, "take": f"t{i}", "key": "k", "call": {"steady": not stalled, "n": i}} for i, stalled in enumerate(stalls)]
+def mark_row(take: str, steady: bool, error: float, n: int, number: int = 1) -> dict:
+    stamps = ("audio time", "wall clock", "arrival")
+    return {"condition": "clean", "seed": 1, "take": take, "mark": f"{take}-{number}", "fate": "landed", "match": 0.9, "delivery_ms": 5.0,
+            "call": {"steady": steady, "played": n}, "error_ms": dict.fromkeys(stamps, error), "inside": dict.fromkeys(stamps, True)}
 
 
-def test_the_stall_rule_stops_at_more_than_one_in_five():
-    from p17_turntaking.run_marks import MOST_REJECTED, STALL_MS, attempts, stop_if_unsteady, too_unsteady
-
-    assert (STALL_MS, MOST_REJECTED) == (40, 0.20)
-    assert not too_unsteady(attempts(rows_of([True] * 2 + [False] * 8), "clean"), 0)
-    assert too_unsteady(attempts(rows_of([True] * 3 + [False] * 8), "clean"), 0)
-    assert not too_unsteady(attempts(rows_of([True]), "clean"), 36)         # one early stall is not a verdict
-    assert too_unsteady(attempts(rows_of([True] * 8), "clean"), 36)
-    with pytest.raises(SystemExit):
-        stop_if_unsteady(rows_of([True] * 8), "k", "clean", 36)
+TRIED = [mark_row("a", False, 500.0, 1), mark_row("a", False, 400.0, 1, number=2), mark_row("b", True, 2.0, 2),
+         mark_row("a", True, 1.0, 3), mark_row("a", True, 1.5, 3, number=2)]        # take a stalled, then was run again
 
 
-def test_the_headline_table_shows_both_rows_and_the_count():
+def test_the_headline_takes_first_tries_whatever_their_stalls():
+    from p17_turntaking.report import pick
+
+    assert [r["error_ms"]["arrival"] for r in pick(TRIED, steady_only=False)] == [500.0, 400.0, 2.0]
+    assert [r["error_ms"]["arrival"] for r in pick(TRIED, steady_only=True)] == [2.0, 1.0, 1.5]
+
+
+def test_no_call_is_run_a_second_time():
+    from p17_turntaking.run_marks import STALL_MS, still_to_run
+
+    takes = [{"id": "a"}, {"id": "b"}, {"id": "c"}]
+    assert STALL_MS == 40
+    assert still_to_run(TRIED[:1], ["clean"], [1], takes) == [("clean", 1, {"id": "b"}), ("clean", 1, {"id": "c"})]
+    assert still_to_run(TRIED, ["clean"], [1, 2], takes)[0] == ("clean", 1, {"id": "c"})
+
+
+def test_the_table_shows_both_rows_and_counts_calls():
     from p17_turntaking.report import marks_table
 
-    def row(take, steady, error):
-        return {"condition": "clean", "seed": 1, "take": take, "mark": f"{take}-1", "fate": "landed", "delivery_ms": 5.0, "call": {"steady": steady},
-                "error_ms": dict.fromkeys(("audio time", "wall clock", "arrival"), error), "inside": dict.fromkeys(("audio time", "wall clock", "arrival"), True)}
-
-    text = marks_table([row("a", False, 500.0), row("a", True, 1.0), row("b", True, 2.0)])
-    lines = text.splitlines()
-    assert "steady" in lines[2] and " 2.0" in lines[2] and "500" not in lines[2]
-    assert "all made" in lines[5] and "500.0" in lines[5]
-    assert "1 of 3" in text
+    lines = marks_table(TRIED).splitlines()
+    assert "first try, 2" in lines[2] and "500.0" in lines[2]
+    assert "steady, 2" in lines[5] and " 2.0" in lines[5] and "500" not in lines[5]
+    assert "1 of 2" in lines[-1] and "1 of 3" in lines[-1]
 
 
 def test_marks_are_sent_without_a_second_try_by_the_network():
