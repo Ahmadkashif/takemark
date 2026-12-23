@@ -8,7 +8,7 @@ P17 of a 20-build voice AI portfolio: **Turn-taking Over the Network**. Written 
 
 **The problem, in their words** (paraphrased from research notes): "The director in New York marks retakes on a PDF while the narrator records in LA."
 
-**Status:** Not started.
+**Status:** Being built.
 
 ## Run it
 
@@ -27,6 +27,12 @@ From this folder, once it is built:
 - `docs/SPEC.md`: the full project spec from the roadmap.
 - Deck: `../../study-track/tours/p17.html`
 - `CLAUDE.md`: the rules the building agent follows.
+
+## Local only
+
+Everything this build runs binds 127.0.0.1: no STUN or TURN server, no cloud account, no microphone. Tests check it.
+
+One exception happened before the build began. On 23 December 2026 I ran a few short probes of WebRTC inside headless Chrome, with a generated tone. Chrome opened UDP sockets on 0.0.0.0 and used mDNS on port 5353. The probes were closed the same day, and Chrome's WebRTC is not used in this build. The two browser tabs are screens for two Python peers, over a local WebSocket.
 
 ## Contributing
 

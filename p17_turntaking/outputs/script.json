@@ -1,0 +1,5323 @@
+{
+ "dev": {
+  "hash": "24ed45ef458e2944",
+  "takes": [
+   {
+    "id": "dev01",
+    "reader": "251",
+    "files": [
+     "dev-clean/251/137823/251-137823-0000.flac",
+     "dev-clean/251/137823/251-137823-0001.flac",
+     "dev-clean/251/137823/251-137823-0002.flac",
+     "dev-clean/251/137823/251-137823-0003.flac"
+    ],
+    "seconds": 17.49,
+    "words": [
+     {
+      "text": "I'LL",
+      "start_s": 0.48,
+      "end_s": 0.7,
+      "score": -0.028
+     },
+     {
+      "text": "BE",
+      "start_s": 0.71,
+      "end_s": 0.78,
+      "score": -0.001
+     },
+     {
+      "text": "GLAD",
+      "start_s": 0.835,
+      "end_s": 1.1,
+      "score": -0.04
+     },
+     {
+      "text": "TO",
+      "start_s": 1.135,
+      "end_s": 1.2,
+      "score": -0.098
+     },
+     {
+      "text": "TRY",
+      "start_s": 1.24,
+      "end_s": 1.48,
+      "score": -0.0
+     },
+     {
+      "text": "SIR",
+      "start_s": 1.575,
+      "end_s": 1.82,
+      "score": -0.141
+     },
+     {
+      "text": "HE",
+      "start_s": 2.295,
+      "end_s": 2.38,
+      "score": -0.007
+     },
+     {
+      "text": "REPLIED",
+      "start_s": 2.45,
+      "end_s": 2.92,
+      "score": -2.253
+     },
+     {
+      "text": "INSIDE",
+      "start_s": 4.06,
+      "end_s": 4.785,
+      "score": -0.009
+     },
+     {
+      "text": "A",
+      "start_s": 4.93,
+      "end_s": 5.045,
+      "score": -0.0
+     },
+     {
+      "text": "SECRET",
+      "start_s": 5.065,
+      "end_s": 5.525,
+      "score": -0.068
+     },
+     {
+      "text": "ROCKET",
+      "start_s": 5.545,
+      "end_s": 5.965,
+      "score": -0.109
+     },
+     {
+      "text": "TELEMETERING",
+      "start_s": 5.995,
+      "end_s": 6.545,
+      "score": -0.046
+     },
+     {
+      "text": "DEVICE",
+      "start_s": 6.595,
+      "end_s": 6.945,
+      "score": -0.045
+     },
+     {
+      "text": "WAS",
+      "start_s": 7.0,
+      "end_s": 7.125,
+      "score": -0.005
+     },
+     {
+      "text": "MOUNTED",
+      "start_s": 7.175,
+      "end_s": 7.585,
+      "score": -0.027
+     },
+     {
+      "text": "ON",
+      "start_s": 7.61,
+      "end_s": 7.725,
+      "score": -0.001
+     },
+     {
+      "text": "ITS",
+      "start_s": 7.795,
+      "end_s": 7.905,
+      "score": -0.081
+     },
+     {
+      "text": "TEST",
+      "start_s": 8.015,
+      "end_s": 8.285,
+      "score": -0.017
+     },
+     {
+      "text": "STAND",
+      "start_s": 8.32,
+      "end_s": 8.625,
+      "score": -1.125
+     },
+     {
+      "text": "THIS",
+      "start_s": 9.85,
+      "end_s": 10.015,
+      "score": -0.01
+     },
+     {
+      "text": "ISN'T",
+      "start_s": 10.07,
+      "end_s": 10.315,
+      "score": -0.059
+     },
+     {
+      "text": "PART",
+      "start_s": 10.35,
+      "end_s": 10.535,
+      "score": -0.001
+     },
+     {
+      "text": "OF",
+      "start_s": 10.61,
+      "end_s": 10.635,
+      "score": -0.0
+     },
+     {
+      "text": "YOUR",
+      "start_s": 10.66,
+      "end_s": 10.795,
+      "score": -0.01
+     },
+     {
+      "text": "TESTING",
+      "start_s": 10.815,
+      "end_s": 11.235,
+      "score": -0.0
+     },
+     {
+      "text": "ROUTINE",
+      "start_s": 11.265,
+      "end_s": 11.735,
+      "score": -0.0
+     },
+     {
+      "text": "IS",
+      "start_s": 11.845,
+      "end_s": 11.915,
+      "score": -0.001
+     },
+     {
+      "text": "IT",
+      "start_s": 11.945,
+      "end_s": 12.155,
+      "score": -4.429
+     },
+     {
+      "text": "ANOTHER",
+      "start_s": 13.39,
+      "end_s": 13.815,
+      "score": -0.069
+     },
+     {
+      "text": "ENGINEER",
+      "start_s": 13.93,
+      "end_s": 14.275,
+      "score": -0.0
+     },
+     {
+      "text": "RUSHED",
+      "start_s": 14.345,
+      "end_s": 14.595,
+      "score": -0.009
+     },
+     {
+      "text": "TOWARD",
+      "start_s": 14.625,
+      "end_s": 14.855,
+      "score": -0.062
+     },
+     {
+      "text": "THE",
+      "start_s": 14.9,
+      "end_s": 14.975,
+      "score": -0.003
+     },
+     {
+      "text": "DOOR",
+      "start_s": 15.035,
+      "end_s": 15.275,
+      "score": -0.001
+     },
+     {
+      "text": "TO",
+      "start_s": 15.455,
+      "end_s": 15.535,
+      "score": -0.0
+     },
+     {
+      "text": "SEE",
+      "start_s": 15.545,
+      "end_s": 15.735,
+      "score": -0.074
+     },
+     {
+      "text": "WHAT",
+      "start_s": 15.79,
+      "end_s": 15.895,
+      "score": -0.013
+     },
+     {
+      "text": "WAS",
+      "start_s": 15.915,
+      "end_s": 16.035,
+      "score": -0.0
+     },
+     {
+      "text": "HAPPENING",
+      "start_s": 16.105,
+      "end_s": 16.475,
+      "score": -0.011
+     },
+     {
+      "text": "OUTSIDE",
+      "start_s": 16.525,
+      "end_s": 17.155,
+      "score": -2.002
+     }
+    ],
+    "marks": [
+     {
+      "id": "dev01-1",
+      "word": 2,
+      "sample": 13360,
+      "end_sample": 17600,
+      "note": "retake from 'glad to'"
+     },
+     {
+      "id": "dev01-2",
+      "word": 13,
+      "sample": 105520,
+      "end_sample": 111120,
+      "note": "retake from 'device was'"
+     },
+     {
+      "id": "dev01-3",
+      "word": 25,
+      "sample": 173040,
+      "end_sample": 179760,
+      "note": "retake from 'testing routine'"
+     },
+     {
+      "id": "dev01-4",
+      "word": 30,
+      "sample": 222880,
+      "end_sample": 228400,
+      "note": "retake from 'engineer rushed'"
+     },
+     {
+      "id": "dev01-5",
+      "word": 39,
+      "sample": 257680,
+      "end_sample": 263600,
+      "note": "retake from 'happening outside'"
+     }
+    ]
+   },
+   {
+    "id": "dev02",
+    "reader": "2412",
+    "files": [
+     "dev-clean/2412/153948/2412-153948-0000.flac",
+     "dev-clean/2412/153948/2412-153948-0001.flac"
+    ],
+    "seconds": 22.52,
+    "words": [
+     {
+      "text": "IF",
+      "start_s": 0.435,
+      "end_s": 0.56,
+      "score": -0.0
+     },
+     {
+      "text": "THE",
+      "start_s": 0.635,
+      "end_s": 0.7,
+      "score": -0.003
+     },
+     {
+      "text": "READER",
+      "start_s": 0.745,
+      "end_s": 0.96,
+      "score": -0.004
+     },
+     {
+      "text": "WILL",
+      "start_s": 1.005,
+      "end_s": 1.16,
+      "score": -0.0
+     },
+     {
+      "text": "EXCUSE",
+      "start_s": 1.215,
+      "end_s": 1.66,
+      "score": -0.017
+     },
+     {
+      "text": "ME",
+      "start_s": 1.685,
+      "end_s": 1.8,
+      "score": -0.002
+     },
+     {
+      "text": "I",
+      "start_s": 2.265,
+      "end_s": 2.32,
+      "score": -0.0
+     },
+     {
+      "text": "WILL",
+      "start_s": 2.37,
+      "end_s": 2.5,
+      "score": -0.0
+     },
+     {
+      "text": "SAY",
+      "start_s": 2.525,
+      "end_s": 2.64,
+      "score": -0.001
+     },
+     {
+      "text": "NOTHING",
+      "start_s": 2.685,
+      "end_s": 2.94,
+      "score": -0.006
+     },
+     {
+      "text": "OF",
+      "start_s": 2.95,
+      "end_s": 3.04,
+      "score": -0.0
+     },
+     {
+      "text": "MY",
+      "start_s": 3.065,
+      "end_s": 3.2,
+      "score": -0.004
+     },
+     {
+      "text": "ANTECEDENTS",
+      "start_s": 3.235,
+      "end_s": 3.94,
+      "score": -0.042
+     },
+     {
+      "text": "NOR",
+      "start_s": 4.36,
+      "end_s": 4.62,
+      "score": -0.049
+     },
+     {
+      "text": "OF",
+      "start_s": 4.715,
+      "end_s": 4.74,
+      "score": -0.0
+     },
+     {
+      "text": "THE",
+      "start_s": 4.78,
+      "end_s": 4.86,
+      "score": -0.169
+     },
+     {
+      "text": "CIRCUMSTANCES",
+      "start_s": 4.88,
+      "end_s": 5.56,
+      "score": -0.006
+     },
+     {
+      "text": "WHICH",
+      "start_s": 5.63,
+      "end_s": 5.8,
+      "score": -0.002
+     },
+     {
+      "text": "LED",
+      "start_s": 5.82,
+      "end_s": 6.02,
+      "score": -0.017
+     },
+     {
+      "text": "ME",
+      "start_s": 6.03,
+      "end_s": 6.16,
+      "score": -0.0
+     },
+     {
+      "text": "TO",
+      "start_s": 6.215,
+      "end_s": 6.3,
+      "score": -0.085
+     },
+     {
+      "text": "LEAVE",
+      "start_s": 6.355,
+      "end_s": 6.58,
+      "score": -0.001
+     },
+     {
+      "text": "MY",
+      "start_s": 6.66,
+      "end_s": 6.78,
+      "score": -0.0
+     },
+     {
+      "text": "NATIVE",
+      "start_s": 6.84,
+      "end_s": 7.06,
+      "score": -0.0
+     },
+     {
+      "text": "COUNTRY",
+      "start_s": 7.065,
+      "end_s": 7.48,
+      "score": -0.036
+     },
+     {
+      "text": "THE",
+      "start_s": 8.31,
+      "end_s": 8.46,
+      "score": -0.0
+     },
+     {
+      "text": "NARRATIVE",
+      "start_s": 8.51,
+      "end_s": 8.84,
+      "score": -0.009
+     },
+     {
+      "text": "WOULD",
+      "start_s": 8.865,
+      "end_s": 9.0,
+      "score": -0.001
+     },
+     {
+      "text": "BE",
+      "start_s": 9.005,
+      "end_s": 9.1,
+      "score": -0.071
+     },
+     {
+      "text": "TEDIOUS",
+      "start_s": 9.125,
+      "end_s": 9.5,
+      "score": -0.01
+     },
+     {
+      "text": "TO",
+      "start_s": 9.54,
+      "end_s": 9.62,
+      "score": -0.068
+     },
+     {
+      "text": "HIM",
+      "start_s": 9.695,
+      "end_s": 9.84,
+      "score": -0.0
+     },
+     {
+      "text": "AND",
+      "start_s": 9.89,
+      "end_s": 10.02,
+      "score": -0.078
+     },
+     {
+      "text": "PAINFUL",
+      "start_s": 10.04,
+      "end_s": 10.34,
+      "score": -0.026
+     },
+     {
+      "text": "TO",
+      "start_s": 10.405,
+      "end_s": 10.48,
+      "score": -0.0
+     },
+     {
+      "text": "MYSELF",
+      "start_s": 10.51,
+      "end_s": 10.92,
+      "score": -0.0
+     },
+     {
+      "text": "IT",
+      "start_s": 12.53,
+      "end_s": 12.61,
+      "score": -0.0
+     },
+     {
+      "text": "WILL",
+      "start_s": 12.66,
+      "end_s": 12.79,
+      "score": -0.003
+     },
+     {
+      "text": "BE",
+      "start_s": 12.845,
+      "end_s": 12.87,
+      "score": -0.0
+     },
+     {
+      "text": "SEEN",
+      "start_s": 12.965,
+      "end_s": 13.11,
+      "score": -0.004
+     },
+     {
+      "text": "THAT",
+      "start_s": 13.145,
+      "end_s": 13.29,
+      "score": -0.038
+     },
+     {
+      "text": "I",
+      "start_s": 13.295,
+      "end_s": 13.39,
+      "score": -0.0
+     },
+     {
+      "text": "DID",
+      "start_s": 13.465,
+      "end_s": 13.57,
+      "score": -0.012
+     },
+     {
+      "text": "NOT",
+      "start_s": 13.615,
+      "end_s": 13.77,
+      "score": -0.035
+     },
+     {
+      "text": "SUCCEED",
+      "start_s": 13.845,
+      "end_s": 14.19,
+      "score": -0.061
+     },
+     {
+      "text": "IN",
+      "start_s": 14.205,
+      "end_s": 14.29,
+      "score": -0.006
+     },
+     {
+      "text": "MY",
+      "start_s": 14.335,
+      "end_s": 14.41,
+      "score": -0.0
+     },
+     {
+      "text": "DESIGN",
+      "start_s": 14.47,
+      "end_s": 14.87,
+      "score": -0.075
+     },
+     {
+      "text": "AND",
+      "start_s": 15.31,
+      "end_s": 15.39,
+      "score": -0.001
+     },
+     {
+      "text": "THAT",
+      "start_s": 15.435,
+      "end_s": 15.55,
+      "score": -0.089
+     },
+     {
+      "text": "HOWEVER",
+      "start_s": 15.56,
+      "end_s": 16.01,
+      "score": -0.057
+     },
+     {
+      "text": "MUCH",
+      "start_s": 16.025,
+      "end_s": 16.27,
+      "score": -0.002
+     },
+     {
+      "text": "I",
+      "start_s": 16.355,
+      "end_s": 16.45,
+      "score": -0.0
+     },
+     {
+      "text": "MAY",
+      "start_s": 16.47,
+      "end_s": 16.63,
+      "score": -0.0
+     },
+     {
+      "text": "HAVE",
+      "start_s": 16.66,
+      "end_s": 16.81,
+      "score": -0.07
+     },
+     {
+      "text": "MET",
+      "start_s": 16.835,
+      "end_s": 17.05,
+      "score": -0.123
+     },
+     {
+      "text": "WITH",
+      "start_s": 17.07,
+      "end_s": 17.25,
+      "score": -0.024
+     },
+     {
+      "text": "THAT",
+      "start_s": 17.305,
+      "end_s": 17.47,
+      "score": -0.0
+     },
+     {
+      "text": "WAS",
+      "start_s": 17.505,
+      "end_s": 17.63,
+      "score": -0.034
+     },
+     {
+      "text": "NEW",
+      "start_s": 17.665,
+      "end_s": 17.83,
+      "score": -0.009
+     },
+     {
+      "text": "AND",
+      "start_s": 17.915,
+      "end_s": 17.97,
+      "score": -0.0
+     },
+     {
+      "text": "STRANGE",
+      "start_s": 18.0,
+      "end_s": 18.45,
+      "score": -0.087
+     },
+     {
+      "text": "I",
+      "start_s": 19.155,
+      "end_s": 19.27,
+      "score": -0.0
+     },
+     {
+      "text": "HAVE",
+      "start_s": 19.34,
+      "end_s": 19.47,
+      "score": -0.033
+     },
+     {
+      "text": "BEEN",
+      "start_s": 19.525,
+      "end_s": 19.67,
+      "score": -0.043
+     },
+     {
+      "text": "UNABLE",
+      "start_s": 19.71,
+      "end_s": 20.15,
+      "score": -0.005
+     },
+     {
+      "text": "TO",
+      "start_s": 20.22,
+      "end_s": 20.29,
+      "score": -0.0
+     },
+     {
+      "text": "REAP",
+      "start_s": 20.38,
+      "end_s": 20.53,
+      "score": -0.002
+     },
+     {
+      "text": "ANY",
+      "start_s": 20.575,
+      "end_s": 20.81,
+      "score": -0.016
+     },
+     {
+      "text": "PECUNIARY",
+      "start_s": 20.865,
+      "end_s": 21.47,
+      "score": -0.019
+     },
+     {
+      "text": "ADVANTAGE",
+      "start_s": 21.605,
+      "end_s": 22.11,
+      "score": -0.02
+     }
+    ],
+    "marks": [
+     {
+      "id": "dev02-1",
+      "word": 21,
+      "sample": 101680,
+      "end_sample": 105280,
+      "note": "retake from 'leave my'"
+     },
+     {
+      "id": "dev02-2",
+      "word": 26,
+      "sample": 136160,
+      "end_sample": 141440,
+      "note": "retake from 'narrative would'"
+     },
+     {
+      "id": "dev02-3",
+      "word": 50,
+      "sample": 248960,
+      "end_sample": 256160,
+      "note": "retake from 'however much'"
+     },
+     {
+      "id": "dev02-4",
+      "word": 61,
+      "sample": 288000,
+      "end_sample": 295200,
+      "note": "retake from 'strange i'"
+     },
+     {
+      "id": "dev02-5",
+      "word": 70,
+      "sample": 345680,
+      "end_sample": 353760,
+      "note": "retake from 'advantage'"
+     }
+    ]
+   },
+   {
+    "id": "dev03",
+    "reader": "8297",
+    "files": [
+     "dev-clean/8297/275155/8297-275155-0000.flac",
+     "dev-clean/8297/275155/8297-275155-0001.flac"
+    ],
+    "seconds": 17.45,
+    "words": [
+     {
+      "text": "ON",
+      "start_s": 0.555,
+      "end_s": 0.66,
+      "score": -0.0
+     },
+     {
+      "text": "THE",
+      "start_s": 0.74,
+      "end_s": 0.82,
+      "score": -0.0
+     },
+     {
+      "text": "NEXT",
+      "start_s": 0.895,
+      "end_s": 1.1,
+      "score": -0.0
+     },
+     {
+      "text": "DAY",
+      "start_s": 1.295,
+      "end_s": 1.5,
+      "score": -0.0
+     },
+     {
+      "text": "BUT",
+      "start_s": 1.63,
+      "end_s": 1.76,
+      "score": -0.0
+     },
+     {
+      "text": "ONE",
+      "start_s": 1.835,
+      "end_s": 2.08,
+      "score": -0.005
+     },
+     {
+      "text": "RANDAL",
+      "start_s": 2.765,
+      "end_s": 3.1,
+      "score": -0.029
+     },
+     {
+      "text": "ARRANGED",
+      "start_s": 3.175,
+      "end_s": 3.54,
+      "score": -0.01
+     },
+     {
+      "text": "HIS",
+      "start_s": 3.595,
+      "end_s": 3.72,
+      "score": -0.001
+     },
+     {
+      "text": "DEPARTURE",
+      "start_s": 3.785,
+      "end_s": 4.24,
+      "score": -0.05
+     },
+     {
+      "text": "FOR",
+      "start_s": 4.295,
+      "end_s": 4.44,
+      "score": -0.025
+     },
+     {
+      "text": "SYDENHAM",
+      "start_s": 4.5,
+      "end_s": 4.98,
+      "score": -0.912
+     },
+     {
+      "text": "SO",
+      "start_s": 5.675,
+      "end_s": 5.92,
+      "score": -0.0
+     },
+     {
+      "text": "AS",
+      "start_s": 6.035,
+      "end_s": 6.08,
+      "score": -0.0
+     },
+     {
+      "text": "TO",
+      "start_s": 6.175,
+      "end_s": 6.24,
+      "score": -0.0
+     },
+     {
+      "text": "ARRIVE",
+      "start_s": 6.335,
+      "end_s": 6.7,
+      "score": -0.0
+     },
+     {
+      "text": "AT",
+      "start_s": 6.795,
+      "end_s": 6.82,
+      "score": -0.0
+     },
+     {
+      "text": "THE",
+      "start_s": 6.855,
+      "end_s": 6.94,
+      "score": -0.0
+     },
+     {
+      "text": "HOTEL",
+      "start_s": 6.985,
+      "end_s": 7.38,
+      "score": -0.042
+     },
+     {
+      "text": "AN",
+      "start_s": 7.51,
+      "end_s": 7.66,
+      "score": -0.001
+     },
+     {
+      "text": "HOUR",
+      "start_s": 7.775,
+      "end_s": 8.04,
+      "score": -0.052
+     },
+     {
+      "text": "BEFORE",
+      "start_s": 8.155,
+      "end_s": 8.46,
+      "score": -0.019
+     },
+     {
+      "text": "THE",
+      "start_s": 8.525,
+      "end_s": 8.6,
+      "score": -0.0
+     },
+     {
+      "text": "TIME",
+      "start_s": 8.62,
+      "end_s": 8.9,
+      "score": -0.003
+     },
+     {
+      "text": "APPOINTED",
+      "start_s": 9.015,
+      "end_s": 9.4,
+      "score": -0.026
+     },
+     {
+      "text": "FOR",
+      "start_s": 9.47,
+      "end_s": 9.58,
+      "score": -0.0
+     },
+     {
+      "text": "THE",
+      "start_s": 9.625,
+      "end_s": 9.7,
+      "score": -0.002
+     },
+     {
+      "text": "DINNER",
+      "start_s": 9.735,
+      "end_s": 9.96,
+      "score": -0.001
+     },
+     {
+      "text": "THE",
+      "start_s": 11.18,
+      "end_s": 11.38,
+      "score": -0.0
+     },
+     {
+      "text": "NEW",
+      "start_s": 11.45,
+      "end_s": 11.58,
+      "score": -0.029
+     },
+     {
+      "text": "NUMBER",
+      "start_s": 11.685,
+      "end_s": 11.92,
+      "score": -0.055
+     },
+     {
+      "text": "OF",
+      "start_s": 12.015,
+      "end_s": 12.04,
+      "score": -0.0
+     },
+     {
+      "text": "A",
+      "start_s": 12.135,
+      "end_s": 12.14,
+      "score": -0.001
+     },
+     {
+      "text": "POPULAR",
+      "start_s": 12.185,
+      "end_s": 12.6,
+      "score": -0.015
+     },
+     {
+      "text": "WEEKLY",
+      "start_s": 12.655,
+      "end_s": 12.98,
+      "score": -0.001
+     },
+     {
+      "text": "JOURNAL",
+      "start_s": 13.04,
+      "end_s": 13.4,
+      "score": -0.053
+     },
+     {
+      "text": "HAD",
+      "start_s": 13.595,
+      "end_s": 13.78,
+      "score": -0.04
+     },
+     {
+      "text": "THAT",
+      "start_s": 13.955,
+      "end_s": 14.14,
+      "score": -0.001
+     },
+     {
+      "text": "DAY",
+      "start_s": 14.275,
+      "end_s": 14.5,
+      "score": -0.002
+     },
+     {
+      "text": "BEEN",
+      "start_s": 14.63,
+      "end_s": 14.78,
+      "score": -0.105
+     },
+     {
+      "text": "PUBLISHED",
+      "start_s": 14.84,
+      "end_s": 15.26,
+      "score": -0.063
+     },
+     {
+      "text": "RANDAL",
+      "start_s": 16.025,
+      "end_s": 16.34,
+      "score": -0.032
+     },
+     {
+      "text": "BOUGHT",
+      "start_s": 16.44,
+      "end_s": 16.66,
+      "score": -0.013
+     },
+     {
+      "text": "IT",
+      "start_s": 16.67,
+      "end_s": 16.84,
+      "score": -3.644
+     }
+    ],
+    "marks": [
+     {
+      "id": "dev03-1",
+      "word": 2,
+      "sample": 14320,
+      "end_sample": 17600,
+      "note": "retake from 'next day'"
+     },
+     {
+      "id": "dev03-2",
+      "word": 7,
+      "sample": 50800,
+      "end_sample": 56640,
+      "note": "retake from 'arranged his'"
+     },
+     {
+      "id": "dev03-3",
+      "word": 15,
+      "sample": 101360,
+      "end_sample": 107200,
+      "note": "retake from 'arrive at'"
+     },
+     {
+      "id": "dev03-4",
+      "word": 24,
+      "sample": 144240,
+      "end_sample": 150400,
+      "note": "retake from 'appointed for'"
+     },
+     {
+      "id": "dev03-5",
+      "word": 40,
+      "sample": 237440,
+      "end_sample": 244160,
+      "note": "retake from 'published randal'"
+     }
+    ]
+   },
+   {
+    "id": "dev04",
+    "reader": "5338",
+    "files": [
+     "dev-clean/5338/284437/5338-284437-0000.flac",
+     "dev-clean/5338/284437/5338-284437-0001.flac",
+     "dev-clean/5338/284437/5338-284437-0002.flac"
+    ],
+    "seconds": 17.09,
+    "words": [
+     {
+      "text": "IT",
+      "start_s": 0.415,
+      "end_s": 0.52,
+      "score": -0.0
+     },
+     {
+      "text": "HAD",
+      "start_s": 0.53,
+      "end_s": 0.68,
+      "score": -0.0
+     },
+     {
+      "text": "NO",
+      "start_s": 0.69,
+      "end_s": 0.88,
+      "score": -0.086
+     },
+     {
+      "text": "ORNAMENTATION",
+      "start_s": 0.98,
+      "end_s": 1.74,
+      "score": -0.041
+     },
+     {
+      "text": "BEING",
+      "start_s": 2.13,
+      "end_s": 2.5,
+      "score": -0.003
+     },
+     {
+      "text": "EXCEEDINGLY",
+      "start_s": 2.595,
+      "end_s": 3.22,
+      "score": -0.023
+     },
+     {
+      "text": "PLAIN",
+      "start_s": 3.32,
+      "end_s": 3.62,
+      "score": -0.028
+     },
+     {
+      "text": "IN",
+      "start_s": 3.715,
+      "end_s": 3.74,
+      "score": -0.019
+     },
+     {
+      "text": "APPEARANCE",
+      "start_s": 3.795,
+      "end_s": 4.24,
+      "score": -0.001
+     },
+     {
+      "text": "HERE",
+      "start_s": 5.11,
+      "end_s": 5.52,
+      "score": -0.012
+     },
+     {
+      "text": "SAID",
+      "start_s": 6.145,
+      "end_s": 6.36,
+      "score": -0.02
+     },
+     {
+      "text": "ONE",
+      "start_s": 6.39,
+      "end_s": 6.52,
+      "score": -0.0
+     },
+     {
+      "text": "OF",
+      "start_s": 6.565,
+      "end_s": 6.6,
+      "score": -0.0
+     },
+     {
+      "text": "THEIR",
+      "start_s": 6.635,
+      "end_s": 6.78,
+      "score": -0.003
+     },
+     {
+      "text": "GUIDES",
+      "start_s": 6.81,
+      "end_s": 7.2,
+      "score": -0.003
+     },
+     {
+      "text": "AS",
+      "start_s": 7.825,
+      "end_s": 7.9,
+      "score": -0.0
+     },
+     {
+      "text": "THE",
+      "start_s": 7.96,
+      "end_s": 8.02,
+      "score": -0.001
+     },
+     {
+      "text": "PROCESSION",
+      "start_s": 8.07,
+      "end_s": 8.48,
+      "score": -0.002
+     },
+     {
+      "text": "HALTED",
+      "start_s": 8.57,
+      "end_s": 9.0,
+      "score": -0.003
+     },
+     {
+      "text": "BEFORE",
+      "start_s": 9.08,
+      "end_s": 9.32,
+      "score": -0.003
+     },
+     {
+      "text": "THE",
+      "start_s": 9.36,
+      "end_s": 9.44,
+      "score": -0.001
+     },
+     {
+      "text": "LITTLE",
+      "start_s": 9.51,
+      "end_s": 9.7,
+      "score": -0.001
+     },
+     {
+      "text": "STONE",
+      "start_s": 9.715,
+      "end_s": 10.08,
+      "score": -0.0
+     },
+     {
+      "text": "BUILDING",
+      "start_s": 10.17,
+      "end_s": 10.52,
+      "score": -0.039
+     },
+     {
+      "text": "IS",
+      "start_s": 11.1,
+      "end_s": 11.26,
+      "score": -0.059
+     },
+     {
+      "text": "THE",
+      "start_s": 11.3,
+      "end_s": 11.38,
+      "score": -0.001
+     },
+     {
+      "text": "PALACE",
+      "start_s": 11.39,
+      "end_s": 11.86,
+      "score": -0.064
+     },
+     {
+      "text": "OF",
+      "start_s": 12.02,
+      "end_s": 12.1,
+      "score": -0.001
+     },
+     {
+      "text": "TOURMALINE",
+      "start_s": 12.145,
+      "end_s": 12.64,
+      "score": -0.385
+     },
+     {
+      "text": "WHO",
+      "start_s": 12.8,
+      "end_s": 12.92,
+      "score": -0.0
+     },
+     {
+      "text": "IS",
+      "start_s": 13.035,
+      "end_s": 13.06,
+      "score": -0.002
+     },
+     {
+      "text": "OUR",
+      "start_s": 13.085,
+      "end_s": 13.22,
+      "score": -0.0
+     },
+     {
+      "text": "QUEEN",
+      "start_s": 13.29,
+      "end_s": 13.6,
+      "score": -3.756
+     },
+     {
+      "text": "WHAT",
+      "start_s": 14.695,
+      "end_s": 15.02,
+      "score": -0.054
+     },
+     {
+      "text": "THAT",
+      "start_s": 15.535,
+      "end_s": 15.84,
+      "score": -0.001
+     },
+     {
+      "text": "LITTLE",
+      "start_s": 15.905,
+      "end_s": 16.2,
+      "score": -0.005
+     },
+     {
+      "text": "CABIN",
+      "start_s": 16.27,
+      "end_s": 16.76,
+      "score": -2.909
+     }
+    ],
+    "marks": [
+     {
+      "id": "dev04-1",
+      "word": 5,
+      "sample": 41520,
+      "end_sample": 51520,
+      "note": "retake from 'exceedingly plain'"
+     },
+     {
+      "id": "dev04-2",
+      "word": 9,
+      "sample": 81760,
+      "end_sample": 88320,
+      "note": "retake from 'here said'"
+     },
+     {
+      "id": "dev04-3",
+      "word": 17,
+      "sample": 129120,
+      "end_sample": 135680,
+      "note": "retake from 'procession halted'"
+     },
+     {
+      "id": "dev04-4",
+      "word": 23,
+      "sample": 162720,
+      "end_sample": 168320,
+      "note": "retake from 'building is'"
+     },
+     {
+      "id": "dev04-5",
+      "word": 33,
+      "sample": 235120,
+      "end_sample": 240320,
+      "note": "retake from 'what that'"
+     }
+    ]
+   }
+  ]
+ },
+ "test": {
+  "hash": "5908d2998b3c078b",
+  "takes": [
+   {
+    "id": "test01",
+    "reader": "237",
+    "files": [
+     "test-clean/237/134500/237-134500-0000.flac",
+     "test-clean/237/134500/237-134500-0001.flac",
+     "test-clean/237/134500/237-134500-0002.flac",
+     "test-clean/237/134500/237-134500-0003.flac"
+    ],
+    "seconds": 17.23,
+    "words": [
+     {
+      "text": "FRANK",
+      "start_s": 0.265,
+      "end_s": 0.64,
+      "score": -0.0
+     },
+     {
+      "text": "READ",
+      "start_s": 0.685,
+      "end_s": 0.92,
+      "score": -0.012
+     },
+     {
+      "text": "ENGLISH",
+      "start_s": 0.935,
+      "end_s": 1.32,
+      "score": -0.0
+     },
+     {
+      "text": "SLOWLY",
+      "start_s": 1.44,
+      "end_s": 1.84,
+      "score": -0.003
+     },
+     {
+      "text": "AND",
+      "start_s": 2.19,
+      "end_s": 2.3,
+      "score": -0.0
+     },
+     {
+      "text": "THE",
+      "start_s": 2.355,
+      "end_s": 2.42,
+      "score": -0.0
+     },
+     {
+      "text": "MORE",
+      "start_s": 2.43,
+      "end_s": 2.64,
+      "score": -0.043
+     },
+     {
+      "text": "HE",
+      "start_s": 2.71,
+      "end_s": 2.8,
+      "score": -0.0
+     },
+     {
+      "text": "READ",
+      "start_s": 2.88,
+      "end_s": 3.04,
+      "score": -0.0
+     },
+     {
+      "text": "ABOUT",
+      "start_s": 3.135,
+      "end_s": 3.32,
+      "score": -0.0
+     },
+     {
+      "text": "THIS",
+      "start_s": 3.36,
+      "end_s": 3.5,
+      "score": -0.004
+     },
+     {
+      "text": "DIVORCE",
+      "start_s": 3.56,
+      "end_s": 3.92,
+      "score": -0.019
+     },
+     {
+      "text": "CASE",
+      "start_s": 3.975,
+      "end_s": 4.26,
+      "score": -0.0
+     },
+     {
+      "text": "THE",
+      "start_s": 4.57,
+      "end_s": 4.66,
+      "score": -0.154
+     },
+     {
+      "text": "ANGRIER",
+      "start_s": 4.7,
+      "end_s": 5.2,
+      "score": -0.023
+     },
+     {
+      "text": "HE",
+      "start_s": 5.305,
+      "end_s": 5.38,
+      "score": -0.0
+     },
+     {
+      "text": "GREW",
+      "start_s": 5.44,
+      "end_s": 5.76,
+      "score": -5.505
+     },
+     {
+      "text": "MARIE",
+      "start_s": 7.005,
+      "end_s": 7.4,
+      "score": -0.011
+     },
+     {
+      "text": "SIGHED",
+      "start_s": 7.53,
+      "end_s": 8.04,
+      "score": -2.327
+     },
+     {
+      "text": "A",
+      "start_s": 8.97,
+      "end_s": 9.06,
+      "score": -0.0
+     },
+     {
+      "text": "BRISK",
+      "start_s": 9.11,
+      "end_s": 9.32,
+      "score": -0.074
+     },
+     {
+      "text": "WIND",
+      "start_s": 9.385,
+      "end_s": 9.64,
+      "score": -0.0
+     },
+     {
+      "text": "HAD",
+      "start_s": 9.69,
+      "end_s": 9.84,
+      "score": -0.0
+     },
+     {
+      "text": "COME",
+      "start_s": 9.905,
+      "end_s": 10.08,
+      "score": -0.124
+     },
+     {
+      "text": "UP",
+      "start_s": 10.235,
+      "end_s": 10.3,
+      "score": -0.179
+     },
+     {
+      "text": "AND",
+      "start_s": 10.355,
+      "end_s": 10.52,
+      "score": -0.014
+     },
+     {
+      "text": "WAS",
+      "start_s": 10.59,
+      "end_s": 10.72,
+      "score": -0.001
+     },
+     {
+      "text": "DRIVING",
+      "start_s": 10.79,
+      "end_s": 11.16,
+      "score": -0.001
+     },
+     {
+      "text": "PUFFY",
+      "start_s": 11.28,
+      "end_s": 11.52,
+      "score": -0.0
+     },
+     {
+      "text": "WHITE",
+      "start_s": 11.63,
+      "end_s": 11.84,
+      "score": -0.061
+     },
+     {
+      "text": "CLOUDS",
+      "start_s": 11.92,
+      "end_s": 12.32,
+      "score": -0.001
+     },
+     {
+      "text": "ACROSS",
+      "start_s": 12.415,
+      "end_s": 12.68,
+      "score": -0.018
+     },
+     {
+      "text": "THE",
+      "start_s": 12.74,
+      "end_s": 12.82,
+      "score": -0.131
+     },
+     {
+      "text": "SKY",
+      "start_s": 12.84,
+      "end_s": 13.18,
+      "score": -0.0
+     },
+     {
+      "text": "THE",
+      "start_s": 14.42,
+      "end_s": 14.5,
+      "score": -0.003
+     },
+     {
+      "text": "ORCHARD",
+      "start_s": 14.56,
+      "end_s": 14.88,
+      "score": -0.019
+     },
+     {
+      "text": "WAS",
+      "start_s": 14.89,
+      "end_s": 15.02,
+      "score": -0.0
+     },
+     {
+      "text": "SPARKLING",
+      "start_s": 15.135,
+      "end_s": 15.64,
+      "score": -0.001
+     },
+     {
+      "text": "AND",
+      "start_s": 15.69,
+      "end_s": 15.82,
+      "score": -0.003
+     },
+     {
+      "text": "RIPPLING",
+      "start_s": 15.915,
+      "end_s": 16.28,
+      "score": -0.028
+     },
+     {
+      "text": "IN",
+      "start_s": 16.375,
+      "end_s": 16.4,
+      "score": -0.001
+     },
+     {
+      "text": "THE",
+      "start_s": 16.455,
+      "end_s": 16.54,
+      "score": -0.0
+     },
+     {
+      "text": "SUN",
+      "start_s": 16.61,
+      "end_s": 16.94,
+      "score": -5.44
+     }
+    ],
+    "marks": [
+     {
+      "id": "test01-1",
+      "word": 6,
+      "sample": 38880,
+      "end_sample": 42240,
+      "note": "retake from 'more he'"
+     },
+     {
+      "id": "test01-2",
+      "word": 17,
+      "sample": 112080,
+      "end_sample": 118400,
+      "note": "retake from 'marie sighed'"
+     },
+     {
+      "id": "test01-3",
+      "word": 20,
+      "sample": 145760,
+      "end_sample": 149120,
+      "note": "retake from 'brisk wind'"
+     },
+     {
+      "id": "test01-4",
+      "word": 28,
+      "sample": 180480,
+      "end_sample": 184320,
+      "note": "retake from 'puffy white'"
+     },
+     {
+      "id": "test01-5",
+      "word": 35,
+      "sample": 232960,
+      "end_sample": 238080,
+      "note": "retake from 'orchard was'"
+     }
+    ]
+   },
+   {
+    "id": "test02",
+    "reader": "2094",
+    "files": [
+     "test-clean/2094/142345/2094-142345-0000.flac"
+    ],
+    "seconds": 22.57,
+    "words": [
+     {
+      "text": "IT",
+      "start_s": 0.505,
+      "end_s": 0.62,
+      "score": -0.001
+     },
+     {
+      "text": "IS",
+      "start_s": 0.63,
+      "end_s": 0.74,
+      "score": -0.015
+     },
+     {
+      "text": "A",
+      "start_s": 0.795,
+      "end_s": 0.8,
+      "score": -0.003
+     },
+     {
+      "text": "VERY",
+      "start_s": 0.835,
+      "end_s": 1.0,
+      "score": -0.0
+     },
+     {
+      "text": "FINE",
+      "start_s": 1.08,
+      "end_s": 1.3,
+      "score": -0.0
+     },
+     {
+      "text": "OLD",
+      "start_s": 1.335,
+      "end_s": 1.5,
+      "score": -0.003
+     },
+     {
+      "text": "PLACE",
+      "start_s": 1.575,
+      "end_s": 1.9,
+      "score": -0.054
+     },
+     {
+      "text": "OF",
+      "start_s": 2.23,
+      "end_s": 2.3,
+      "score": -0.01
+     },
+     {
+      "text": "RED",
+      "start_s": 2.405,
+      "end_s": 2.58,
+      "score": -0.001
+     },
+     {
+      "text": "BRICK",
+      "start_s": 2.69,
+      "end_s": 2.94,
+      "score": -0.001
+     },
+     {
+      "text": "SOFTENED",
+      "start_s": 3.695,
+      "end_s": 4.28,
+      "score": -0.04
+     },
+     {
+      "text": "BY",
+      "start_s": 4.37,
+      "end_s": 4.5,
+      "score": -0.121
+     },
+     {
+      "text": "A",
+      "start_s": 4.59,
+      "end_s": 4.6,
+      "score": -0.006
+     },
+     {
+      "text": "PALE",
+      "start_s": 4.665,
+      "end_s": 5.06,
+      "score": -0.0
+     },
+     {
+      "text": "POWDERY",
+      "start_s": 5.5,
+      "end_s": 5.94,
+      "score": -0.075
+     },
+     {
+      "text": "LICHEN",
+      "start_s": 5.975,
+      "end_s": 6.36,
+      "score": -0.009
+     },
+     {
+      "text": "WHICH",
+      "start_s": 7.495,
+      "end_s": 7.68,
+      "score": -0.0
+     },
+     {
+      "text": "HAS",
+      "start_s": 7.715,
+      "end_s": 7.9,
+      "score": -0.001
+     },
+     {
+      "text": "DISPERSED",
+      "start_s": 8.055,
+      "end_s": 8.54,
+      "score": -0.017
+     },
+     {
+      "text": "ITSELF",
+      "start_s": 8.635,
+      "end_s": 9.04,
+      "score": -0.012
+     },
+     {
+      "text": "WITH",
+      "start_s": 9.205,
+      "end_s": 9.48,
+      "score": -0.022
+     },
+     {
+      "text": "HAPPY",
+      "start_s": 9.545,
+      "end_s": 9.86,
+      "score": -0.003
+     },
+     {
+      "text": "IRREGULARITY",
+      "start_s": 9.975,
+      "end_s": 10.82,
+      "score": -0.001
+     },
+     {
+      "text": "SO",
+      "start_s": 11.595,
+      "end_s": 11.74,
+      "score": -0.009
+     },
+     {
+      "text": "AS",
+      "start_s": 11.87,
+      "end_s": 11.9,
+      "score": -0.0
+     },
+     {
+      "text": "TO",
+      "start_s": 11.985,
+      "end_s": 12.06,
+      "score": -0.0
+     },
+     {
+      "text": "BRING",
+      "start_s": 12.135,
+      "end_s": 12.3,
+      "score": -0.003
+     },
+     {
+      "text": "THE",
+      "start_s": 12.395,
+      "end_s": 12.48,
+      "score": -0.0
+     },
+     {
+      "text": "RED",
+      "start_s": 12.535,
+      "end_s": 12.72,
+      "score": -0.001
+     },
+     {
+      "text": "BRICK",
+      "start_s": 12.845,
+      "end_s": 13.08,
+      "score": -0.0
+     },
+     {
+      "text": "INTO",
+      "start_s": 13.35,
+      "end_s": 13.72,
+      "score": -0.021
+     },
+     {
+      "text": "TERMS",
+      "start_s": 13.77,
+      "end_s": 14.1,
+      "score": -0.031
+     },
+     {
+      "text": "OF",
+      "start_s": 14.195,
+      "end_s": 14.22,
+      "score": -0.0
+     },
+     {
+      "text": "FRIENDLY",
+      "start_s": 14.33,
+      "end_s": 14.7,
+      "score": -0.019
+     },
+     {
+      "text": "COMPANIONSHIP",
+      "start_s": 14.87,
+      "end_s": 15.78,
+      "score": -0.036
+     },
+     {
+      "text": "WITH",
+      "start_s": 16.15,
+      "end_s": 16.48,
+      "score": -0.0
+     },
+     {
+      "text": "THE",
+      "start_s": 16.505,
+      "end_s": 16.58,
+      "score": -0.006
+     },
+     {
+      "text": "LIMESTONE",
+      "start_s": 16.61,
+      "end_s": 17.18,
+      "score": -0.055
+     },
+     {
+      "text": "ORNAMENTS",
+      "start_s": 17.25,
+      "end_s": 17.72,
+      "score": -0.056
+     },
+     {
+      "text": "SURROUNDING",
+      "start_s": 17.87,
+      "end_s": 18.5,
+      "score": -0.002
+     },
+     {
+      "text": "THE",
+      "start_s": 18.595,
+      "end_s": 18.66,
+      "score": -0.077
+     },
+     {
+      "text": "THREE",
+      "start_s": 18.675,
+      "end_s": 18.9,
+      "score": -0.032
+     },
+     {
+      "text": "GABLES",
+      "start_s": 18.95,
+      "end_s": 19.38,
+      "score": -0.036
+     },
+     {
+      "text": "THE",
+      "start_s": 19.825,
+      "end_s": 20.08,
+      "score": -0.0
+     },
+     {
+      "text": "WINDOWS",
+      "start_s": 20.145,
+      "end_s": 20.56,
+      "score": -0.006
+     },
+     {
+      "text": "AND",
+      "start_s": 21.04,
+      "end_s": 21.14,
+      "score": -0.0
+     },
+     {
+      "text": "THE",
+      "start_s": 21.185,
+      "end_s": 21.24,
+      "score": -0.009
+     },
+     {
+      "text": "DOOR",
+      "start_s": 21.255,
+      "end_s": 21.44,
+      "score": -0.085
+     },
+     {
+      "text": "PLACE",
+      "start_s": 21.495,
+      "end_s": 21.8,
+      "score": -0.0
+     }
+    ],
+    "marks": [
+     {
+      "id": "test02-1",
+      "word": 4,
+      "sample": 17280,
+      "end_sample": 20800,
+      "note": "retake from 'fine old'"
+     },
+     {
+      "id": "test02-2",
+      "word": 15,
+      "sample": 95600,
+      "end_sample": 101760,
+      "note": "retake from 'lichen which'"
+     },
+     {
+      "id": "test02-3",
+      "word": 19,
+      "sample": 138160,
+      "end_sample": 144640,
+      "note": "retake from 'itself with'"
+     },
+     {
+      "id": "test02-4",
+      "word": 34,
+      "sample": 237920,
+      "end_sample": 252480,
+      "note": "retake from 'companionship with'"
+     },
+     {
+      "id": "test02-5",
+      "word": 41,
+      "sample": 298800,
+      "end_sample": 302400,
+      "note": "retake from 'three gables'"
+     }
+    ]
+   },
+   {
+    "id": "test03",
+    "reader": "8463",
+    "files": [
+     "test-clean/8463/294825/8463-294825-0000.flac",
+     "test-clean/8463/294825/8463-294825-0001.flac",
+     "test-clean/8463/294825/8463-294825-0002.flac"
+    ],
+    "seconds": 21.76,
+    "words": [
+     {
+      "text": "IT'S",
+      "start_s": 0.32,
+      "end_s": 0.5,
+      "score": -0.057
+     },
+     {
+      "text": "ALMOST",
+      "start_s": 0.52,
+      "end_s": 0.96,
+      "score": -0.023
+     },
+     {
+      "text": "BEYOND",
+      "start_s": 1.13,
+      "end_s": 1.46,
+      "score": -0.001
+     },
+     {
+      "text": "CONJECTURE",
+      "start_s": 1.545,
+      "end_s": 2.24,
+      "score": -2.412
+     },
+     {
+      "text": "THIS",
+      "start_s": 3.425,
+      "end_s": 3.565,
+      "score": -0.0
+     },
+     {
+      "text": "REALITY",
+      "start_s": 3.65,
+      "end_s": 4.105,
+      "score": -0.077
+     },
+     {
+      "text": "BEGINS",
+      "start_s": 4.185,
+      "end_s": 4.545,
+      "score": -0.047
+     },
+     {
+      "text": "TO",
+      "start_s": 4.595,
+      "end_s": 4.665,
+      "score": -0.163
+     },
+     {
+      "text": "EXPLAIN",
+      "start_s": 4.76,
+      "end_s": 5.165,
+      "score": -0.063
+     },
+     {
+      "text": "THE",
+      "start_s": 5.285,
+      "end_s": 5.345,
+      "score": -0.001
+     },
+     {
+      "text": "DARK",
+      "start_s": 5.405,
+      "end_s": 5.625,
+      "score": -0.073
+     },
+     {
+      "text": "POWER",
+      "start_s": 5.775,
+      "end_s": 6.205,
+      "score": -0.103
+     },
+     {
+      "text": "AND",
+      "start_s": 6.33,
+      "end_s": 6.445,
+      "score": -0.001
+     },
+     {
+      "text": "OTHERWORLDLY",
+      "start_s": 6.47,
+      "end_s": 7.225,
+      "score": -0.076
+     },
+     {
+      "text": "FASCINATION",
+      "start_s": 7.27,
+      "end_s": 8.085,
+      "score": -0.084
+     },
+     {
+      "text": "OF",
+      "start_s": 8.22,
+      "end_s": 8.325,
+      "score": -0.0
+     },
+     {
+      "text": "TWENTY",
+      "start_s": 8.385,
+      "end_s": 8.625,
+      "score": -0.0
+     },
+     {
+      "text": "THOUSAND",
+      "start_s": 8.69,
+      "end_s": 9.045,
+      "score": -0.019
+     },
+     {
+      "text": "LEAGUES",
+      "start_s": 9.125,
+      "end_s": 9.485,
+      "score": -0.039
+     },
+     {
+      "text": "UNDER",
+      "start_s": 9.545,
+      "end_s": 9.785,
+      "score": -0.001
+     },
+     {
+      "text": "THE",
+      "start_s": 9.825,
+      "end_s": 9.905,
+      "score": -0.004
+     },
+     {
+      "text": "SEAS",
+      "start_s": 10.015,
+      "end_s": 10.365,
+      "score": -0.021
+     },
+     {
+      "text": "FIRST",
+      "start_s": 11.62,
+      "end_s": 11.96,
+      "score": -0.008
+     },
+     {
+      "text": "AS",
+      "start_s": 11.985,
+      "end_s": 12.12,
+      "score": -0.0
+     },
+     {
+      "text": "A",
+      "start_s": 12.215,
+      "end_s": 12.22,
+      "score": -0.004
+     },
+     {
+      "text": "PARIS",
+      "start_s": 12.26,
+      "end_s": 12.64,
+      "score": -0.101
+     },
+     {
+      "text": "STOCKBROKER",
+      "start_s": 12.735,
+      "end_s": 13.42,
+      "score": -0.039
+     },
+     {
+      "text": "LATER",
+      "start_s": 13.89,
+      "end_s": 14.18,
+      "score": -0.107
+     },
+     {
+      "text": "AS",
+      "start_s": 14.24,
+      "end_s": 14.36,
+      "score": -0.004
+     },
+     {
+      "text": "A",
+      "start_s": 14.395,
+      "end_s": 14.46,
+      "score": -0.013
+     },
+     {
+      "text": "CELEBRATED",
+      "start_s": 14.515,
+      "end_s": 15.04,
+      "score": -0.059
+     },
+     {
+      "text": "AUTHOR",
+      "start_s": 15.055,
+      "end_s": 15.52,
+      "score": -0.002
+     },
+     {
+      "text": "AND",
+      "start_s": 15.57,
+      "end_s": 15.72,
+      "score": -0.0
+     },
+     {
+      "text": "YACHTSMAN",
+      "start_s": 15.76,
+      "end_s": 16.34,
+      "score": -0.081
+     },
+     {
+      "text": "HE",
+      "start_s": 16.795,
+      "end_s": 16.9,
+      "score": -0.003
+     },
+     {
+      "text": "WENT",
+      "start_s": 16.945,
+      "end_s": 17.12,
+      "score": -0.113
+     },
+     {
+      "text": "ON",
+      "start_s": 17.16,
+      "end_s": 17.28,
+      "score": -0.006
+     },
+     {
+      "text": "FREQUENT",
+      "start_s": 17.33,
+      "end_s": 17.76,
+      "score": -0.0
+     },
+     {
+      "text": "VOYAGES",
+      "start_s": 17.84,
+      "end_s": 18.4,
+      "score": -0.032
+     },
+     {
+      "text": "TO",
+      "start_s": 18.9,
+      "end_s": 19.0,
+      "score": -0.0
+     },
+     {
+      "text": "BRITAIN",
+      "start_s": 19.07,
+      "end_s": 19.44,
+      "score": -0.037
+     },
+     {
+      "text": "AMERICA",
+      "start_s": 19.695,
+      "end_s": 20.24,
+      "score": -0.048
+     },
+     {
+      "text": "THE",
+      "start_s": 20.505,
+      "end_s": 20.6,
+      "score": -0.001
+     },
+     {
+      "text": "MEDITERRANEAN",
+      "start_s": 20.66,
+      "end_s": 21.46,
+      "score": -1.256
+     }
+    ],
+    "marks": [
+     {
+      "id": "test03-1",
+      "word": 2,
+      "sample": 18080,
+      "end_sample": 23360,
+      "note": "retake from 'beyond conjecture'"
+     },
+     {
+      "id": "test03-2",
+      "word": 8,
+      "sample": 76160,
+      "end_sample": 82640,
+      "note": "retake from 'explain the'"
+     },
+     {
+      "id": "test03-3",
+      "word": 16,
+      "sample": 134160,
+      "end_sample": 138000,
+      "note": "retake from 'twenty thousand'"
+     },
+     {
+      "id": "test03-4",
+      "word": 30,
+      "sample": 232240,
+      "end_sample": 240640,
+      "note": "retake from 'celebrated author'"
+     },
+     {
+      "id": "test03-5",
+      "word": 38,
+      "sample": 285440,
+      "end_sample": 294400,
+      "note": "retake from 'voyages to'"
+     }
+    ]
+   },
+   {
+    "id": "test04",
+    "reader": "5639",
+    "files": [
+     "test-clean/5639/40744/5639-40744-0000.flac"
+    ],
+    "seconds": 15.77,
+    "words": [
+     {
+      "text": "ELEVEN",
+      "start_s": 0.485,
+      "end_s": 0.78,
+      "score": -0.005
+     },
+     {
+      "text": "O'CLOCK",
+      "start_s": 0.855,
+      "end_s": 1.16,
+      "score": -0.012
+     },
+     {
+      "text": "HAD",
+      "start_s": 1.205,
+      "end_s": 1.34,
+      "score": -0.0
+     },
+     {
+      "text": "STRUCK",
+      "start_s": 1.355,
+      "end_s": 1.68,
+      "score": -0.025
+     },
+     {
+      "text": "IT",
+      "start_s": 2.325,
+      "end_s": 2.42,
+      "score": -0.0
+     },
+     {
+      "text": "WAS",
+      "start_s": 2.46,
+      "end_s": 2.56,
+      "score": -0.037
+     },
+     {
+      "text": "A",
+      "start_s": 2.655,
+      "end_s": 2.66,
+      "score": -0.001
+     },
+     {
+      "text": "FINE",
+      "start_s": 2.745,
+      "end_s": 2.98,
+      "score": -0.0
+     },
+     {
+      "text": "CLEAR",
+      "start_s": 3.045,
+      "end_s": 3.3,
+      "score": -0.055
+     },
+     {
+      "text": "NIGHT",
+      "start_s": 3.325,
+      "end_s": 3.62,
+      "score": -0.031
+     },
+     {
+      "text": "THEY",
+      "start_s": 4.045,
+      "end_s": 4.16,
+      "score": -0.094
+     },
+     {
+      "text": "WERE",
+      "start_s": 4.195,
+      "end_s": 4.3,
+      "score": -0.042
+     },
+     {
+      "text": "THE",
+      "start_s": 4.315,
+      "end_s": 4.4,
+      "score": -0.002
+     },
+     {
+      "text": "ONLY",
+      "start_s": 4.45,
+      "end_s": 4.74,
+      "score": -0.03
+     },
+     {
+      "text": "PERSONS",
+      "start_s": 4.795,
+      "end_s": 5.22,
+      "score": -0.007
+     },
+     {
+      "text": "ON",
+      "start_s": 5.24,
+      "end_s": 5.34,
+      "score": -0.0
+     },
+     {
+      "text": "THE",
+      "start_s": 5.405,
+      "end_s": 5.46,
+      "score": -0.0
+     },
+     {
+      "text": "ROAD",
+      "start_s": 5.485,
+      "end_s": 5.72,
+      "score": -0.045
+     },
+     {
+      "text": "AND",
+      "start_s": 6.24,
+      "end_s": 6.44,
+      "score": -0.0
+     },
+     {
+      "text": "THEY",
+      "start_s": 6.485,
+      "end_s": 6.6,
+      "score": -0.013
+     },
+     {
+      "text": "SAUNTERED",
+      "start_s": 6.715,
+      "end_s": 7.06,
+      "score": -0.049
+     },
+     {
+      "text": "LEISURELY",
+      "start_s": 7.075,
+      "end_s": 7.6,
+      "score": -0.04
+     },
+     {
+      "text": "ALONG",
+      "start_s": 7.68,
+      "end_s": 7.94,
+      "score": -0.019
+     },
+     {
+      "text": "TO",
+      "start_s": 8.385,
+      "end_s": 8.52,
+      "score": -0.005
+     },
+     {
+      "text": "AVOID",
+      "start_s": 8.575,
+      "end_s": 8.82,
+      "score": -0.012
+     },
+     {
+      "text": "PAYING",
+      "start_s": 8.9,
+      "end_s": 9.18,
+      "score": -0.013
+     },
+     {
+      "text": "THE",
+      "start_s": 9.225,
+      "end_s": 9.3,
+      "score": -0.0
+     },
+     {
+      "text": "PRICE",
+      "start_s": 9.345,
+      "end_s": 9.66,
+      "score": -0.012
+     },
+     {
+      "text": "OF",
+      "start_s": 9.71,
+      "end_s": 9.78,
+      "score": -0.0
+     },
+     {
+      "text": "FATIGUE",
+      "start_s": 9.87,
+      "end_s": 10.34,
+      "score": -0.013
+     },
+     {
+      "text": "FOR",
+      "start_s": 10.455,
+      "end_s": 10.54,
+      "score": -0.0
+     },
+     {
+      "text": "THE",
+      "start_s": 10.585,
+      "end_s": 10.66,
+      "score": -0.002
+     },
+     {
+      "text": "RECREATION",
+      "start_s": 10.7,
+      "end_s": 11.26,
+      "score": -0.023
+     },
+     {
+      "text": "PROVIDED",
+      "start_s": 11.645,
+      "end_s": 12.12,
+      "score": -0.009
+     },
+     {
+      "text": "FOR",
+      "start_s": 12.195,
+      "end_s": 12.32,
+      "score": -0.0
+     },
+     {
+      "text": "THE",
+      "start_s": 12.375,
+      "end_s": 12.44,
+      "score": -0.001
+     },
+     {
+      "text": "TOLEDANS",
+      "start_s": 12.485,
+      "end_s": 12.98,
+      "score": -0.463
+     },
+     {
+      "text": "IN",
+      "start_s": 13.145,
+      "end_s": 13.18,
+      "score": -0.003
+     },
+     {
+      "text": "THEIR",
+      "start_s": 13.25,
+      "end_s": 13.36,
+      "score": -3.859
+     },
+     {
+      "text": "VALLEY",
+      "start_s": 13.37,
+      "end_s": 13.64,
+      "score": -0.001
+     },
+     {
+      "text": "OR",
+      "start_s": 14.015,
+      "end_s": 14.16,
+      "score": -0.0
+     },
+     {
+      "text": "ON",
+      "start_s": 14.275,
+      "end_s": 14.3,
+      "score": -0.0
+     },
+     {
+      "text": "THE",
+      "start_s": 14.355,
+      "end_s": 14.42,
+      "score": -0.0
+     },
+     {
+      "text": "BANKS",
+      "start_s": 14.495,
+      "end_s": 14.8,
+      "score": -0.015
+     },
+     {
+      "text": "OF",
+      "start_s": 14.855,
+      "end_s": 14.9,
+      "score": -0.001
+     },
+     {
+      "text": "THEIR",
+      "start_s": 14.94,
+      "end_s": 15.08,
+      "score": -0.076
+     },
+     {
+      "text": "RIVER",
+      "start_s": 15.115,
+      "end_s": 15.36,
+      "score": -0.023
+     }
+    ],
+    "marks": [
+     {
+      "id": "test04-1",
+      "word": 3,
+      "sample": 21680,
+      "end_sample": 26880,
+      "note": "retake from 'struck it'"
+     },
+     {
+      "id": "test04-2",
+      "word": 17,
+      "sample": 87760,
+      "end_sample": 91520,
+      "note": "retake from 'road and'"
+     },
+     {
+      "id": "test04-3",
+      "word": 27,
+      "sample": 149520,
+      "end_sample": 154560,
+      "note": "retake from 'price of'"
+     },
+     {
+      "id": "test04-4",
+      "word": 39,
+      "sample": 213920,
+      "end_sample": 218240,
+      "note": "retake from 'valley or'"
+     }
+    ]
+   },
+   {
+    "id": "test05",
+    "reader": "2300",
+    "files": [
+     "test-clean/2300/131720/2300-131720-0000.flac",
+     "test-clean/2300/131720/2300-131720-0001.flac"
+    ],
+    "seconds": 20.06,
+    "words": [
+     {
+      "text": "THE",
+      "start_s": 0.1,
+      "end_s": 0.3,
+      "score": -0.053
+     },
+     {
+      "text": "PARIS",
+      "start_s": 0.34,
+      "end_s": 0.68,
+      "score": -0.019
+     },
+     {
+      "text": "PLANT",
+      "start_s": 0.79,
+      "end_s": 1.08,
+      "score": -0.053
+     },
+     {
+      "text": "LIKE",
+      "start_s": 1.29,
+      "end_s": 1.6,
+      "score": -0.007
+     },
+     {
+      "text": "THAT",
+      "start_s": 1.665,
+      "end_s": 1.84,
+      "score": -0.001
+     },
+     {
+      "text": "AT",
+      "start_s": 1.855,
+      "end_s": 1.96,
+      "score": -2.008
+     },
+     {
+      "text": "THE",
+      "start_s": 2.0,
+      "end_s": 2.08,
+      "score": -0.001
+     },
+     {
+      "text": "CRYSTAL",
+      "start_s": 2.12,
+      "end_s": 2.46,
+      "score": -0.008
+     },
+     {
+      "text": "PALACE",
+      "start_s": 2.55,
+      "end_s": 2.94,
+      "score": -0.0
+     },
+     {
+      "text": "WAS",
+      "start_s": 3.23,
+      "end_s": 3.38,
+      "score": -0.08
+     },
+     {
+      "text": "A",
+      "start_s": 3.495,
+      "end_s": 3.5,
+      "score": -0.0
+     },
+     {
+      "text": "TEMPORARY",
+      "start_s": 3.56,
+      "end_s": 4.18,
+      "score": -0.002
+     },
+     {
+      "text": "EXHIBIT",
+      "start_s": 4.295,
+      "end_s": 4.66,
+      "score": -0.002
+     },
+     {
+      "text": "THE",
+      "start_s": 5.875,
+      "end_s": 5.95,
+      "score": -0.0
+     },
+     {
+      "text": "LONDON",
+      "start_s": 6.02,
+      "end_s": 6.31,
+      "score": -0.084
+     },
+     {
+      "text": "PLANT",
+      "start_s": 6.41,
+      "end_s": 6.69,
+      "score": -0.014
+     },
+     {
+      "text": "WAS",
+      "start_s": 6.725,
+      "end_s": 6.99,
+      "score": -0.004
+     },
+     {
+      "text": "LESS",
+      "start_s": 7.12,
+      "end_s": 7.37,
+      "score": -0.0
+     },
+     {
+      "text": "TEMPORARY",
+      "start_s": 7.43,
+      "end_s": 8.01,
+      "score": -0.047
+     },
+     {
+      "text": "BUT",
+      "start_s": 8.385,
+      "end_s": 8.57,
+      "score": -0.069
+     },
+     {
+      "text": "NOT",
+      "start_s": 8.605,
+      "end_s": 8.79,
+      "score": -0.038
+     },
+     {
+      "text": "PERMANENT",
+      "start_s": 8.835,
+      "end_s": 9.25,
+      "score": -0.08
+     },
+     {
+      "text": "SUPPLYING",
+      "start_s": 9.75,
+      "end_s": 10.39,
+      "score": -0.012
+     },
+     {
+      "text": "BEFORE",
+      "start_s": 10.495,
+      "end_s": 10.81,
+      "score": -0.0
+     },
+     {
+      "text": "IT",
+      "start_s": 10.86,
+      "end_s": 10.91,
+      "score": -0.023
+     },
+     {
+      "text": "WAS",
+      "start_s": 10.92,
+      "end_s": 11.07,
+      "score": -0.0
+     },
+     {
+      "text": "TORN",
+      "start_s": 11.16,
+      "end_s": 11.41,
+      "score": -0.002
+     },
+     {
+      "text": "OUT",
+      "start_s": 11.415,
+      "end_s": 11.67,
+      "score": -0.05
+     },
+     {
+      "text": "NO",
+      "start_s": 11.985,
+      "end_s": 12.27,
+      "score": -0.01
+     },
+     {
+      "text": "FEWER",
+      "start_s": 12.45,
+      "end_s": 12.77,
+      "score": -0.037
+     },
+     {
+      "text": "THAN",
+      "start_s": 12.895,
+      "end_s": 13.01,
+      "score": -0.115
+     },
+     {
+      "text": "THREE",
+      "start_s": 13.15,
+      "end_s": 13.49,
+      "score": -0.0
+     },
+     {
+      "text": "THOUSAND",
+      "start_s": 13.64,
+      "end_s": 14.11,
+      "score": -0.024
+     },
+     {
+      "text": "LAMPS",
+      "start_s": 14.145,
+      "end_s": 14.55,
+      "score": -0.065
+     },
+     {
+      "text": "IN",
+      "start_s": 14.65,
+      "end_s": 14.77,
+      "score": -0.092
+     },
+     {
+      "text": "HOTELS",
+      "start_s": 14.8,
+      "end_s": 15.41,
+      "score": -0.066
+     },
+     {
+      "text": "CHURCHES",
+      "start_s": 15.605,
+      "end_s": 16.05,
+      "score": -0.018
+     },
+     {
+      "text": "STORES",
+      "start_s": 16.205,
+      "end_s": 16.63,
+      "score": -0.0
+     },
+     {
+      "text": "AND",
+      "start_s": 16.665,
+      "end_s": 16.81,
+      "score": -0.057
+     },
+     {
+      "text": "DWELLINGS",
+      "start_s": 16.845,
+      "end_s": 17.31,
+      "score": -0.001
+     },
+     {
+      "text": "IN",
+      "start_s": 17.675,
+      "end_s": 17.77,
+      "score": -0.299
+     },
+     {
+      "text": "THE",
+      "start_s": 17.84,
+      "end_s": 17.91,
+      "score": -0.0
+     },
+     {
+      "text": "VICINITY",
+      "start_s": 17.95,
+      "end_s": 18.45,
+      "score": -0.005
+     },
+     {
+      "text": "OF",
+      "start_s": 18.525,
+      "end_s": 18.55,
+      "score": -0.001
+     },
+     {
+      "text": "HOLBORN",
+      "start_s": 18.58,
+      "end_s": 19.05,
+      "score": -0.073
+     },
+     {
+      "text": "VIADUCT",
+      "start_s": 19.145,
+      "end_s": 19.63,
+      "score": -1.648
+     }
+    ],
+    "marks": [
+     {
+      "id": "test05-1",
+      "word": 7,
+      "sample": 33920,
+      "end_sample": 39360,
+      "note": "retake from 'crystal palace'"
+     },
+     {
+      "id": "test05-2",
+      "word": 21,
+      "sample": 141360,
+      "end_sample": 148000,
+      "note": "retake from 'permanent supplying'"
+     },
+     {
+      "id": "test05-3",
+      "word": 29,
+      "sample": 199200,
+      "end_sample": 204320,
+      "note": "retake from 'fewer than'"
+     },
+     {
+      "id": "test05-4",
+      "word": 37,
+      "sample": 259280,
+      "end_sample": 266080,
+      "note": "retake from 'stores and'"
+     },
+     {
+      "id": "test05-5",
+      "word": 44,
+      "sample": 297280,
+      "end_sample": 304800,
+      "note": "retake from 'holborn viaduct'"
+     }
+    ]
+   },
+   {
+    "id": "test06",
+    "reader": "6930",
+    "files": [
+     "test-clean/6930/75918/6930-75918-0000.flac",
+     "test-clean/6930/75918/6930-75918-0001.flac"
+    ],
+    "seconds": 18.08,
+    "words": [
+     {
+      "text": "CONCORD",
+      "start_s": 0.52,
+      "end_s": 1.12,
+      "score": -0.035
+     },
+     {
+      "text": "RETURNED",
+      "start_s": 1.195,
+      "end_s": 1.62,
+      "score": -0.013
+     },
+     {
+      "text": "TO",
+      "start_s": 1.65,
+      "end_s": 1.72,
+      "score": -0.027
+     },
+     {
+      "text": "ITS",
+      "start_s": 1.815,
+      "end_s": 1.9,
+      "score": -0.021
+     },
+     {
+      "text": "PLACE",
+      "start_s": 1.96,
+      "end_s": 2.22,
+      "score": -0.032
+     },
+     {
+      "text": "AMIDST",
+      "start_s": 2.28,
+      "end_s": 2.64,
+      "score": -0.074
+     },
+     {
+      "text": "THE",
+      "start_s": 2.735,
+      "end_s": 2.82,
+      "score": -0.001
+     },
+     {
+      "text": "TENTS",
+      "start_s": 2.87,
+      "end_s": 3.2,
+      "score": -0.013
+     },
+     {
+      "text": "THE",
+      "start_s": 4.13,
+      "end_s": 4.215,
+      "score": -0.0
+     },
+     {
+      "text": "ENGLISH",
+      "start_s": 4.245,
+      "end_s": 4.655,
+      "score": -0.031
+     },
+     {
+      "text": "FORWARDED",
+      "start_s": 4.81,
+      "end_s": 5.115,
+      "score": -4.28
+     },
+     {
+      "text": "TO",
+      "start_s": 5.22,
+      "end_s": 5.355,
+      "score": -0.166
+     },
+     {
+      "text": "THE",
+      "start_s": 5.445,
+      "end_s": 5.535,
+      "score": -0.157
+     },
+     {
+      "text": "FRENCH",
+      "start_s": 5.625,
+      "end_s": 5.895,
+      "score": -0.045
+     },
+     {
+      "text": "BASKETS",
+      "start_s": 5.985,
+      "end_s": 6.475,
+      "score": -0.007
+     },
+     {
+      "text": "OF",
+      "start_s": 6.55,
+      "end_s": 6.575,
+      "score": -0.003
+     },
+     {
+      "text": "FLOWERS",
+      "start_s": 6.65,
+      "end_s": 6.995,
+      "score": -0.024
+     },
+     {
+      "text": "OF",
+      "start_s": 7.11,
+      "end_s": 7.275,
+      "score": -0.001
+     },
+     {
+      "text": "WHICH",
+      "start_s": 7.32,
+      "end_s": 7.555,
+      "score": -0.001
+     },
+     {
+      "text": "THEY",
+      "start_s": 7.6,
+      "end_s": 7.755,
+      "score": -0.119
+     },
+     {
+      "text": "HAD",
+      "start_s": 7.795,
+      "end_s": 7.915,
+      "score": -0.02
+     },
+     {
+      "text": "MADE",
+      "start_s": 7.92,
+      "end_s": 8.175,
+      "score": -0.116
+     },
+     {
+      "text": "A",
+      "start_s": 8.23,
+      "end_s": 8.235,
+      "score": -0.007
+     },
+     {
+      "text": "PLENTIFUL",
+      "start_s": 8.25,
+      "end_s": 8.715,
+      "score": -0.037
+     },
+     {
+      "text": "PROVISION",
+      "start_s": 8.78,
+      "end_s": 9.275,
+      "score": -0.052
+     },
+     {
+      "text": "TO",
+      "start_s": 9.36,
+      "end_s": 9.455,
+      "score": -0.034
+     },
+     {
+      "text": "GREET",
+      "start_s": 9.53,
+      "end_s": 9.755,
+      "score": -0.002
+     },
+     {
+      "text": "THE",
+      "start_s": 9.805,
+      "end_s": 9.895,
+      "score": -0.051
+     },
+     {
+      "text": "ARRIVAL",
+      "start_s": 9.99,
+      "end_s": 10.375,
+      "score": -0.0
+     },
+     {
+      "text": "OF",
+      "start_s": 10.515,
+      "end_s": 10.635,
+      "score": -0.0
+     },
+     {
+      "text": "THE",
+      "start_s": 10.67,
+      "end_s": 10.815,
+      "score": -0.193
+     },
+     {
+      "text": "YOUNG",
+      "start_s": 10.9,
+      "end_s": 11.095,
+      "score": -0.043
+     },
+     {
+      "text": "PRINCESS",
+      "start_s": 11.215,
+      "end_s": 11.695,
+      "score": -0.006
+     },
+     {
+      "text": "THE",
+      "start_s": 12.235,
+      "end_s": 12.375,
+      "score": -0.028
+     },
+     {
+      "text": "FRENCH",
+      "start_s": 12.43,
+      "end_s": 12.795,
+      "score": -0.057
+     },
+     {
+      "text": "IN",
+      "start_s": 12.93,
+      "end_s": 13.035,
+      "score": -0.0
+     },
+     {
+      "text": "RETURN",
+      "start_s": 13.065,
+      "end_s": 13.475,
+      "score": -0.023
+     },
+     {
+      "text": "INVITED",
+      "start_s": 13.595,
+      "end_s": 14.075,
+      "score": -0.013
+     },
+     {
+      "text": "THE",
+      "start_s": 14.125,
+      "end_s": 14.235,
+      "score": -0.041
+     },
+     {
+      "text": "ENGLISH",
+      "start_s": 14.295,
+      "end_s": 14.595,
+      "score": -0.0
+     },
+     {
+      "text": "TO",
+      "start_s": 14.67,
+      "end_s": 14.755,
+      "score": -0.172
+     },
+     {
+      "text": "A",
+      "start_s": 14.8,
+      "end_s": 14.875,
+      "score": -0.01
+     },
+     {
+      "text": "SUPPER",
+      "start_s": 14.88,
+      "end_s": 15.315,
+      "score": -0.124
+     },
+     {
+      "text": "WHICH",
+      "start_s": 15.68,
+      "end_s": 15.935,
+      "score": -0.004
+     },
+     {
+      "text": "WAS",
+      "start_s": 16.0,
+      "end_s": 16.115,
+      "score": -0.002
+     },
+     {
+      "text": "TO",
+      "start_s": 16.17,
+      "end_s": 16.235,
+      "score": -0.036
+     },
+     {
+      "text": "BE",
+      "start_s": 16.27,
+      "end_s": 16.375,
+      "score": -0.219
+     },
+     {
+      "text": "GIVEN",
+      "start_s": 16.425,
+      "end_s": 16.715,
+      "score": -0.001
+     },
+     {
+      "text": "THE",
+      "start_s": 16.86,
+      "end_s": 17.115,
+      "score": -0.003
+     },
+     {
+      "text": "NEXT",
+      "start_s": 17.145,
+      "end_s": 17.455,
+      "score": -0.064
+     },
+     {
+      "text": "DAY",
+      "start_s": 17.53,
+      "end_s": 17.855,
+      "score": -5.053
+     }
+    ],
+    "marks": [
+     {
+      "id": "test06-1",
+      "word": 5,
+      "sample": 36480,
+      "end_sample": 42240,
+      "note": "retake from 'amidst the'"
+     },
+     {
+      "id": "test06-2",
+      "word": 14,
+      "sample": 95760,
+      "end_sample": 103600,
+      "note": "retake from 'baskets of'"
+     },
+     {
+      "id": "test06-3",
+      "word": 23,
+      "sample": 132000,
+      "end_sample": 139440,
+      "note": "retake from 'plentiful provision'"
+     },
+     {
+      "id": "test06-4",
+      "word": 37,
+      "sample": 217520,
+      "end_sample": 225200,
+      "note": "retake from 'invited the'"
+     },
+     {
+      "id": "test06-5",
+      "word": 49,
+      "sample": 274320,
+      "end_sample": 279280,
+      "note": "retake from 'next day'"
+     }
+    ]
+   },
+   {
+    "id": "test07",
+    "reader": "1089",
+    "files": [
+     "test-clean/1089/134686/1089-134686-0000.flac",
+     "test-clean/1089/134686/1089-134686-0001.flac",
+     "test-clean/1089/134686/1089-134686-0002.flac"
+    ],
+    "seconds": 21.03,
+    "words": [
+     {
+      "text": "HE",
+      "start_s": 0.545,
+      "end_s": 0.64,
+      "score": -0.0
+     },
+     {
+      "text": "HOPED",
+      "start_s": 0.715,
+      "end_s": 0.94,
+      "score": -0.0
+     },
+     {
+      "text": "THERE",
+      "start_s": 1.015,
+      "end_s": 1.14,
+      "score": -0.069
+     },
+     {
+      "text": "WOULD",
+      "start_s": 1.165,
+      "end_s": 1.32,
+      "score": -0.058
+     },
+     {
+      "text": "BE",
+      "start_s": 1.34,
+      "end_s": 1.44,
+      "score": -0.045
+     },
+     {
+      "text": "STEW",
+      "start_s": 1.46,
+      "end_s": 1.76,
+      "score": -0.0
+     },
+     {
+      "text": "FOR",
+      "start_s": 1.88,
+      "end_s": 1.98,
+      "score": -0.0
+     },
+     {
+      "text": "DINNER",
+      "start_s": 2.035,
+      "end_s": 2.26,
+      "score": -0.001
+     },
+     {
+      "text": "TURNIPS",
+      "start_s": 2.625,
+      "end_s": 3.02,
+      "score": -0.102
+     },
+     {
+      "text": "AND",
+      "start_s": 3.035,
+      "end_s": 3.2,
+      "score": -0.17
+     },
+     {
+      "text": "CARROTS",
+      "start_s": 3.275,
+      "end_s": 3.7,
+      "score": -0.009
+     },
+     {
+      "text": "AND",
+      "start_s": 3.77,
+      "end_s": 3.92,
+      "score": -0.096
+     },
+     {
+      "text": "BRUISED",
+      "start_s": 4.03,
+      "end_s": 4.36,
+      "score": -0.018
+     },
+     {
+      "text": "POTATOES",
+      "start_s": 4.435,
+      "end_s": 4.98,
+      "score": -0.003
+     },
+     {
+      "text": "AND",
+      "start_s": 5.01,
+      "end_s": 5.16,
+      "score": -0.0
+     },
+     {
+      "text": "FAT",
+      "start_s": 5.305,
+      "end_s": 5.52,
+      "score": -0.121
+     },
+     {
+      "text": "MUTTON",
+      "start_s": 5.605,
+      "end_s": 6.02,
+      "score": -0.039
+     },
+     {
+      "text": "PIECES",
+      "start_s": 6.115,
+      "end_s": 6.42,
+      "score": -0.007
+     },
+     {
+      "text": "TO",
+      "start_s": 6.55,
+      "end_s": 6.62,
+      "score": -0.0
+     },
+     {
+      "text": "BE",
+      "start_s": 6.675,
+      "end_s": 6.76,
+      "score": -0.0
+     },
+     {
+      "text": "LADLED",
+      "start_s": 6.795,
+      "end_s": 7.24,
+      "score": -0.06
+     },
+     {
+      "text": "OUT",
+      "start_s": 7.245,
+      "end_s": 7.48,
+      "score": -0.0
+     },
+     {
+      "text": "IN",
+      "start_s": 7.54,
+      "end_s": 7.66,
+      "score": -0.0
+     },
+     {
+      "text": "THICK",
+      "start_s": 7.74,
+      "end_s": 8.02,
+      "score": -0.0
+     },
+     {
+      "text": "PEPPERED",
+      "start_s": 8.26,
+      "end_s": 8.6,
+      "score": -0.012
+     },
+     {
+      "text": "FLOUR",
+      "start_s": 8.815,
+      "end_s": 9.1,
+      "score": -0.235
+     },
+     {
+      "text": "FATTENED",
+      "start_s": 9.14,
+      "end_s": 9.56,
+      "score": -1.043
+     },
+     {
+      "text": "SAUCE",
+      "start_s": 9.585,
+      "end_s": 10.02,
+      "score": -0.055
+     },
+     {
+      "text": "STUFF",
+      "start_s": 11.13,
+      "end_s": 11.525,
+      "score": -0.006
+     },
+     {
+      "text": "IT",
+      "start_s": 11.555,
+      "end_s": 11.645,
+      "score": -1.626
+     },
+     {
+      "text": "INTO",
+      "start_s": 11.65,
+      "end_s": 11.905,
+      "score": -0.082
+     },
+     {
+      "text": "YOU",
+      "start_s": 11.97,
+      "end_s": 12.065,
+      "score": -0.004
+     },
+     {
+      "text": "HIS",
+      "start_s": 12.23,
+      "end_s": 12.525,
+      "score": -0.003
+     },
+     {
+      "text": "BELLY",
+      "start_s": 12.635,
+      "end_s": 12.885,
+      "score": -0.0
+     },
+     {
+      "text": "COUNSELLED",
+      "start_s": 12.97,
+      "end_s": 13.405,
+      "score": -0.087
+     },
+     {
+      "text": "HIM",
+      "start_s": 13.43,
+      "end_s": 13.585,
+      "score": -4.396
+     },
+     {
+      "text": "AFTER",
+      "start_s": 14.805,
+      "end_s": 15.11,
+      "score": -0.002
+     },
+     {
+      "text": "EARLY",
+      "start_s": 15.17,
+      "end_s": 15.45,
+      "score": -0.065
+     },
+     {
+      "text": "NIGHTFALL",
+      "start_s": 15.555,
+      "end_s": 16.11,
+      "score": -0.053
+     },
+     {
+      "text": "THE",
+      "start_s": 16.225,
+      "end_s": 16.29,
+      "score": -0.0
+     },
+     {
+      "text": "YELLOW",
+      "start_s": 16.32,
+      "end_s": 16.57,
+      "score": -0.044
+     },
+     {
+      "text": "LAMPS",
+      "start_s": 16.63,
+      "end_s": 16.95,
+      "score": -0.003
+     },
+     {
+      "text": "WOULD",
+      "start_s": 17.02,
+      "end_s": 17.17,
+      "score": -0.005
+     },
+     {
+      "text": "LIGHT",
+      "start_s": 17.185,
+      "end_s": 17.43,
+      "score": -0.004
+     },
+     {
+      "text": "UP",
+      "start_s": 17.44,
+      "end_s": 17.61,
+      "score": -0.07
+     },
+     {
+      "text": "HERE",
+      "start_s": 17.655,
+      "end_s": 17.91,
+      "score": -0.002
+     },
+     {
+      "text": "AND",
+      "start_s": 17.985,
+      "end_s": 18.05,
+      "score": -0.039
+     },
+     {
+      "text": "THERE",
+      "start_s": 18.095,
+      "end_s": 18.37,
+      "score": -0.001
+     },
+     {
+      "text": "THE",
+      "start_s": 18.545,
+      "end_s": 18.63,
+      "score": -0.002
+     },
+     {
+      "text": "SQUALID",
+      "start_s": 18.64,
+      "end_s": 19.15,
+      "score": -0.012
+     },
+     {
+      "text": "QUARTER",
+      "start_s": 19.225,
+      "end_s": 19.65,
+      "score": -0.047
+     },
+     {
+      "text": "OF",
+      "start_s": 19.76,
+      "end_s": 19.79,
+      "score": -0.0
+     },
+     {
+      "text": "THE",
+      "start_s": 19.86,
+      "end_s": 19.93,
+      "score": -0.001
+     },
+     {
+      "text": "BROTHELS",
+      "start_s": 19.975,
+      "end_s": 20.45,
+      "score": -0.078
+     }
+    ],
+    "marks": [
+     {
+      "id": "test07-1",
+      "word": 12,
+      "sample": 64480,
+      "end_sample": 69760,
+      "note": "retake from 'bruised potatoes'"
+     },
+     {
+      "id": "test07-2",
+      "word": 27,
+      "sample": 153360,
+      "end_sample": 160320,
+      "note": "retake from 'sauce stuff'"
+     },
+     {
+      "id": "test07-3",
+      "word": 33,
+      "sample": 202160,
+      "end_sample": 206160,
+      "note": "retake from 'belly counselled'"
+     },
+     {
+      "id": "test07-4",
+      "word": 41,
+      "sample": 266080,
+      "end_sample": 271200,
+      "note": "retake from 'lamps would'"
+     },
+     {
+      "id": "test07-5",
+      "word": 49,
+      "sample": 298240,
+      "end_sample": 306400,
+      "note": "retake from 'squalid quarter'"
+     }
+    ]
+   },
+   {
+    "id": "test08",
+    "reader": "3729",
+    "files": [
+     "test-clean/3729/6852/3729-6852-0000.flac",
+     "test-clean/3729/6852/3729-6852-0001.flac"
+    ],
+    "seconds": 23.71,
+    "words": [
+     {
+      "text": "TO",
+      "start_s": 0.545,
+      "end_s": 0.64,
+      "score": -0.0
+     },
+     {
+      "text": "CELEBRATE",
+      "start_s": 0.695,
+      "end_s": 1.16,
+      "score": -0.01
+     },
+     {
+      "text": "THE",
+      "start_s": 1.215,
+      "end_s": 1.28,
+      "score": -0.003
+     },
+     {
+      "text": "ARRIVAL",
+      "start_s": 1.375,
+      "end_s": 1.78,
+      "score": -0.028
+     },
+     {
+      "text": "OF",
+      "start_s": 1.855,
+      "end_s": 1.88,
+      "score": -0.0
+     },
+     {
+      "text": "HER",
+      "start_s": 1.94,
+      "end_s": 2.04,
+      "score": -0.0
+     },
+     {
+      "text": "SON",
+      "start_s": 2.05,
+      "end_s": 2.38,
+      "score": -0.001
+     },
+     {
+      "text": "SILVIA",
+      "start_s": 3.04,
+      "end_s": 3.48,
+      "score": -0.034
+     },
+     {
+      "text": "GAVE",
+      "start_s": 3.56,
+      "end_s": 3.8,
+      "score": -0.014
+     },
+     {
+      "text": "A",
+      "start_s": 3.875,
+      "end_s": 3.88,
+      "score": -0.0
+     },
+     {
+      "text": "SPLENDID",
+      "start_s": 3.89,
+      "end_s": 4.52,
+      "score": -0.04
+     },
+     {
+      "text": "SUPPER",
+      "start_s": 4.54,
+      "end_s": 4.9,
+      "score": -0.001
+     },
+     {
+      "text": "TO",
+      "start_s": 4.97,
+      "end_s": 5.06,
+      "score": -0.007
+     },
+     {
+      "text": "WHICH",
+      "start_s": 5.12,
+      "end_s": 5.26,
+      "score": -0.011
+     },
+     {
+      "text": "SHE",
+      "start_s": 5.335,
+      "end_s": 5.4,
+      "score": -0.0
+     },
+     {
+      "text": "HAD",
+      "start_s": 5.43,
+      "end_s": 5.52,
+      "score": -0.068
+     },
+     {
+      "text": "INVITED",
+      "start_s": 5.6,
+      "end_s": 5.96,
+      "score": -0.018
+     },
+     {
+      "text": "ALL",
+      "start_s": 6.05,
+      "end_s": 6.3,
+      "score": -0.138
+     },
+     {
+      "text": "HER",
+      "start_s": 6.355,
+      "end_s": 6.46,
+      "score": -0.0
+     },
+     {
+      "text": "RELATIVES",
+      "start_s": 6.51,
+      "end_s": 7.02,
+      "score": -0.034
+     },
+     {
+      "text": "AND",
+      "start_s": 7.6,
+      "end_s": 7.68,
+      "score": -0.0
+     },
+     {
+      "text": "IT",
+      "start_s": 7.695,
+      "end_s": 7.78,
+      "score": -0.0
+     },
+     {
+      "text": "WAS",
+      "start_s": 7.82,
+      "end_s": 7.92,
+      "score": -0.003
+     },
+     {
+      "text": "A",
+      "start_s": 7.995,
+      "end_s": 8.0,
+      "score": -0.002
+     },
+     {
+      "text": "GOOD",
+      "start_s": 8.125,
+      "end_s": 8.32,
+      "score": -0.0
+     },
+     {
+      "text": "OPPORTUNITY",
+      "start_s": 8.335,
+      "end_s": 9.04,
+      "score": -0.042
+     },
+     {
+      "text": "FOR",
+      "start_s": 9.12,
+      "end_s": 9.22,
+      "score": -0.006
+     },
+     {
+      "text": "ME",
+      "start_s": 9.245,
+      "end_s": 9.36,
+      "score": -0.0
+     },
+     {
+      "text": "TO",
+      "start_s": 9.44,
+      "end_s": 9.52,
+      "score": -0.0
+     },
+     {
+      "text": "MAKE",
+      "start_s": 9.57,
+      "end_s": 9.74,
+      "score": -0.0
+     },
+     {
+      "text": "THEIR",
+      "start_s": 9.775,
+      "end_s": 9.94,
+      "score": -0.199
+     },
+     {
+      "text": "ACQUAINTANCE",
+      "start_s": 10.035,
+      "end_s": 10.58,
+      "score": -0.045
+     },
+     {
+      "text": "WITHOUT",
+      "start_s": 12.065,
+      "end_s": 12.36,
+      "score": -0.026
+     },
+     {
+      "text": "SAYING",
+      "start_s": 12.43,
+      "end_s": 12.74,
+      "score": -0.044
+     },
+     {
+      "text": "IT",
+      "start_s": 12.815,
+      "end_s": 12.84,
+      "score": -0.0
+     },
+     {
+      "text": "POSITIVELY",
+      "start_s": 12.965,
+      "end_s": 13.68,
+      "score": -0.001
+     },
+     {
+      "text": "SHE",
+      "start_s": 14.06,
+      "end_s": 14.26,
+      "score": -0.046
+     },
+     {
+      "text": "MADE",
+      "start_s": 14.365,
+      "end_s": 14.56,
+      "score": -0.089
+     },
+     {
+      "text": "ME",
+      "start_s": 14.58,
+      "end_s": 14.7,
+      "score": -0.0
+     },
+     {
+      "text": "UNDERSTAND",
+      "start_s": 14.815,
+      "end_s": 15.32,
+      "score": -0.021
+     },
+     {
+      "text": "THAT",
+      "start_s": 15.405,
+      "end_s": 15.54,
+      "score": -0.001
+     },
+     {
+      "text": "BEING",
+      "start_s": 15.655,
+      "end_s": 15.94,
+      "score": -0.001
+     },
+     {
+      "text": "HERSELF",
+      "start_s": 16.055,
+      "end_s": 16.56,
+      "score": -0.089
+     },
+     {
+      "text": "AN",
+      "start_s": 16.935,
+      "end_s": 17.0,
+      "score": -0.0
+     },
+     {
+      "text": "ILLUSTRIOUS",
+      "start_s": 17.025,
+      "end_s": 17.68,
+      "score": -0.069
+     },
+     {
+      "text": "MEMBER",
+      "start_s": 17.715,
+      "end_s": 18.06,
+      "score": -0.002
+     },
+     {
+      "text": "OF",
+      "start_s": 18.175,
+      "end_s": 18.2,
+      "score": -0.0
+     },
+     {
+      "text": "THE",
+      "start_s": 18.26,
+      "end_s": 18.34,
+      "score": -0.0
+     },
+     {
+      "text": "REPUBLIC",
+      "start_s": 18.35,
+      "end_s": 18.8,
+      "score": -0.001
+     },
+     {
+      "text": "OF",
+      "start_s": 18.82,
+      "end_s": 18.92,
+      "score": -0.004
+     },
+     {
+      "text": "LETTERS",
+      "start_s": 18.98,
+      "end_s": 19.32,
+      "score": -0.003
+     },
+     {
+      "text": "SHE",
+      "start_s": 19.68,
+      "end_s": 19.82,
+      "score": -0.001
+     },
+     {
+      "text": "WAS",
+      "start_s": 19.86,
+      "end_s": 20.0,
+      "score": -0.02
+     },
+     {
+      "text": "WELL",
+      "start_s": 20.085,
+      "end_s": 20.28,
+      "score": -0.0
+     },
+     {
+      "text": "AWARE",
+      "start_s": 20.375,
+      "end_s": 20.74,
+      "score": -0.037
+     },
+     {
+      "text": "THAT",
+      "start_s": 20.905,
+      "end_s": 21.02,
+      "score": -0.078
+     },
+     {
+      "text": "SHE",
+      "start_s": 21.025,
+      "end_s": 21.16,
+      "score": -0.001
+     },
+     {
+      "text": "WAS",
+      "start_s": 21.2,
+      "end_s": 21.32,
+      "score": -0.096
+     },
+     {
+      "text": "SPEAKING",
+      "start_s": 21.395,
+      "end_s": 21.9,
+      "score": -0.007
+     },
+     {
+      "text": "TO",
+      "start_s": 22.075,
+      "end_s": 22.24,
+      "score": -0.061
+     },
+     {
+      "text": "AN",
+      "start_s": 22.31,
+      "end_s": 22.44,
+      "score": -0.0
+     },
+     {
+      "text": "INSECT",
+      "start_s": 22.5,
+      "end_s": 23.1,
+      "score": -0.021
+     }
+    ],
+    "marks": [
+     {
+      "id": "test08-1",
+      "word": 7,
+      "sample": 48640,
+      "end_sample": 55680,
+      "note": "retake from 'silvia gave'"
+     },
+     {
+      "id": "test08-2",
+      "word": 19,
+      "sample": 104160,
+      "end_sample": 112320,
+      "note": "retake from 'relatives and'"
+     },
+     {
+      "id": "test08-3",
+      "word": 33,
+      "sample": 198880,
+      "end_sample": 203840,
+      "note": "retake from 'saying it'"
+     },
+     {
+      "id": "test08-4",
+      "word": 42,
+      "sample": 256880,
+      "end_sample": 264960,
+      "note": "retake from 'herself an'"
+     },
+     {
+      "id": "test08-5",
+      "word": 61,
+      "sample": 360000,
+      "end_sample": 369600,
+      "note": "retake from 'insect'"
+     }
+    ]
+   },
+   {
+    "id": "test09",
+    "reader": "260",
+    "files": [
+     "test-clean/260/123288/260-123288-0000.flac",
+     "test-clean/260/123288/260-123288-0001.flac",
+     "test-clean/260/123288/260-123288-0002.flac"
+    ],
+    "seconds": 16.07,
+    "words": [
+     {
+      "text": "THE",
+      "start_s": 0.475,
+      "end_s": 0.54,
+      "score": -0.001
+     },
+     {
+      "text": "ROARINGS",
+      "start_s": 0.595,
+      "end_s": 0.94,
+      "score": -0.099
+     },
+     {
+      "text": "BECOME",
+      "start_s": 0.985,
+      "end_s": 1.26,
+      "score": -0.016
+     },
+     {
+      "text": "LOST",
+      "start_s": 1.33,
+      "end_s": 1.64,
+      "score": -0.009
+     },
+     {
+      "text": "IN",
+      "start_s": 1.67,
+      "end_s": 1.78,
+      "score": -0.0
+     },
+     {
+      "text": "THE",
+      "start_s": 1.79,
+      "end_s": 1.88,
+      "score": -0.007
+     },
+     {
+      "text": "DISTANCE",
+      "start_s": 1.925,
+      "end_s": 2.4,
+      "score": -2.658
+     },
+     {
+      "text": "THE",
+      "start_s": 3.955,
+      "end_s": 4.09,
+      "score": -0.02
+     },
+     {
+      "text": "WEATHER",
+      "start_s": 4.12,
+      "end_s": 4.41,
+      "score": -0.0
+     },
+     {
+      "text": "IF",
+      "start_s": 5.515,
+      "end_s": 5.61,
+      "score": -0.0
+     },
+     {
+      "text": "WE",
+      "start_s": 5.645,
+      "end_s": 5.71,
+      "score": -0.0
+     },
+     {
+      "text": "MAY",
+      "start_s": 5.75,
+      "end_s": 5.85,
+      "score": -0.0
+     },
+     {
+      "text": "USE",
+      "start_s": 5.925,
+      "end_s": 6.09,
+      "score": -0.128
+     },
+     {
+      "text": "THAT",
+      "start_s": 6.135,
+      "end_s": 6.23,
+      "score": -2.815
+     },
+     {
+      "text": "TERM",
+      "start_s": 6.265,
+      "end_s": 6.49,
+      "score": -0.174
+     },
+     {
+      "text": "WILL",
+      "start_s": 6.84,
+      "end_s": 7.01,
+      "score": -0.665
+     },
+     {
+      "text": "CHANGE",
+      "start_s": 7.065,
+      "end_s": 7.37,
+      "score": -0.04
+     },
+     {
+      "text": "BEFORE",
+      "start_s": 7.455,
+      "end_s": 7.75,
+      "score": -0.089
+     },
+     {
+      "text": "LONG",
+      "start_s": 7.8,
+      "end_s": 8.11,
+      "score": -0.163
+     },
+     {
+      "text": "THE",
+      "start_s": 9.285,
+      "end_s": 9.38,
+      "score": -0.121
+     },
+     {
+      "text": "ATMOSPHERE",
+      "start_s": 9.39,
+      "end_s": 9.94,
+      "score": -0.016
+     },
+     {
+      "text": "IS",
+      "start_s": 10.03,
+      "end_s": 10.06,
+      "score": -0.0
+     },
+     {
+      "text": "CHARGED",
+      "start_s": 10.15,
+      "end_s": 10.56,
+      "score": -0.001
+     },
+     {
+      "text": "WITH",
+      "start_s": 10.595,
+      "end_s": 10.7,
+      "score": -0.03
+     },
+     {
+      "text": "VAPOURS",
+      "start_s": 10.755,
+      "end_s": 11.16,
+      "score": -0.242
+     },
+     {
+      "text": "PERVADED",
+      "start_s": 11.565,
+      "end_s": 12.06,
+      "score": -0.097
+     },
+     {
+      "text": "WITH",
+      "start_s": 12.135,
+      "end_s": 12.22,
+      "score": -0.002
+     },
+     {
+      "text": "THE",
+      "start_s": 12.245,
+      "end_s": 12.32,
+      "score": -0.383
+     },
+     {
+      "text": "ELECTRICITY",
+      "start_s": 12.33,
+      "end_s": 12.9,
+      "score": -0.009
+     },
+     {
+      "text": "GENERATED",
+      "start_s": 12.965,
+      "end_s": 13.44,
+      "score": -0.065
+     },
+     {
+      "text": "BY",
+      "start_s": 13.48,
+      "end_s": 13.62,
+      "score": -0.0
+     },
+     {
+      "text": "THE",
+      "start_s": 13.69,
+      "end_s": 13.74,
+      "score": -0.001
+     },
+     {
+      "text": "EVAPORATION",
+      "start_s": 13.815,
+      "end_s": 14.42,
+      "score": -0.012
+     },
+     {
+      "text": "OF",
+      "start_s": 14.495,
+      "end_s": 14.52,
+      "score": -0.0
+     },
+     {
+      "text": "SALINE",
+      "start_s": 14.525,
+      "end_s": 15.0,
+      "score": -1.356
+     },
+     {
+      "text": "WATERS",
+      "start_s": 15.07,
+      "end_s": 15.48,
+      "score": -1.75
+     }
+    ],
+    "marks": [
+     {
+      "id": "test09-1",
+      "word": 3,
+      "sample": 21280,
+      "end_sample": 26240,
+      "note": "retake from 'lost in'"
+     },
+     {
+      "id": "test09-2",
+      "word": 8,
+      "sample": 65920,
+      "end_sample": 70560,
+      "note": "retake from 'weather if'"
+     },
+     {
+      "id": "test09-3",
+      "word": 17,
+      "sample": 119280,
+      "end_sample": 124000,
+      "note": "retake from 'before long'"
+     },
+     {
+      "id": "test09-4",
+      "word": 25,
+      "sample": 185040,
+      "end_sample": 192960,
+      "note": "retake from 'pervaded with'"
+     },
+     {
+      "id": "test09-5",
+      "word": 32,
+      "sample": 221040,
+      "end_sample": 230720,
+      "note": "retake from 'evaporation of'"
+     }
+    ]
+   },
+   {
+    "id": "test10",
+    "reader": "4970",
+    "files": [
+     "test-clean/4970/29095/4970-29095-0000.flac",
+     "test-clean/4970/29095/4970-29095-0001.flac"
+    ],
+    "seconds": 17.12,
+    "words": [
+     {
+      "text": "SHE",
+      "start_s": 0.51,
+      "end_s": 0.68,
+      "score": -0.001
+     },
+     {
+      "text": "WAS",
+      "start_s": 0.77,
+      "end_s": 0.88,
+      "score": -0.009
+     },
+     {
+      "text": "TIRED",
+      "start_s": 0.935,
+      "end_s": 1.32,
+      "score": -0.0
+     },
+     {
+      "text": "OF",
+      "start_s": 1.435,
+      "end_s": 1.54,
+      "score": -0.0
+     },
+     {
+      "text": "OTHER",
+      "start_s": 1.61,
+      "end_s": 1.86,
+      "score": -0.01
+     },
+     {
+      "text": "THINGS",
+      "start_s": 1.945,
+      "end_s": 2.26,
+      "score": -0.0
+     },
+     {
+      "text": "SHE",
+      "start_s": 3.71,
+      "end_s": 3.835,
+      "score": -0.045
+     },
+     {
+      "text": "TRIED",
+      "start_s": 3.89,
+      "end_s": 4.235,
+      "score": -0.0
+     },
+     {
+      "text": "THIS",
+      "start_s": 4.37,
+      "end_s": 4.495,
+      "score": -0.0
+     },
+     {
+      "text": "MORNING",
+      "start_s": 4.555,
+      "end_s": 4.915,
+      "score": -0.103
+     },
+     {
+      "text": "AN",
+      "start_s": 5.01,
+      "end_s": 5.095,
+      "score": -0.001
+     },
+     {
+      "text": "AIR",
+      "start_s": 5.19,
+      "end_s": 5.375,
+      "score": -0.001
+     },
+     {
+      "text": "OR",
+      "start_s": 5.425,
+      "end_s": 5.515,
+      "score": -0.0
+     },
+     {
+      "text": "TWO",
+      "start_s": 5.565,
+      "end_s": 5.755,
+      "score": -0.018
+     },
+     {
+      "text": "UPON",
+      "start_s": 6.01,
+      "end_s": 6.215,
+      "score": -0.0
+     },
+     {
+      "text": "THE",
+      "start_s": 6.29,
+      "end_s": 6.355,
+      "score": -0.0
+     },
+     {
+      "text": "PIANO",
+      "start_s": 6.385,
+      "end_s": 6.735,
+      "score": -0.07
+     },
+     {
+      "text": "SANG",
+      "start_s": 7.225,
+      "end_s": 7.715,
+      "score": -0.038
+     },
+     {
+      "text": "A",
+      "start_s": 7.75,
+      "end_s": 7.815,
+      "score": -0.0
+     },
+     {
+      "text": "SIMPLE",
+      "start_s": 7.9,
+      "end_s": 8.195,
+      "score": -0.001
+     },
+     {
+      "text": "SONG",
+      "start_s": 8.285,
+      "end_s": 8.595,
+      "score": -0.067
+     },
+     {
+      "text": "IN",
+      "start_s": 8.805,
+      "end_s": 8.875,
+      "score": -0.0
+     },
+     {
+      "text": "A",
+      "start_s": 8.97,
+      "end_s": 8.975,
+      "score": -0.001
+     },
+     {
+      "text": "SWEET",
+      "start_s": 8.98,
+      "end_s": 9.355,
+      "score": -0.029
+     },
+     {
+      "text": "BUT",
+      "start_s": 9.545,
+      "end_s": 9.795,
+      "score": -0.0
+     },
+     {
+      "text": "SLIGHTLY",
+      "start_s": 9.885,
+      "end_s": 10.395,
+      "score": -0.031
+     },
+     {
+      "text": "METALLIC",
+      "start_s": 10.49,
+      "end_s": 10.935,
+      "score": -0.041
+     },
+     {
+      "text": "VOICE",
+      "start_s": 11.015,
+      "end_s": 11.355,
+      "score": -0.114
+     },
+     {
+      "text": "AND",
+      "start_s": 12.095,
+      "end_s": 12.235,
+      "score": -0.0
+     },
+     {
+      "text": "THEN",
+      "start_s": 12.37,
+      "end_s": 12.535,
+      "score": -0.001
+     },
+     {
+      "text": "SEATING",
+      "start_s": 13.04,
+      "end_s": 13.415,
+      "score": -0.007
+     },
+     {
+      "text": "HERSELF",
+      "start_s": 13.48,
+      "end_s": 13.855,
+      "score": -0.1
+     },
+     {
+      "text": "BY",
+      "start_s": 13.97,
+      "end_s": 14.055,
+      "score": -0.0
+     },
+     {
+      "text": "THE",
+      "start_s": 14.115,
+      "end_s": 14.215,
+      "score": -0.004
+     },
+     {
+      "text": "OPEN",
+      "start_s": 14.26,
+      "end_s": 14.495,
+      "score": -0.001
+     },
+     {
+      "text": "WINDOW",
+      "start_s": 14.595,
+      "end_s": 14.895,
+      "score": -0.0
+     },
+     {
+      "text": "READ",
+      "start_s": 15.505,
+      "end_s": 15.715,
+      "score": -0.087
+     },
+     {
+      "text": "PHILIP'S",
+      "start_s": 15.845,
+      "end_s": 16.215,
+      "score": -0.07
+     },
+     {
+      "text": "LETTER",
+      "start_s": 16.27,
+      "end_s": 16.615,
+      "score": -3.092
+     }
+    ],
+    "marks": [
+     {
+      "id": "test10-1",
+      "word": 2,
+      "sample": 14960,
+      "end_sample": 21120,
+      "note": "retake from 'tired of'"
+     },
+     {
+      "id": "test10-2",
+      "word": 7,
+      "sample": 62240,
+      "end_sample": 67760,
+      "note": "retake from 'tried this'"
+     },
+     {
+      "id": "test10-3",
+      "word": 17,
+      "sample": 115600,
+      "end_sample": 123440,
+      "note": "retake from 'sang a'"
+     },
+     {
+      "id": "test10-4",
+      "word": 25,
+      "sample": 158160,
+      "end_sample": 166320,
+      "note": "retake from 'slightly metallic'"
+     },
+     {
+      "id": "test10-5",
+      "word": 37,
+      "sample": 253520,
+      "end_sample": 259440,
+      "note": "retake from 'philip's letter'"
+     }
+    ]
+   },
+   {
+    "id": "test11",
+    "reader": "5683",
+    "files": [
+     "test-clean/5683/32879/5683-32879-0000.flac",
+     "test-clean/5683/32879/5683-32879-0001.flac",
+     "test-clean/5683/32879/5683-32879-0002.flac"
+    ],
+    "seconds": 24.36,
+    "words": [
+     {
+      "text": "IT",
+      "start_s": 0.535,
+      "end_s": 0.66,
+      "score": -0.0
+     },
+     {
+      "text": "WAS",
+      "start_s": 0.715,
+      "end_s": 0.82,
+      "score": -0.0
+     },
+     {
+      "text": "NOT",
+      "start_s": 0.89,
+      "end_s": 1.12,
+      "score": -0.0
+     },
+     {
+      "text": "VERY",
+      "start_s": 1.215,
+      "end_s": 1.44,
+      "score": -0.01
+     },
+     {
+      "text": "MUCH",
+      "start_s": 1.53,
+      "end_s": 1.7,
+      "score": -0.002
+     },
+     {
+      "text": "PAST",
+      "start_s": 1.785,
+      "end_s": 2.06,
+      "score": -0.028
+     },
+     {
+      "text": "ELEVEN",
+      "start_s": 2.165,
+      "end_s": 2.48,
+      "score": -0.053
+     },
+     {
+      "text": "THAT",
+      "start_s": 2.54,
+      "end_s": 2.68,
+      "score": -0.012
+     },
+     {
+      "text": "MORNING",
+      "start_s": 2.705,
+      "end_s": 3.1,
+      "score": -0.04
+     },
+     {
+      "text": "WHEN",
+      "start_s": 3.17,
+      "end_s": 3.26,
+      "score": -0.0
+     },
+     {
+      "text": "THE",
+      "start_s": 3.305,
+      "end_s": 3.38,
+      "score": -0.081
+     },
+     {
+      "text": "PONY",
+      "start_s": 3.405,
+      "end_s": 3.72,
+      "score": -0.03
+     },
+     {
+      "text": "CARRIAGE",
+      "start_s": 3.76,
+      "end_s": 4.2,
+      "score": -0.025
+     },
+     {
+      "text": "FROM",
+      "start_s": 4.285,
+      "end_s": 4.4,
+      "score": -0.003
+     },
+     {
+      "text": "BRANDON",
+      "start_s": 4.485,
+      "end_s": 4.88,
+      "score": -0.007
+     },
+     {
+      "text": "DREW",
+      "start_s": 5.35,
+      "end_s": 5.58,
+      "score": -0.042
+     },
+     {
+      "text": "UP",
+      "start_s": 5.645,
+      "end_s": 5.82,
+      "score": -0.0
+     },
+     {
+      "text": "BEFORE",
+      "start_s": 5.9,
+      "end_s": 6.34,
+      "score": -0.006
+     },
+     {
+      "text": "THE",
+      "start_s": 6.415,
+      "end_s": 6.5,
+      "score": -0.0
+     },
+     {
+      "text": "LITTLE",
+      "start_s": 6.555,
+      "end_s": 6.74,
+      "score": -0.093
+     },
+     {
+      "text": "GARDEN",
+      "start_s": 6.795,
+      "end_s": 7.1,
+      "score": -0.002
+     },
+     {
+      "text": "WICKET",
+      "start_s": 7.215,
+      "end_s": 7.46,
+      "score": -0.001
+     },
+     {
+      "text": "OF",
+      "start_s": 7.535,
+      "end_s": 7.6,
+      "score": -0.0
+     },
+     {
+      "text": "REDMAN'S",
+      "start_s": 7.625,
+      "end_s": 8.12,
+      "score": -0.214
+     },
+     {
+      "text": "FARM",
+      "start_s": 8.175,
+      "end_s": 8.44,
+      "score": -0.008
+     },
+     {
+      "text": "WELL",
+      "start_s": 9.555,
+      "end_s": 9.93,
+      "score": -0.06
+     },
+     {
+      "text": "SHE",
+      "start_s": 9.95,
+      "end_s": 10.13,
+      "score": -0.0
+     },
+     {
+      "text": "WAS",
+      "start_s": 10.235,
+      "end_s": 10.51,
+      "score": -0.107
+     },
+     {
+      "text": "BETTER",
+      "start_s": 10.62,
+      "end_s": 10.85,
+      "score": -0.0
+     },
+     {
+      "text": "THOUGH",
+      "start_s": 11.14,
+      "end_s": 11.51,
+      "score": -0.005
+     },
+     {
+      "text": "SHE",
+      "start_s": 11.52,
+      "end_s": 11.65,
+      "score": -0.111
+     },
+     {
+      "text": "HAD",
+      "start_s": 11.67,
+      "end_s": 11.75,
+      "score": -0.204
+     },
+     {
+      "text": "HAD",
+      "start_s": 11.765,
+      "end_s": 11.97,
+      "score": -0.1
+     },
+     {
+      "text": "A",
+      "start_s": 12.045,
+      "end_s": 12.05,
+      "score": -0.007
+     },
+     {
+      "text": "BAD",
+      "start_s": 12.1,
+      "end_s": 12.25,
+      "score": -0.003
+     },
+     {
+      "text": "NIGHT",
+      "start_s": 12.26,
+      "end_s": 12.55,
+      "score": -0.023
+     },
+     {
+      "text": "SO",
+      "start_s": 13.8,
+      "end_s": 13.94,
+      "score": -0.0
+     },
+     {
+      "text": "THERE",
+      "start_s": 14.025,
+      "end_s": 14.18,
+      "score": -0.003
+     },
+     {
+      "text": "CAME",
+      "start_s": 14.2,
+      "end_s": 14.48,
+      "score": -0.004
+     },
+     {
+      "text": "A",
+      "start_s": 14.59,
+      "end_s": 14.6,
+      "score": -0.001
+     },
+     {
+      "text": "STEP",
+      "start_s": 14.61,
+      "end_s": 15.0,
+      "score": -0.0
+     },
+     {
+      "text": "AND",
+      "start_s": 15.31,
+      "end_s": 15.54,
+      "score": -0.002
+     },
+     {
+      "text": "A",
+      "start_s": 15.565,
+      "end_s": 15.64,
+      "score": -0.006
+     },
+     {
+      "text": "LITTLE",
+      "start_s": 15.695,
+      "end_s": 15.88,
+      "score": -0.002
+     },
+     {
+      "text": "RUSTLING",
+      "start_s": 15.945,
+      "end_s": 16.36,
+      "score": -0.06
+     },
+     {
+      "text": "OF",
+      "start_s": 16.415,
+      "end_s": 16.5,
+      "score": -0.0
+     },
+     {
+      "text": "FEMININE",
+      "start_s": 16.605,
+      "end_s": 16.96,
+      "score": -0.065
+     },
+     {
+      "text": "DRAPERIES",
+      "start_s": 16.985,
+      "end_s": 17.52,
+      "score": -0.077
+     },
+     {
+      "text": "THE",
+      "start_s": 18.045,
+      "end_s": 18.3,
+      "score": -0.004
+     },
+     {
+      "text": "SMALL",
+      "start_s": 18.365,
+      "end_s": 18.64,
+      "score": -0.0
+     },
+     {
+      "text": "DOOR",
+      "start_s": 18.69,
+      "end_s": 18.86,
+      "score": -0.0
+     },
+     {
+      "text": "OPENED",
+      "start_s": 18.93,
+      "end_s": 19.28,
+      "score": -0.064
+     },
+     {
+      "text": "AND",
+      "start_s": 19.52,
+      "end_s": 19.64,
+      "score": -0.004
+     },
+     {
+      "text": "RACHEL",
+      "start_s": 19.705,
+      "end_s": 19.98,
+      "score": -0.006
+     },
+     {
+      "text": "ENTERED",
+      "start_s": 20.065,
+      "end_s": 20.4,
+      "score": -0.056
+     },
+     {
+      "text": "WITH",
+      "start_s": 20.74,
+      "end_s": 20.88,
+      "score": -0.001
+     },
+     {
+      "text": "HER",
+      "start_s": 20.89,
+      "end_s": 21.02,
+      "score": -0.005
+     },
+     {
+      "text": "HAND",
+      "start_s": 21.075,
+      "end_s": 21.32,
+      "score": -0.028
+     },
+     {
+      "text": "EXTENDED",
+      "start_s": 21.435,
+      "end_s": 21.88,
+      "score": -0.013
+     },
+     {
+      "text": "AND",
+      "start_s": 22.265,
+      "end_s": 22.36,
+      "score": -0.002
+     },
+     {
+      "text": "A",
+      "start_s": 22.435,
+      "end_s": 22.44,
+      "score": -0.004
+     },
+     {
+      "text": "PALE",
+      "start_s": 22.47,
+      "end_s": 22.78,
+      "score": -0.059
+     },
+     {
+      "text": "SMILE",
+      "start_s": 22.83,
+      "end_s": 23.24,
+      "score": -0.036
+     },
+     {
+      "text": "OF",
+      "start_s": 23.335,
+      "end_s": 23.36,
+      "score": -0.0
+     },
+     {
+      "text": "WELCOME",
+      "start_s": 23.42,
+      "end_s": 23.84,
+      "score": -4.423
+     }
+    ],
+    "marks": [
+     {
+      "id": "test11-1",
+      "word": 5,
+      "sample": 28560,
+      "end_sample": 32960,
+      "note": "retake from 'past eleven'"
+     },
+     {
+      "id": "test11-2",
+      "word": 14,
+      "sample": 71760,
+      "end_sample": 78080,
+      "note": "retake from 'brandon drew'"
+     },
+     {
+      "id": "test11-3",
+      "word": 29,
+      "sample": 178240,
+      "end_sample": 184160,
+      "note": "retake from 'though she'"
+     },
+     {
+      "id": "test11-4",
+      "word": 47,
+      "sample": 271760,
+      "end_sample": 280320,
+      "note": "retake from 'draperies the'"
+     },
+     {
+      "id": "test11-5",
+      "word": 58,
+      "sample": 342960,
+      "end_sample": 350080,
+      "note": "retake from 'extended and'"
+     }
+    ]
+   },
+   {
+    "id": "test12",
+    "reader": "4507",
+    "files": [
+     "test-clean/4507/16021/4507-16021-0000.flac",
+     "test-clean/4507/16021/4507-16021-0001.flac",
+     "test-clean/4507/16021/4507-16021-0002.flac"
+    ],
+    "seconds": 17.79,
+    "words": [
+     {
+      "text": "CHAPTER",
+      "start_s": 0.24,
+      "end_s": 0.6,
+      "score": -0.015
+     },
+     {
+      "text": "ONE",
+      "start_s": 0.705,
+      "end_s": 0.92,
+      "score": -0.0
+     },
+     {
+      "text": "ORIGIN",
+      "start_s": 1.465,
+      "end_s": 2.02,
+      "score": -4.029
+     },
+     {
+      "text": "IT",
+      "start_s": 3.515,
+      "end_s": 3.6,
+      "score": -0.0
+     },
+     {
+      "text": "ENGENDERS",
+      "start_s": 3.605,
+      "end_s": 4.34,
+      "score": -0.005
+     },
+     {
+      "text": "A",
+      "start_s": 4.505,
+      "end_s": 4.56,
+      "score": -0.041
+     },
+     {
+      "text": "WHOLE",
+      "start_s": 4.625,
+      "end_s": 4.96,
+      "score": -0.018
+     },
+     {
+      "text": "WORLD",
+      "start_s": 5.08,
+      "end_s": 5.44,
+      "score": -0.055
+     },
+     {
+      "text": "LA",
+      "start_s": 6.555,
+      "end_s": 6.72,
+      "score": -0.003
+     },
+     {
+      "text": "PEGRE",
+      "start_s": 6.815,
+      "end_s": 7.24,
+      "score": -0.438
+     },
+     {
+      "text": "FOR",
+      "start_s": 7.85,
+      "end_s": 8.04,
+      "score": -0.096
+     },
+     {
+      "text": "WHICH",
+      "start_s": 8.13,
+      "end_s": 8.32,
+      "score": -0.11
+     },
+     {
+      "text": "READ",
+      "start_s": 8.42,
+      "end_s": 8.62,
+      "score": -0.724
+     },
+     {
+      "text": "THEFT",
+      "start_s": 8.695,
+      "end_s": 9.1,
+      "score": -0.001
+     },
+     {
+      "text": "AND",
+      "start_s": 9.74,
+      "end_s": 9.84,
+      "score": -0.079
+     },
+     {
+      "text": "A",
+      "start_s": 9.855,
+      "end_s": 9.94,
+      "score": -0.087
+     },
+     {
+      "text": "HELL",
+      "start_s": 10.01,
+      "end_s": 10.36,
+      "score": -0.39
+     },
+     {
+      "text": "LA",
+      "start_s": 10.955,
+      "end_s": 11.18,
+      "score": -0.008
+     },
+     {
+      "text": "PEGRENNE",
+      "start_s": 11.345,
+      "end_s": 11.88,
+      "score": -0.323
+     },
+     {
+      "text": "FOR",
+      "start_s": 12.365,
+      "end_s": 12.56,
+      "score": -0.007
+     },
+     {
+      "text": "WHICH",
+      "start_s": 12.685,
+      "end_s": 12.98,
+      "score": -0.142
+     },
+     {
+      "text": "READ",
+      "start_s": 13.185,
+      "end_s": 13.42,
+      "score": -0.721
+     },
+     {
+      "text": "HUNGER",
+      "start_s": 13.555,
+      "end_s": 13.88,
+      "score": -0.007
+     },
+     {
+      "text": "THUS",
+      "start_s": 14.92,
+      "end_s": 15.25,
+      "score": -0.016
+     },
+     {
+      "text": "IDLENESS",
+      "start_s": 15.895,
+      "end_s": 16.39,
+      "score": -0.055
+     },
+     {
+      "text": "IS",
+      "start_s": 16.45,
+      "end_s": 16.57,
+      "score": -0.043
+     },
+     {
+      "text": "THE",
+      "start_s": 16.68,
+      "end_s": 16.91,
+      "score": -0.15
+     },
+     {
+      "text": "MOTHER",
+      "start_s": 16.96,
+      "end_s": 17.33,
+      "score": -3.851
+     }
+    ],
+    "marks": [
+     {
+      "id": "test12-1",
+      "word": 6,
+      "sample": 74000,
+      "end_sample": 79360,
+      "note": "retake from 'whole world'"
+     },
+     {
+      "id": "test12-2",
+      "word": 9,
+      "sample": 109040,
+      "end_sample": 115840,
+      "note": "retake from 'pegre for'"
+     },
+     {
+      "id": "test12-3",
+      "word": 16,
+      "sample": 160160,
+      "end_sample": 165760,
+      "note": "retake from 'hell la'"
+     },
+     {
+      "id": "test12-4",
+      "word": 22,
+      "sample": 216880,
+      "end_sample": 222080,
+      "note": "retake from 'hunger thus'"
+     },
+     {
+      "id": "test12-5",
+      "word": 24,
+      "sample": 254320,
+      "end_sample": 262240,
+      "note": "retake from 'idleness is'"
+     }
+    ]
+   }
+  ]
+ }
+}

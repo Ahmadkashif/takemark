@@ -1,1 +1,11 @@
 # Extra packages this build installed into the shared voicelab environment, pinned, one per line.
+# aiortc was asked for; the other eight are what it needs. Nothing already installed was changed.
+aiortc==1.18.0
+aioice==0.15.1
+cryptography==51.0.1
+dnspython==2.9.2
+google-crc32c==1.9.1
+ifaddr==0.2.0
+pyee==16.1.1
+pylibsrtp==1.2.0
+pyopenssl==26.5.1

@@ -1,0 +1,42 @@
+{
+ "joined digits, first letter only": {
+  "words": 65,
+  "median_ms": 75.0,
+  "median_abs_ms": 75.0,
+  "p95_abs_ms": 211.0,
+  "worst_ms": 475.0,
+  "within_50_ms": 0.277
+ },
+ "joined digits, dip rule (used)": {
+  "words": 65,
+  "median_ms": 5.0,
+  "median_abs_ms": 5.0,
+  "p95_abs_ms": 139.0,
+  "worst_ms": 295.0,
+  "within_50_ms": 0.846
+ },
+ "  the same, doubtful words kept": {
+  "words": 120,
+  "median_ms": 5.0,
+  "median_abs_ms": 10.0,
+  "p95_abs_ms": 161.5,
+  "worst_ms": 415.0,
+  "within_50_ms": 0.817
+ },
+ "  the same, noisy clips too (key itself is off)": {
+  "words": 120,
+  "median_ms": 5.0,
+  "median_abs_ms": 40.0,
+  "p95_abs_ms": 485.5,
+  "worst_ms": 680.0,
+  "within_50_ms": 0.558
+ },
+ "audiobook, first word against first sound": {
+  "words": 59,
+  "median_ms": -15.0,
+  "median_abs_ms": 50.0,
+  "p95_abs_ms": 455.5,
+  "worst_ms": 560.0,
+  "within_50_ms": 0.508
+ }
+}
