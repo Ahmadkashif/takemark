@@ -28,6 +28,10 @@ From this folder, once it is built:
 - Deck: `../../study-track/tours/p17.html`
 - `CLAUDE.md`: the rules the building agent follows.
 
+## Contributing
+
+Commits and pull requests follow `~/Desktop/code/GITHUB-WORKFLOW.md`. Read it before any git or GitHub command.
+
 ## Licence
 
 Code and docs: MIT (see `LICENSE`). Third-party data and anything derived from it keep their own licences, listed in `NOTICE.md`.
