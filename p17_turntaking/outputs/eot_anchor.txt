@@ -3,7 +3,7 @@ Smart Turn, English                  1583   92.8%     91.5% to 94.1%    7.6%    
   English, synthetic                  493   92.5%     90.1% to 94.7%    8.6%     6.3%
   English, real people               1090   92.9%     91.3% to 94.4%    7.1%     7.0%
 Smart Turn, Spanish                   323   89.8%     86.1% to 92.9%   11.8%     8.5%
-published for English: 94.26%, on all 10 test files. This is 2 of them.
+published for English: 94.26%, on all 10 test files. Not reproduced here: we ran 2 of the 10, and the cause of the difference was not found.
 
 judge                               clips   right      95% interval   cut in   missed
 Smart Turn, real pauses              3904   71.2%     69.7% to 72.7%   33.6%    22.9%

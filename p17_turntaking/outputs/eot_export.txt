@@ -1,0 +1,12 @@
+judge                               clips   right      95% interval   cut in   missed
+32-bit, PyTorch                      1583   91.7%     90.3% to 93.1%   10.0%     6.5%
+int8, ONNX                           1583   90.2%     88.8% to 91.6%    8.5%    11.2%
+same answer on 96.3% of clips
+
+one clip at a time         MB  threads   sound to picture   model p50     p95
+32-bit                   31.4        1             4.9 ms     95.7 ms110.8 ms
+32-bit                   31.4        4             5.8 ms     39.0 ms 44.8 ms
+int8                     10.1        1             5.1 ms     76.1 ms 99.8 ms
+int8                     10.1        4             6.5 ms     31.0 ms 44.0 ms
+Smart Turn v3.2           8.7        1             4.8 ms     92.0 ms105.5 ms
+Smart Turn v3.2           8.7        4             6.2 ms     45.3 ms 68.9 ms

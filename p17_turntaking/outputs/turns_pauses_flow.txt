@@ -1,0 +1,7 @@
+30 sentences with a pause of 0.5 to 1.1 s inside. Kokoro voices, so this is synthetic speech. Each was spoken in one go, then cut.
+ears            cut in   wait after the end, p50      p95   judge p50
+vad300        30 of 30                    0.36 s   0.40 s           -
+vad800        15 of 30                    0.86 s   0.90 s           -
+smartturn     19 of 30                    0.29 s   1.28 s      258 ms
+ours          20 of 30                    0.29 s   0.33 s      196 ms
+a judge that says no waits 1200 ms. The judge's own thinking time is on top of the wait.

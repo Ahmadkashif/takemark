@@ -277,3 +277,8 @@ If time runs short, the text model shrinks first, then Spanish. The headline, th
 - **A wait after the judge says no: 1.2 s.** Chosen from the real pauses with Smart Turn's scores, before the 30 sentences were made.
 - **The audio model kept its first epoch.** The second did worse on the held-back clips. So 91.1% on those clips is not a test score.
 - **Training used more memory than planned:** 4.0 GB at its peak, not 1.5 GB. At least part of that is the saved layers' file, read through the page cache.
+- **The 30 pause sentences failed the target.** Ours cut in on 28 and Smart Turn on 24, against 3 allowed. The halves had been spoken apart. After seeing that, `turns --set pauses --made flow` was added: the same sentences spoken in one go, then cut. Ours 20, Smart Turn 19. The first run stays the result.
+- **`run_turns.py` changed after the "mm-hmm" rules were frozen**, only to add `--made flow`. The rules in `turns/ears.py` and `turns/short_words.py` did not change.
+- **Four targets are missed and marked xfail:** the 30 sentences, coughs (3 of 10), the WebSocket at 2% loss alone, and 0.9 s for the whole agent.
+- **The first start of the transport grid was stopped after 95 seconds**, because our own transcript job had woken up beside it. Nothing had been written or seen.
+- **The whole agent's wait is not split by stage.** The call logs don't hold the parts.

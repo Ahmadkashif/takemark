@@ -20,7 +20,7 @@ from p17_turntaking.marks import REPEAT_GAP_MS, REPEATS, TAKE_AT_S, Inbox, Mark,
 from p17_turntaking.net.jitter import Player, unwrap
 from p17_turntaking.net.links import RtcLink
 from p17_turntaking.net.relay import CONDITIONS, Relay
-from p17_turntaking.playback import ASK, HUM, STOP, from_mark, play_from_mark
+from p17_turntaking.playback import ASK, HUM, STOP, from_mark, how_quiet, play_from_mark
 from p17_turntaking.run_marks import timeline, warm_up
 from p17_turntaking.script import load, take_audio
 from p17_turntaking.web.server import Tabs
@@ -128,6 +128,12 @@ async def replay(tabs: Tabs, take: dict, audio: np.ndarray, mark: dict, stt) -> 
         await link.close()
 
 
+def why_stopped(held: list[dict]) -> str:
+    """The first thing that stopped it. If Whisper is too slow on a busy computer, stopping is the safe choice."""
+    why = next((h["why"] for h in held if h["what"] == "stopped"), "no reason was logged")
+    return {"no verdict in time": "Whisper was too slow, so it stopped to be safe", "long": "it was too long for a hum"}.get(why, f"heard as '{why}'")
+
+
 async def story(args) -> None:
     from p16_agent.stt import Whisper
 
@@ -149,7 +155,7 @@ async def story(args) -> None:
         rows += await scene(tabs, take, audio, name)
     if rows:
         out = await replay(tabs, take, audio, rows[0], stt)
-        line = f"the hum {'did not stop it' if out['went_on'] else 'stopped it'}; \"{STOP}\" " + (f"stopped it, quiet after {out['quiet_after_ms']} ms" if out["stopped"] else "did not get its turn")
+        line = f"the hum {'did not stop it' if out['went_on'] else 'stopped it (' + why_stopped(out['held']) + ')'}; \"{STOP}\" " + ("stopped it, " + how_quiet(out['quiet_after_ms']) if out["stopped"] else "did not get its turn")
         tabs.tell("log", text=line)
         print("  " + line)
     table = OUTPUT_DIR / "marks_test.txt"

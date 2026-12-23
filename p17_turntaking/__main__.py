@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import importlib
+import sys
 
 from p17_turntaking.fetch import GROUPS
 from p17_turntaking.marks import REPEATS
@@ -58,6 +59,11 @@ def add_turns(sub) -> None:
     p.add_argument("--threads", type=int, default=4, help="for Whisper")
     p.add_argument("--stay-s", type=float, default=30, help="how long the tabs stay alive after the story")
     p.add_argument("--no-browser", action="store_true", help="tell the story in the terminal only")
+    p = sub.add_parser("reproduce", help="check the saved work, or list the commands that made it")
+    p.add_argument("--check", action="store_true")
+    p.add_argument("--name", default="main", help="which of our models")
+    p = sub.add_parser("deck-data", help="write the numbers the deck draws")
+    p.add_argument("--to", required=True, help="a .json file")
     p = sub.add_parser("plots", help="draw the deck's figures from saved results")
     p.add_argument("--name", default="main", help="which of our models")
     p = sub.add_parser("agent", help="P16's whole agent, across a network")
@@ -70,6 +76,7 @@ def add_turns(sub) -> None:
     p.add_argument("--show", action="store_true")
     p = sub.add_parser("turns", help="does it cut people off, and does a hum stop it?")
     p.add_argument("--set", choices=("pauses", "backchannel"), default="pauses")
+    p.add_argument("--made", choices=("parts", "flow"), default="parts", help="pauses: say the two halves apart, or in one go and cut")
     p.add_argument("--arm", nargs="+", choices=ARMS, default=list(ARMS))
     p.add_argument("--fallback-ms", type=int, default=FALLBACK_MS, help="how long to wait after the judge says no")
     p.add_argument("--threads", type=int, default=4, help="for Whisper")
@@ -110,15 +117,15 @@ def build_parser() -> argparse.ArgumentParser:
     return parser
 
 
-HOMES = {"fetch": "fetch", "align": "run_align", "marks": "run_marks", "channel": "run_channel", "transport": "run_transport", "turns": "run_turns", "agent": "run_agent", "demo": "demo", "plots": "plots"}
+HOMES = {"fetch": "fetch", "align": "run_align", "marks": "run_marks", "channel": "run_channel", "transport": "run_transport", "turns": "run_turns", "agent": "run_agent", "demo": "demo", "plots": "plots", "deck-data": "deck_data", "reproduce": "reproduce"}
 STEPS = {"clips": "data", "anchor": "evaluate", "train-audio": "train_audio", "words": "train_text", "train-text": "train_text", "fuse": "fusion", "export": "export"}
 
 
-def main() -> None:
+def main() -> int | None:
     args = build_parser().parse_args()
     home, name = (f"eot.{STEPS[args.step]}", args.step) if args.command == "eot" else (HOMES[args.command], args.command)
-    getattr(importlib.import_module(f"p17_turntaking.{home}"), f"run_{name.replace('-', '_')}")(args)
+    return getattr(importlib.import_module(f"p17_turntaking.{home}"), f"run_{name.replace('-', '_')}")(args)
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

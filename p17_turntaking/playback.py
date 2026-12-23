@@ -69,6 +69,11 @@ def from_mark(audio: np.ndarray, position_s: float) -> bytes:
     return (np.clip(audio[max(0, round(position_s * MODEL_RATE_HZ)):], -1, 1) * 32767).astype("<i2").tobytes()
 
 
+def how_quiet(ms: int) -> str:
+    """The reading has pauses of its own. If "wait" falls in one, there was nothing to cut off."""
+    return f"quiet {ms} ms after its first sound" if ms > 0 else "in a pause of the reading, so it was quiet already"
+
+
 # [S32] The director hums, and it goes on. The director says "wait", and P16's own `_barge_in` stops it.
 async def play_from_mark(line, stt, tape: bytes, says: dict[str, bytes], tell=lambda kind, data: None) -> dict:
     """`says` holds the director's three lines as 16 kHz sound."""
@@ -114,7 +119,7 @@ async def play_from_mark(line, stt, tape: bytes, says: dict[str, bytes], tell=la
         out["stopped"] = out["went_on"] and bool(agent.barge_ins)
         if out["went_on"] and agent.barge_ins:
             out["quiet_after_ms"] = round(1000 * (agent.barge_ins[-1]["last_sound"] - spoke))
-            note(f"stopped, quiet {out['quiet_after_ms']} ms after the first sound of \"{STOP}\"")
+            note(f"stopped by \"{STOP}\", {how_quiet(out['quiet_after_ms'])}")
         await asyncio.sleep(0.3)
         line.hang_up()
 

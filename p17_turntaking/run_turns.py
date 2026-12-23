@@ -67,11 +67,28 @@ def spoken(text: str, voice: str) -> np.ndarray:
     return np.load(path)
 
 
-def pause_item(k: int, voices) -> dict:
-    """The first part is said as an unfinished phrase, so its voice hangs. Then a real gap, then the rest."""
+def split_flow(first: str, rest: str, voice: str) -> tuple[np.ndarray, np.ndarray]:
+    """Said in one go, then cut where the second part begins. The voice before the cut does not know a pause is coming."""
+    import re
+
+    plain = lambda text: re.sub(r"[^a-z' ]", "", text.lower()).strip()
+    sound = spoken(f"{first.strip().rstrip(',')} {rest.strip()}", voice)
+    cut = round(_aligner().words(sound, f"{plain(first)} {plain(rest)}")[len(plain(first).split())].start_s * MODEL_RATE_HZ)
+    return sound[:cut], sound[cut:]
+
+
+@lru_cache(maxsize=1)
+def _aligner():
+    from p17_turntaking.align import Aligner
+
+    return Aligner()
+
+
+def pause_item(k: int, voices, made: str = "parts") -> dict:
+    """`parts`: each half is spoken by itself, with a comma at the end of the first. `flow`: one sentence, cut in two. Then a gap between them."""
     first, rest = PAUSE_SENTENCES[k].split("|")
     voice, gap = voices[k % len(voices)], float(np.random.default_rng([SEED, k]).uniform(*PAUSE_S))
-    a, b = spoken(first.strip(), voice), spoken(rest.strip(), voice)
+    a, b = split_flow(first, rest, voice) if made == "flow" else (spoken(first.strip(), voice), spoken(rest.strip(), voice))
     return {"id": f"pause-{k + 1:02d}", "sound": np.concatenate([a, np.zeros(round(gap * MODEL_RATE_HZ), dtype=np.float32), b]), "gap_s": gap, "end_s": len(a) / MODEL_RATE_HZ + gap + len(b) / MODEL_RATE_HZ}
 
 
@@ -133,10 +150,10 @@ def pauses(args) -> None:
     from p16_agent import CALLER_VOICES
     from p17_turntaking.turns.mind import make_ears
 
-    items = [pause_item(k, CALLER_VOICES) for k in range(len(PAUSE_SENTENCES))]
+    items = [pause_item(k, CALLER_VOICES, args.made) for k in range(len(PAUSE_SENTENCES))]
     out = {arm: [pause_trial(make_ears(arm, args.name, args.fallback_ms), item, k) for k, item in enumerate(items)] for arm in args.arm}
-    (RESULT_DIR / "turns_pauses.json").write_text(json.dumps(out, indent=1))
-    print(f"{len(items)} sentences with a pause of {PAUSE_S[0]} to {PAUSE_S[1]} s inside. Kokoro voices, so this is synthetic speech.")
+    (RESULT_DIR / f"turns_pauses{'_flow' if args.made == 'flow' else ''}.json").write_text(json.dumps(out, indent=1))
+    print(f"{len(items)} sentences with a pause of {PAUSE_S[0]} to {PAUSE_S[1]} s inside. Kokoro voices, so this is synthetic speech. " + ("Each half was spoken by itself." if args.made == "parts" else "Each was spoken in one go, then cut."))
     print(f"{'ears':<12}{'cut in':>10}{'wait after the end, p50':>26}{'p95':>9}{'judge p50':>12}")
     for arm, rows in out.items():
         waits, thinks = [r["wait_s"] for r in rows if r["wait_s"] is not None], [ms for r in rows for ms in r["judge_ms"]]

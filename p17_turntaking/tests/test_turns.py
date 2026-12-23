@@ -1,6 +1,7 @@
 """Who has the floor? The rules, without any model."""
 import asyncio
 
+import numpy as np
 import pytest
 
 from p16_agent.stages import SpeechEvent
@@ -173,3 +174,30 @@ def test_the_voice_heard_in_tuning_is_in_no_headline_row():
     text = overlap_table([row("hum", TUNED_VOICE, True), row("hum", "af_bella", False), row("floor", "af_bella", True), row("floor", TUNED_VOICE, True)]).splitlines()
     assert text[1].split()[:4] == ["hum", "1", "1", "0"]
     assert any(line.startswith("hum, voice used in tuning") and line.split()[-4:-1] == ["1", "1", "1"] for line in text)
+
+
+def test_the_demo_says_why_a_hum_stopped_it():
+    from p17_turntaking.demo import why_stopped
+    from p17_turntaking.playback import how_quiet
+
+    assert "too slow" in why_stopped([{"what": "went on", "why": "Mm-hmm."}, {"what": "stopped", "why": "no verdict in time"}])
+    assert "Uh-huh." in why_stopped([{"what": "stopped", "why": "Uh-huh."}])
+    assert how_quiet(240).startswith("quiet 240 ms") and "pause" in how_quiet(-684)
+
+
+def test_a_sentence_spoken_in_one_go_is_cut_at_the_second_part(monkeypatch):
+    from types import SimpleNamespace
+
+    from p17_turntaking import run_turns
+
+    sound = np.arange(32000, dtype=np.float32)
+    asked = {}
+
+    def words(heard, text):
+        asked["text"] = text
+        return [SimpleNamespace(start_s=0.25 * i) for i in range(len(text.split()))]
+    monkeypatch.setattr(run_turns, "spoken", lambda text, voice: sound)
+    monkeypatch.setattr(run_turns, "_aligner", lambda: SimpleNamespace(words=words))
+    first, rest = run_turns.split_flow("My number is,", "five five.", "any")
+    assert asked["text"] == "my number is five five"
+    assert len(first) == round(0.75 * 16000) and np.array_equal(np.concatenate([first, rest]), sound)
