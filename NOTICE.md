@@ -29,3 +29,7 @@ ESC-50 (Piczak, 2015) is CC BY-NC. Its coughs and typing are used for counts onl
 **Used at run time, not distributed here**
 
 aiortc (BSD-3-Clause) carries the WebRTC calls. `espeakng-loader` carries the espeak-ng library, which is GPL-3.0. Both are installed dependencies.
+
+## Telemetry in onnxruntime
+
+The shared environment has onnxruntime 1.31.1, which includes a client for Microsoft's telemetry collector and keeps a device ID and an event queue in `~/.cache/Microsoft/DeveloperTools/.onnxruntime/`. `./vl` sets `ORT_DISABLE_TELEMETRY=1`, so any run here that loads onnxruntime, directly or through another library, leaves it off. In a test with a fresh cache folder, that setting stopped it writing either file. Runs made before 24 December 2026 did not have it set.
