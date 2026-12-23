@@ -31,6 +31,10 @@ def add_network(sub) -> None:
     p.add_argument("--inject", choices=FAULTS, default="none")
     p.add_argument("--budget-s", type=float)
     p.add_argument("--show", action="store_true", help="only print the saved table")
+    p = sub.add_parser("channel", help="lost for good, or late? The data channel in three modes")
+    p.add_argument("--condition", nargs="+", choices=CONDITIONS, metavar="NAME")
+    p.add_argument("--messages", type=int, default=400)
+    p.add_argument("--seed", type=int, default=1)
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -40,7 +44,7 @@ def build_parser() -> argparse.ArgumentParser:
     return parser
 
 
-HOMES = {"fetch": "fetch", "align": "run_align", "marks": "run_marks"}
+HOMES = {"fetch": "fetch", "align": "run_align", "marks": "run_marks", "channel": "run_channel"}
 
 
 def main() -> None:

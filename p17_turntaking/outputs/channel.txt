@@ -1,0 +1,10 @@
+condition             mode                      sent  never     p50     p95     p99   worst ms   settings
+loss 2%               sent once                  400      3       2       3       3       8      ordered=False maxRetransmits=0
+loss 2%               sent 3 times               400      0       2       3      42      43      ordered=False maxRetransmits=0
+loss 2%               resent until it arrives    400      0       2       3     755    1508      ordered=True maxRetransmits=None
+loss 5%               sent once                  400     23       2       3       4       8      ordered=False maxRetransmits=0
+loss 5%               sent 3 times               400      0       2      42      42      82      ordered=False maxRetransmits=0
+loss 5%               resent until it arrives    400      0       2     755    1010    1510      ordered=True maxRetransmits=None
+loss 2%, RTT +150 ms  sent once                  400      3      78      79      80      83      ordered=False maxRetransmits=0
+loss 2%, RTT +150 ms  sent 3 times               400      0      78      79     117     119      ordered=False maxRetransmits=0
+loss 2%, RTT +150 ms  resent until it arrives    400      0      78      80      85    1078      ordered=True maxRetransmits=None

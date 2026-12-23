@@ -27,7 +27,9 @@ DRIFT_PPM, INTO_SESSION_S = 50, 3600    # an ordinary clock error, one hour into
 TAIL_S = 1.6                            # time for late marks to arrive
 TOGETHER = 1                            # calls at the same time in one process; more is faster and less steady
 WITHIN_MS = 40                          # two packets
+# The stall rule, frozen before the first test call. It came after the first dev runs, which this machine had spoiled.
 STALL_MS = 40                           # a call counts only if our own clocks never fell behind by more
+MOST_REJECTED = 0.20                    # if more calls than this are set aside in any condition, stop and ask
 TRIES = 6
 
 
@@ -132,7 +134,10 @@ async def grid(split: str, args) -> None:
     start = time.monotonic()
     # [S7] A call where this busy machine stalled says nothing about the network. It is kept, counted and run again.
     for attempt in range(TRIES):
+        planned = len(args.seeds) * len(takes)
         todo = [(name, seed, t) for seed in args.seeds for name in names for t in takes if (name, seed, t["id"]) not in done]
+        for name in names if attempt or not todo else []:
+            stop_if_unsteady(read(path), key, name, 0)
         for i in range(0, len(todo), args.together):
             if args.budget_s and time.monotonic() - start > args.budget_s:
                 print(f"time budget reached with {len(todo) - i} calls to go; run it again to go on")
@@ -145,6 +150,24 @@ async def grid(split: str, args) -> None:
                     out.writelines(json.dumps({**row, "seed": seed, "key": key}) + "\n" for row in call)
                     if call[0]["call"]["steady"]:
                         done.add((name, seed, t["id"]))
+            for name in {name for name, _, _ in part}:
+                stop_if_unsteady(read(path), key, name, planned)
+
+
+def attempts(rows: list[dict], name: str) -> dict[tuple, bool]:
+    """Every call made under one condition, and whether our clocks were steady."""
+    return {(r["seed"], r["take"], json.dumps(r["call"], sort_keys=True)): r["call"]["steady"] for r in rows if r["condition"] == name}
+
+
+def too_unsteady(calls: dict[tuple, bool], planned: int) -> bool:
+    """`planned` keeps one early stall from ending a run: the share is taken of the calls made or planned, whichever is more."""
+    return bool(calls) and sum(not ok for ok in calls.values()) > MOST_REJECTED * max(len(calls), planned)
+
+
+def stop_if_unsteady(rows: list[dict], key: str, name: str, planned: int) -> None:
+    calls = attempts([r for r in rows if r["key"] == key], name)
+    if too_unsteady(calls, planned):
+        raise SystemExit(f"stopped: {sum(not ok for ok in calls.values())} of {len(calls)} calls in '{name}' met a stall of this machine, over 1 in 5. Ask before running more.")
 
 
 def read(path) -> list[dict]:

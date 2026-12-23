@@ -1,0 +1,137 @@
+[
+ {
+  "condition": "loss 2%",
+  "mode": "sent once",
+  "sent": 400,
+  "never_arrived": 3,
+  "p50_ms": 1.8,
+  "p95_ms": 2.6,
+  "p99_ms": 3.2,
+  "worst_ms": 7.5,
+  "settings": {
+   "ordered": false,
+   "maxRetransmits": 0,
+   "maxPacketLifeTime": null
+  }
+ },
+ {
+  "condition": "loss 2%",
+  "mode": "sent 3 times",
+  "sent": 400,
+  "never_arrived": 0,
+  "p50_ms": 1.9,
+  "p95_ms": 3.0,
+  "p99_ms": 41.9,
+  "worst_ms": 42.8,
+  "settings": {
+   "ordered": false,
+   "maxRetransmits": 0,
+   "maxPacketLifeTime": null
+  }
+ },
+ {
+  "condition": "loss 2%",
+  "mode": "resent until it arrives",
+  "sent": 400,
+  "never_arrived": 0,
+  "p50_ms": 2.0,
+  "p95_ms": 3.3,
+  "p99_ms": 755.1,
+  "worst_ms": 1508.4,
+  "settings": {
+   "ordered": true,
+   "maxRetransmits": null,
+   "maxPacketLifeTime": null
+  }
+ },
+ {
+  "condition": "loss 5%",
+  "mode": "sent once",
+  "sent": 400,
+  "never_arrived": 23,
+  "p50_ms": 2.1,
+  "p95_ms": 3.0,
+  "p99_ms": 3.6,
+  "worst_ms": 8.2,
+  "settings": {
+   "ordered": false,
+   "maxRetransmits": 0,
+   "maxPacketLifeTime": null
+  }
+ },
+ {
+  "condition": "loss 5%",
+  "mode": "sent 3 times",
+  "sent": 400,
+  "never_arrived": 0,
+  "p50_ms": 2.2,
+  "p95_ms": 41.6,
+  "p99_ms": 42.5,
+  "worst_ms": 81.9,
+  "settings": {
+   "ordered": false,
+   "maxRetransmits": 0,
+   "maxPacketLifeTime": null
+  }
+ },
+ {
+  "condition": "loss 5%",
+  "mode": "resent until it arrives",
+  "sent": 400,
+  "never_arrived": 0,
+  "p50_ms": 2.4,
+  "p95_ms": 754.8,
+  "p99_ms": 1010.0,
+  "worst_ms": 1509.7,
+  "settings": {
+   "ordered": true,
+   "maxRetransmits": null,
+   "maxPacketLifeTime": null
+  }
+ },
+ {
+  "condition": "loss 2%, RTT +150 ms",
+  "mode": "sent once",
+  "sent": 400,
+  "never_arrived": 3,
+  "p50_ms": 77.7,
+  "p95_ms": 79.1,
+  "p99_ms": 80.0,
+  "worst_ms": 82.6,
+  "settings": {
+   "ordered": false,
+   "maxRetransmits": 0,
+   "maxPacketLifeTime": null
+  }
+ },
+ {
+  "condition": "loss 2%, RTT +150 ms",
+  "mode": "sent 3 times",
+  "sent": 400,
+  "never_arrived": 0,
+  "p50_ms": 77.9,
+  "p95_ms": 79.4,
+  "p99_ms": 117.0,
+  "worst_ms": 119.0,
+  "settings": {
+   "ordered": false,
+   "maxRetransmits": 0,
+   "maxPacketLifeTime": null
+  }
+ },
+ {
+  "condition": "loss 2%, RTT +150 ms",
+  "mode": "resent until it arrives",
+  "sent": 400,
+  "never_arrived": 0,
+  "p50_ms": 78.0,
+  "p95_ms": 79.5,
+  "p99_ms": 85.1,
+  "worst_ms": 1078.2,
+  "settings": {
+   "ordered": true,
+   "maxRetransmits": null,
+   "maxPacketLifeTime": null
+  }
+ }
+]

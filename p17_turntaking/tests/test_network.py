@@ -153,3 +153,48 @@ def test_media_is_told_from_the_rest():
 
 def test_slates_do_not_overlap_the_take():
     assert SLATE_AT_S[-1] + 0.12 < TAKE_AT_S and math.isclose(len(slate(0, 48_000)) / 48_000, 0.12)
+
+
+def rows_of(stalls: list[bool], name: str = "clean") -> list[dict]:
+    return [{"condition": name, "seed": 1, "take": f"t{i}", "key": "k", "call": {"steady": not stalled, "n": i}} for i, stalled in enumerate(stalls)]
+
+
+def test_the_stall_rule_stops_at_more_than_one_in_five():
+    from p17_turntaking.run_marks import MOST_REJECTED, STALL_MS, attempts, stop_if_unsteady, too_unsteady
+
+    assert (STALL_MS, MOST_REJECTED) == (40, 0.20)
+    assert not too_unsteady(attempts(rows_of([True] * 2 + [False] * 8), "clean"), 0)
+    assert too_unsteady(attempts(rows_of([True] * 3 + [False] * 8), "clean"), 0)
+    assert not too_unsteady(attempts(rows_of([True]), "clean"), 36)         # one early stall is not a verdict
+    assert too_unsteady(attempts(rows_of([True] * 8), "clean"), 36)
+    with pytest.raises(SystemExit):
+        stop_if_unsteady(rows_of([True] * 8), "k", "clean", 36)
+
+
+def test_the_headline_table_shows_both_rows_and_the_count():
+    from p17_turntaking.report import marks_table
+
+    def row(take, steady, error):
+        return {"condition": "clean", "seed": 1, "take": take, "mark": f"{take}-1", "fate": "landed", "delivery_ms": 5.0, "call": {"steady": steady},
+                "error_ms": dict.fromkeys(("audio time", "wall clock", "arrival"), error), "inside": dict.fromkeys(("audio time", "wall clock", "arrival"), True)}
+
+    text = marks_table([row("a", False, 500.0), row("a", True, 1.0), row("b", True, 2.0)])
+    lines = text.splitlines()
+    assert "steady" in lines[2] and " 2.0" in lines[2] and "500" not in lines[2]
+    assert "all made" in lines[5] and "500.0" in lines[5]
+    assert "1 of 3" in text
+
+
+def test_marks_are_sent_without_a_second_try_by_the_network():
+    from p17_turntaking.net.rtc import Pair
+
+    async def run():
+        relay = await Relay(Weather(), 1).open()
+        sound = np.zeros(NET_FRAME, dtype=np.float32)
+        plain, sure = Pair(sound, relay, Player(), print), Pair(sound, relay, Player(), print, reliable=True)
+        settings = [(p.channel.ordered, p.channel.maxRetransmits) for p in (plain, sure)]
+        await plain.close()
+        await asyncio.gather(sure.narrator.close(), sure.director.close())
+        return settings
+
+    assert asyncio.run(run()) == [(False, 0), (True, None)]

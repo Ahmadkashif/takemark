@@ -28,6 +28,14 @@ From this folder, once it is built:
 - Deck: `../../study-track/tours/p17.html`
 - `CLAUDE.md`: the rules the building agent follows.
 
+## Which runs count
+
+A call counts in the "steady" rows only if this machine's own sound clocks never fell more than 40 ms behind. The rule never looks at where the marks landed.
+
+The rule came after the first dev runs, not before them. In those runs other work held the CPU, and our own audio source stalled for up to 750 ms, which looked like packet loss. Those early dev files were discarded. The rule was then fixed in code before any test clip was played through the network.
+
+Every table shows two rows: the steady calls, and every call that was made. It also counts the calls set aside in each condition. If that is more than 1 in 5, the run stops.
+
 ## Local only
 
 Everything this build runs binds 127.0.0.1: no STUN or TURN server, no cloud account, no microphone. Tests check it.
