@@ -101,11 +101,11 @@ def predict(model: TextModel, texts: list[str], batch: int = 32) -> np.ndarray:
 # [S26] Only the small LoRA matrices learn. The language model's own weights stay as they were.
 def run_train_text(args) -> None:
     torch.set_num_threads(args.threads)
-    clips, words = chosen("train"), saved_words("train")
-    if missing := sum(f["id"] not in words for f in clips.facts):
+    facts, words = chosen("train").facts, saved_words("train")     # the sound is let go here
+    if missing := sum(f["id"] not in words for f in facts):
         raise SystemExit(f"{missing} clips have no words yet: run `eot words`")
-    texts, done = [words[f["id"]] for f in clips.facts], np.array([f["done"] for f in clips.facts], dtype=np.float32)
-    held = np.array([is_held_back(f) for f in clips.facts])
+    texts, done = [words[f["id"]] for f in facts], np.array([f["done"] for f in facts], dtype=np.float32)
+    held = np.array([is_held_back(f) for f in facts])
     train_rows, held_rows = np.flatnonzero(~held), np.flatnonzero(held)
     model = TextModel()
     lora = [p for p in model.lm.parameters() if p.requires_grad]
@@ -128,6 +128,8 @@ def run_train_text(args) -> None:
             loss.backward()
             optimiser.step()
             losses.append(loss.item())
+            if len(losses) == 5 and not epoch and (full := (time.monotonic() - begin) / 5 * len(order) / BATCH) > args.minutes * 60:
+                raise SystemExit(f"one epoch would take about {full / 60:.0f} minutes, more than --minutes {args.minutes}. Nothing was saved.")
         guess = predict(model, [texts[k] for k in held_rows])
         held_loss = float(np.logaddexp(0, np.where(done[held_rows] > 0, -guess, guess)).mean())
         if held_loss < best:
@@ -136,4 +138,4 @@ def run_train_text(args) -> None:
         print(f"epoch {epoch + 1}: loss {np.mean(losses):.3f}, held back {held_loss:.3f}, right {((guess > 0) == (done[held_rows] > 0)).mean():.1%}, "
               f"{time.monotonic() - begin:.0f} s", flush=True)
     best_guess = predict(model.load(args.name), [texts[k] for k in held_rows])
-    print(score_table({"text, held back": (best_guess, [clips.facts[i] for i in held_rows])}))
+    print(score_table({"text, held back": (best_guess, [facts[i] for i in held_rows])}))

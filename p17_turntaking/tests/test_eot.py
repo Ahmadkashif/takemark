@@ -101,3 +101,15 @@ def test_load_joins_files_and_can_take_one_language(tmp_path, monkeypatch):
         clips = data.load("train", language)
         assert [f["id"] for f in clips.facts] == want
         assert [round(float(clips.clip(i)[-1]) * 32768) for i in range(len(want))] == want == [len(clips.clip(i)) for i in range(len(want))]
+
+
+def test_frozen_fusion_is_refused_when_a_model_under_it_has_changed(tmp_path, monkeypatch):
+    from p17_turntaking.eot import fusion
+
+    monkeypatch.setattr(fusion, "SETTINGS", tmp_path / "fusion.json")
+    monkeypatch.setattr(fusion, "fingerprint", lambda kind, name: "before")
+    fusion.save({"mix": {"use": [0]}}, "main", 397)
+    assert fusion.load_models("main") == {"mix": {"use": [0]}}
+    monkeypatch.setattr(fusion, "fingerprint", lambda kind, name: "after")
+    with pytest.raises(SystemExit):
+        fusion.load_models("main")

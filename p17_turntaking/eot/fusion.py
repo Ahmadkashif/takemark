@@ -65,14 +65,6 @@ def score(model: dict, x: np.ndarray) -> np.ndarray:
     return z @ np.array(model["weights"][:-1]) + model["weights"][-1]
 
 
-def save(models: dict[str, dict]) -> None:
-    (WEIGHT_DIR / "fusion.json").write_text(json.dumps(models, indent=1))
-
-
-def load_models() -> dict[str, dict]:
-    return json.loads((WEIGHT_DIR / "fusion.json").read_text())
-
-
 def fingerprint(kind: str, name: str) -> str:
     return hashlib.sha256((WEIGHT_DIR / f"{kind}-{name}.pt").read_bytes()).hexdigest()[:8]
 
@@ -102,6 +94,8 @@ def everything(split: str, args) -> tuple[Clips, np.ndarray]:
     return clips, np.column_stack([audio_scores(clips, split, args.name), text, pitch])
 
 
+HEADLINE = "audio + words + pitch"        # named before any test clip was scored
+SETTINGS = RESULT_DIR / "fusion.json"
 MIXES = {"audio + words": (0, 1), "audio + pitch": (0, 2, 3, 4), "audio + words + pitch": (0, 1, 2, 3, 4, 5)}
 
 
@@ -117,31 +111,57 @@ def paired(a: np.ndarray, b: np.ndarray, facts: list[dict]) -> tuple[float, floa
     return (float(gain.mean()), *interval(list(groups.values()), np.mean))
 
 
+def save(models: dict[str, dict], name: str, clips: int) -> None:
+    """The settings are committed before a test clip is scored, with the prints of the two models they belong to."""
+    SETTINGS.write_text(json.dumps({"headline": HEADLINE, "limit": 0.0, "fitted_on": f"{clips} held-back English clips",
+                                    "models": {kind: fingerprint(kind, name) for kind in ("audio", "text")}, "columns": NAMES, "mixes": models}, indent=1) + "\n")
+
+
+def load_models(name: str) -> dict[str, dict]:
+    """The frozen mixes. They are refused if a model under them has changed."""
+    saved = json.loads(SETTINGS.read_text())
+    if saved["models"] != {kind: fingerprint(kind, name) for kind in ("audio", "text")}:
+        raise SystemExit("the settings in fusion.json belong to other weights: run `eot fuse --fit` first")
+    return saved["mixes"]
+
+
 def run_fuse(args) -> None:
-    """Fit on held-back clips, then score every judge on clips and people it has never met."""
+    """With `--fit`, choose the weights on held-back clips. Without it, score every judge on clips it has never met."""
     torch.set_num_threads(args.threads)
+    if args.fit:
+        return fit_mixes(args)
+    models = load_models(args.name)
+    for split in args.splits:
+        score_split(split, models, args)
+
+
+def fit_mixes(args) -> None:
     held, x = everything("train", args)
     done = np.array([f["done"] for f in held.facts], dtype=float)
     models = {name: fit(x, done, use) for name, use in MIXES.items()}
-    save(models)
+    save(models, args.name, len(held))
     print(f"fitted on {len(held)} held-back clips. Weights, each for one standard deviation:")
     for name, m in models.items():
         print(f"  {name:<24}" + ", ".join(f"{NAMES[k]} {w:+.2f}" for k, w in zip(m["use"], m["weights"])))
-    for split in ("test", "pauses"):
-        clips, x = everything(split, args)
-        smart = cached(f"smart-turn_{split}", lambda: smart_turn(load(split)))
-        smart = smart[[f["language"] == "en" for f in load(split).facts]]
-        judges = {"Smart Turn v3.2": smart, "audio": x[:, 0], "words": x[:, 1], **{name: score(m, x) for name, m in models.items()}}
-        np.save(RESULT_DIR / f"scores_fused-{args.name}_{split}.npy", judges["audio + words + pitch"].astype(np.float32))
-        print(f"\n{split}, English\n" + score_table({name: (s, clips.facts) for name, s in judges.items()}))
-        gain, low, high = paired(judges["audio + words + pitch"], judges["audio"], clips.facts)
-        print(f"all three against audio alone: {100 * gain:+.1f} points, 95% interval {100 * low:+.1f} to {100 * high:+.1f}")
-        if split == "pauses":
-            print("\nlimit and fallback timer chosen on half of the recordings, scored on the other half")
-            print(pair_table(judges, clips.facts))
-            for cohort in sorted({f["cohort"] for f in clips.facts}):
-                mask = np.array([f["cohort"] == cohort for f in clips.facts])
-                facts = [f for f, m in zip(clips.facts, mask) if m]
-                gain, low, high = paired(judges["audio + words + pitch"][mask], judges["audio"][mask], facts)
-                print(f"\n{cohort}: all three against audio alone {100 * gain:+.1f} points, {100 * low:+.1f} to {100 * high:+.1f}")
-                print(score_table({name: (s[mask], facts) for name, s in judges.items()}))
+    print("\nthe same held-back clips, so the mixes have seen the answers:")
+    print(score_table({"audio": (x[:, 0], held.facts), "words": (x[:, 1], held.facts), **{name: (score(m, x), held.facts) for name, m in models.items()}}))
+
+
+def score_split(split: str, models: dict[str, dict], args) -> None:
+    clips, x = everything(split, args)
+    smart = cached(f"smart-turn_{split}", lambda: smart_turn(load(split)))
+    smart = smart[[f["language"] == "en" for f in load(split).facts]]
+    judges = {"Smart Turn v3.2": smart, "audio": x[:, 0], "words": x[:, 1], **{name: score(m, x) for name, m in models.items()}}
+    np.save(RESULT_DIR / f"scores_fused-{args.name}_{split}.npy", judges[HEADLINE].astype(np.float32))
+    print(f"\n{split}, English\n" + score_table({name: (s, clips.facts) for name, s in judges.items()}))
+    gain, low, high = paired(judges[HEADLINE], judges["audio"], clips.facts)
+    print(f"all three against audio alone: {100 * gain:+.1f} points, 95% interval {100 * low:+.1f} to {100 * high:+.1f}")
+    if split == "pauses":
+        print("\nlimit and fallback timer chosen on half of the recordings, scored on the other half")
+        print(pair_table(judges, clips.facts))
+        for cohort in sorted({f["cohort"] for f in clips.facts}):
+            mask = np.array([f["cohort"] == cohort for f in clips.facts])
+            facts = [f for f, m in zip(clips.facts, mask) if m]
+            gain, low, high = paired(judges[HEADLINE][mask], judges["audio"][mask], facts)
+            print(f"\n{cohort}: all three against audio alone {100 * gain:+.1f} points, {100 * low:+.1f} to {100 * high:+.1f}")
+            print(score_table({name: (s[mask], facts) for name, s in judges.items()}))

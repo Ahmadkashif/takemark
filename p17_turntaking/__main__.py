@@ -101,6 +101,8 @@ def add_turns(sub) -> None:
     p.add_argument("--threads", type=int, default=6)
     p.add_argument("--name", default="main")
     p = eot.add_parser("fuse", help="join sound, words and pitch, then test every judge")
+    p.add_argument("--fit", action="store_true", help="choose the weights on held-back clips, and score no test clip")
+    p.add_argument("--splits", nargs="+", default=["test", "pauses"], choices=("test", "pauses"))
     p.add_argument("--threads", type=int, default=1)
     p.add_argument("--name", default="main")
     p = eot.add_parser("export", help="the audio model as int8 ONNX, checked and timed")

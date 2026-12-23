@@ -282,3 +282,7 @@ If time runs short, the text model shrinks first, then Spanish. The headline, th
 - **Four targets are missed and marked xfail:** the 30 sentences, coughs (3 of 10), the WebSocket at 2% loss alone, and 0.9 s for the whole agent.
 - **The first start of the transport grid was stopped after 95 seconds**, because our own transcript job had woken up beside it. Nothing had been written or seen.
 - **The whole agent's wait is not split by stage.** The call logs don't hold the parts.
+- **The text model had one epoch, not three.** The epoch took 36 minutes on the shared cores, far over the 18 asked for, because the limit was only checked between epochs. It now stops after five steps if one epoch won't fit.
+- **The text model learned from 1,603 transcripts, not 4,484.** Writing down every clip takes too long on one thread. It hears English only.
+- **The text model's window overran.** I booked 22 minutes and held it for about 38, because the time limit was only checked between epochs. P18's test calls started late.
+- **Fusion is frozen before it meets a test clip.** `eot fuse --fit` chooses the weights on the 397 held-back clips and writes `outputs/results/fusion.json`. Scoring refuses to run if a model under it has changed.

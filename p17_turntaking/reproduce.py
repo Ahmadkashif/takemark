@@ -19,7 +19,7 @@ FEW_CLIPS = 24
 CLOSE_LOGIT = 1e-3
 CLOSE_MS = 40                           # two frames of sound
 PLAN = ("fetch", "align --check", "marks --split dev", "marks --split test --seeds 1 2 3", "channel", "transport", "eot clips", "eot anchor", "eot train-audio", "eot words",
-        "eot train-text", "eot fuse", "eot export", "turns --set pauses", "turns --set backchannel", "agent", "plots", "reproduce --check")
+        "eot train-text", "eot fuse --fit", "eot fuse", "eot export", "turns --set pauses", "turns --set backchannel", "agent", "plots", "reproduce --check")
 
 
 def version_problems() -> list[str]:
