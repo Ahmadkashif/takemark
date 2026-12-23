@@ -286,3 +286,4 @@ If time runs short, the text model shrinks first, then Spanish. The headline, th
 - **The text model learned from 1,603 transcripts, not 4,484.** Writing down every clip takes too long on one thread. It hears English only.
 - **The text model's window overran.** I booked 22 minutes and held it for about 38, because the time limit was only checked between epochs. P18's test calls started late.
 - **Fusion is frozen before it meets a test clip.** `eot fuse --fit` chooses the weights on the 397 held-back clips and writes `outputs/results/fusion.json`. Scoring refuses to run if a model under it has changed.
+- **`eot compare` came after the scores.** It shows what words and pitch each add, from saved scores. Nothing was chosen with it.

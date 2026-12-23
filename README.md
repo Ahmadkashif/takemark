@@ -8,7 +8,7 @@ P17 of a 20-build voice AI portfolio: **Turn-taking Over the Network**. Written 
 
 **The problem, in their words** (paraphrased from research notes): "The director in New York marks retakes on a PDF while the narrator records in LA."
 
-**Status:** Built, except the text model and the fused model (<!--TEXTSTATUS-->being trained).
+**Status:** Built.
 
 ## Run it
 
@@ -47,12 +47,16 @@ A stamp of when the click arrives is 134 ms off on a clean line and 381 ms off o
 | Coughs that stopped it | 3 of 10 | 2 at most: missed |
 | Real interruptions | 10 of 10 stopped it, quiet after 220 ms at worst | 300 ms: met |
 | Our end-of-turn model, 1,583 English test clips | 91.7% (90.3 to 93.1). Smart Turn on the same clips: 92.8% (91.5 to 94.1) | about the same |
+| Sound, words and pitch together, same clips | 93.2% (91.9 to 94.4) | better than sound alone: +1.5 points (0.4 to 2.5) |
+| The same on 3,904 real pauses | 73.1%. Sound alone 72.3%, Smart Turn 71.2% | against sound alone, could be zero |
 | One decision on the CPU, int8 | 76 ms on 1 thread, 31 ms on 4 | 50 ms: only with 4 threads |
 | 30 sentences with a pause inside, cut in on | ours 28, Smart Turn 24, a 0.8 s timer 15 | 3 at most: **missed** |
 | Whole agent, middle wait | 3.0 to 3.2 s, all models on this CPU | 0.9 s, meant for cloud services: missed |
 
 - **Neither end-of-turn model reads a mid-sentence pause well on these synthetic voices.** In the test, the halves were spoken apart. A second version, added after seeing the first result, cuts one spoken sentence in two: ours 20, Smart Turn 19, the timer 15.
 - **After a hum the agent goes on, but with a gap of about 0.8 s.** If Whisper is too slow on a busy computer, the agent stops to be safe.
+- **Words helped a little, and pitch gave no clear gain.** Words need a transcript for every pause, which took 0.4 to 2.5 s here. So the live agent listens to sound only.
+- On real pauses, our models and Smart Turn trade cut-ins against waiting on almost the same line (`p17_turntaking/outputs/trade.png`).
 - Smart Turn's published 94.26% was not reproduced here. We ran 2 of its 10 test files, and the cause was not found.
 - On a clean line WebRTC is 197 ms slower than the WebSocket in the middle. It has a 100 ms buffer at each end, and the WebSocket's agent end has none.
 - TCP loss is modelled, and congestion control is left out.

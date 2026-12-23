@@ -56,6 +56,8 @@ def trade() -> dict:
 
     facts, out, half = load("pauses").facts, {}, []
     for path in sorted(RESULT_DIR.glob("scores_*_pauses.npy")):
+        if path.stem.startswith(("scores_pitch", "scores_text")):       # facts, and a judge that is not in the plot
+            continue
         points = [best_pair(np.load(path), facts, cost(None, facts, timer_s=t)[0]) for t in TIMERS_S[1:]]
         half = points[0]["test"]
         out[path.stem[7:-7]] = [[round(100 * p["cut_in"], 1), round(p["wait_s"], 2)] for p in points]

@@ -1,0 +1,10 @@
+        judge                   against            points      95% interval
+test    audio + words           audio                +1.1   +0.2 to +2.2
+test    audio + pitch           audio                +0.3   -0.2 to +0.7
+test    audio + words + pitch   audio + words        +0.3   -0.1 to +0.7
+test    audio + words + pitch   Smart Turn v3.2      +0.4   -1.0 to +1.8
+pauses  audio + words           audio                +0.3   -0.6 to +1.3
+pauses  audio + pitch           audio                -0.1   -0.5 to +0.3
+pauses  audio + words + pitch   audio + words        +0.5   +0.0 to +0.9
+pauses  audio + words + pitch   Smart Turn v3.2      +1.9   +0.3 to +3.5
+worked out after the scores had been seen; nothing was chosen with it

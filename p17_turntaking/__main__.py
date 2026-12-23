@@ -105,6 +105,8 @@ def add_turns(sub) -> None:
     p.add_argument("--splits", nargs="+", default=["test", "pauses"], choices=("test", "pauses"))
     p.add_argument("--threads", type=int, default=1)
     p.add_argument("--name", default="main")
+    p = eot.add_parser("compare", help="what each part of the fused model adds, from saved scores")
+    p.add_argument("--name", default="main")
     p = eot.add_parser("export", help="the audio model as int8 ONNX, checked and timed")
     p.add_argument("--threads", type=int, nargs="+", default=[1, 4])
     p.add_argument("--count", type=int, default=200, help="clips to time")
@@ -120,7 +122,7 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 HOMES = {"fetch": "fetch", "align": "run_align", "marks": "run_marks", "channel": "run_channel", "transport": "run_transport", "turns": "run_turns", "agent": "run_agent", "demo": "demo", "plots": "plots", "deck-data": "deck_data", "reproduce": "reproduce"}
-STEPS = {"clips": "data", "anchor": "evaluate", "train-audio": "train_audio", "words": "train_text", "train-text": "train_text", "fuse": "fusion", "export": "export"}
+STEPS = {"clips": "data", "anchor": "evaluate", "train-audio": "train_audio", "words": "train_text", "train-text": "train_text", "fuse": "fusion", "compare": "compare", "export": "export"}
 
 
 def main() -> int | None:
