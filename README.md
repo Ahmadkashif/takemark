@@ -41,7 +41,7 @@ How it came to be this way:
 3. The rule stopped the test grid at 2% loss, where 8 of 22 calls had stalled. By then 106 of the 252 planned calls had been made, once each. The run stopped before any was run again.
 4. The project's orchestrator then moved the headline to first tries, and dropped the reruns. **Both rows had been seen when that choice was made.** The stalled calls stay in the results file and in the headline.
 
-One marked word, `test02-4`, was missed in every call so far, on a clean line too. Its best match was 0.38 to 0.39, and the scripted director needs 0.55. That is a limit of the director, not of the network. The word counts as a miss in every share.
+One marked word, `test02-4`, was missed in all 21 calls that held it, on a clean line too. Its best match was 0.38 to 0.39, and the scripted director needs 0.55. That is a limit of the director, not of the network. The word counts as a miss in every share.
 
 ## Local only
 

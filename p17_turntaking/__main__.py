@@ -22,7 +22,7 @@ def add_network(sub) -> None:
     p.add_argument("--show", action="store_true", help="list every mark")
     p = sub.add_parser("marks", help="where do the director's marks land?")
     p.add_argument("--split", choices=("dev", "test"), default="dev")
-    p.add_argument("--condition", nargs="+", choices=CONDITIONS, metavar="NAME", help=f"default: all of {', '.join(CONDITIONS)}")
+    p.add_argument("--condition", nargs="+", choices=CONDITIONS, metavar="NAME", help=f"default: all of {', '.join(CONDITIONS)}".replace("%", "%%"))
     p.add_argument("--seeds", type=int, nargs="+", default=[1])
     p.add_argument("--repeats", type=int, default=REPEATS, help="copies of each mark; 0 sends one reliable message instead")
     p.add_argument("--buffer-ms", type=float, default=BUFFER_MS)
@@ -46,20 +46,35 @@ def add_network(sub) -> None:
     p.add_argument("--show", action="store_true")
 
 
+def add_turns(sub) -> None:
+    eot = sub.add_parser("eot", help="is the speaker finished? Data, training and tests").add_subparsers(dest="step", required=True)
+    p = eot.add_parser("clips", help="take the clips out of the downloads")
+    p.add_argument("--keep", action="store_true", help="don't delete the downloads afterwards")
+    eot.add_parser("anchor", help="Smart Turn against its published figure, and timers")
+    p = eot.add_parser("train-audio", help="train the audio model; run it again to go on")
+    p.add_argument("--epochs", type=int, default=5)
+    p.add_argument("--minutes", type=float, default=18)
+    p.add_argument("--threads", type=int, default=6)
+    p.add_argument("--languages", nargs="+", choices=("en", "es"), default=["en", "es"])
+    p.add_argument("--name", default="main")
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="./vl -m p17_turntaking", description="Takemark: a click in one city, pinned to a word in another")
     sub = parser.add_subparsers(dest="command", required=True)
     add_network(sub)
+    add_turns(sub)
     return parser
 
 
 HOMES = {"fetch": "fetch", "align": "run_align", "marks": "run_marks", "channel": "run_channel", "transport": "run_transport"}
+STEPS = {"clips": "data", "anchor": "evaluate", "train-audio": "train_audio"}
 
 
 def main() -> None:
     args = build_parser().parse_args()
-    module = importlib.import_module(f"p17_turntaking.{HOMES[args.command]}")
-    getattr(module, f"run_{args.command.replace('-', '_')}")(args)
+    home, name = (f"eot.{STEPS[args.step]}", args.step) if args.command == "eot" else (HOMES[args.command], args.command)
+    getattr(importlib.import_module(f"p17_turntaking.{home}"), f"run_{name.replace('-', '_')}")(args)
 
 
 if __name__ == "__main__":
