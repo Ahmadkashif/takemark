@@ -1,0 +1,7 @@
+1603 clips to learn from, 397 held back, 460,800 LoRA parameters
+epoch 1: loss 0.491, held back 0.402, right 80.9%, 2145 s
+time is up
+judge                               clips   right      95% interval   cut in   missed
+text, held back                       397   80.9%     77.1% to 84.6%   27.2%    10.5%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 37:34.45
+	Maximum resident set size (kbytes): 2170236

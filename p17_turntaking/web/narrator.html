@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Takemark: narrator</title><link rel="stylesheet" href="/style.css">
+<header><div><h1>Narrator</h1><p id="title" class="muted">Waiting for the director's tab to begin.</p></div><div id="net">not connected</div></header>
+<canvas id="wave" aria-label="The recording, its words, and where each mark landed"></canvas>
+<p class="key muted"><span><i style="background:#1f6b3a"></i>audio time</span><span><i style="background:#1e4fa0"></i>wall clock</span><span><i style="background:#b3261e"></i>arrival</span></p>
+<table><thead><tr><th>Mark</th><th>Word</th><th>Audio time</th><th>Wall clock</th><th>Arrival</th></tr></thead><tbody id="marks"></tbody></table>
+<div id="log"></div>
+<script src="/common.js"></script>
+<script>
+const COLOUR = { "audio time": "#1f6b3a", "wall clock": "#1e4fa0", "arrival": "#b3261e" }, SPAN = 6;
+let take = null, at = 0, marks = [];
+function draw() {
+  const c = $("wave"), r = devicePixelRatio || 1; c.width = c.clientWidth * r; c.height = c.clientHeight * r;
+  const g = c.getContext("2d"); g.scale(r, r); const w = c.clientWidth, h = c.clientHeight;
+  if (!take) return;
+  const last = marks.length ? marks[marks.length - 1].start_s : at, from = Math.max(0, Math.min(at, last + SPAN * 0.7) - SPAN * 0.7), x = (s) => (s - from) / SPAN * w;
+  g.fillStyle = "#b8c2cf";
+  for (let i = 0; i < take.peaks.length; i++) { const px = x(i * take.step_s); if (px > -2 && px < w) { const y = take.peaks[i] * 80; g.fillRect(px, 115 - y, Math.max(1, take.step_s / SPAN * w - 1), 2 * y + 1); } }
+  g.font = "14px IBM Plex Sans, system-ui"; g.fillStyle = "#394456";
+  for (const o of take.words) { const px = x(o.start_s); if (px > -80 && px < w) g.fillText(o.text.toLowerCase(), px, 222); }
+  g.fillStyle = "#111827"; g.fillRect(x(at), 0, 1.5, h);
+  for (const m of marks) Object.entries(m.at_s).forEach(([k, s], i) => { g.fillStyle = COLOUR[k]; g.fillRect(x(s), 8 + i * 14, 2, 190 - i * 14); g.fillRect(x(s), 8 + i * 14, 12, 9); });
+}
+handlers.take = (e) => { take = e; marks = []; at = 0; $("marks").innerHTML = ""; draw(); };
+handlers.at = (e) => { at = e.s; draw(); };
+handlers.mark = (e) => {
+  marks.push(e); const tr = document.createElement("tr");
+  const cell = (t, c) => { const td = document.createElement("td"); td.textContent = t; if (c) td.className = c; tr.append(td); };
+  cell(e.by); cell(e.word.toLowerCase());
+  for (const k of Object.keys(COLOUR)) cell(`${e.error_ms[k] > 0 ? "+" : ""}${e.error_ms[k]} ms, on "${e.landed[k].toLowerCase()}"`, e.landed[k] === e.word ? "good" : "bad");
+  $("marks").append(tr); draw();
+};
+addEventListener("resize", draw); connect("narrator");
+</script></html>

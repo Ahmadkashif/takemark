@@ -1,0 +1,10 @@
+Someone makes a sound while the agent speaks. Hums and interruptions are Kokoro voices. Coughs and typing are real recordings (ESC-50, numbers only).
+sound                          clips  plain detector stops  hold first stops  gap when it goes on, p50    worst
+hum                               10                    10                 2                    820 ms  1040 ms
+coughing                          10                     5                 3                    800 ms   840 ms
+keyboard_typing                   10                     0                 0                         -
+floor                             10                    10                10                         -
+hum, voice used in tuning          5                     5                 2                    840 ms   920 ms
+floor, voice used in tuning        5                     5                 5                         -
+hums that stopped it, by word: Uh-huh. 2 of 2
+real interruptions: the agent goes quiet 80 ms after the first sound (p50), worst 220 ms

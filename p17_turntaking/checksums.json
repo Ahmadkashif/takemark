@@ -1,0 +1,20 @@
+{
+ "raw/pauses-0.parquet": "52bf7ff71e83d0214d744693839f8a6b14e78e0f26db20dfdb7f589453a50103",
+ "raw/pauses-1.parquet": "9737b395ee1ee3479cbbc9ee58490e9526b82412d8e1827b5084c4d876f04a8b",
+ "raw/test-0.parquet": "a87c75806b814ee7379998b6f9dc65a6433c01bfec2875e62c5d1ccd2b37257a",
+ "raw/test-1.parquet": "c408bd3b31cc3cb907280fa5d3186f0f5ba08c6beb84532a3828d685b967b7d8",
+ "raw/train-0.parquet": "f0d0b1c816019c0e9694cd3b36f5d9c509a4ad0fb861e3510a42956c84eb5e58",
+ "raw/train-1.parquet": "2cfe60587c372fe7762f6e1d532e3150258cf21d27e10232ccb889debf29bd13",
+ "raw/train-2.parquet": "6378f6a31b17431c869afbce6bc252d9076599c7522b146d15359b028ddeb744",
+ "raw/train-3.parquet": "9b96c3e68ecd17d056758790aa1343b1ed32db6f084a3d3a6a4607ad896a3a90",
+ "raw/train-4.parquet": "ffa68a9fde7272c0491d45fffcf171d85f289ebdf76ba7af9c2ac7307c115237",
+ "smart-turn-v3.2-cpu.onnx": "2bb026316b14a660486a75b1733cd3fbab8c2fd0314dc9af7be49f8cca967e4f",
+ "smollm2/config.json": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843",
+ "smollm2/model.safetensors": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+ "smollm2/special_tokens_map.json": "e786b595b9a23148bf1630df78d9037a048ea671e48bfd3549a1e3c233742bb3",
+ "smollm2/tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+ "smollm2/tokenizer_config.json": "4bb9af56a342753d39374f4016a16574cab299fe088e896f425ce3c433f61424",
+ "whisper-tiny/config.json": "ffdccec4f3211f4c63310f2b7098f309fe70f3952cedc5e4d11e43f5b2379b98",
+ "whisper-tiny/model.safetensors": "7ebd0e69e78190ffe1438491fa05cc1f5c1aa3a4c4db3bc1723adbb551ea2395",
+ "whisper-tiny/preprocessor_config.json": "9b5cd03a36fbb8a627c64d98a5b5b126ead95a77720723944487311f0110b666"
+}

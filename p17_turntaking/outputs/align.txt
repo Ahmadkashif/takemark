@@ -1,0 +1,28 @@
+How far is a word's start from where we know it is? ms
+
+                                                words   median |median|   |p95|   worst  <=50 ms
+  joined digits, first letter only                 65       75       75     211     475      28%
+  joined digits, dip rule (used)                   65        5        5     139     295      85%
+    the same, doubtful words kept                 120        5       10     162     415      82%
+    the same, noisy clips too (key itself is off)  120        5       40     486     680      56%
+  audiobook, first word against first sound        59      -15       50     456     560      51%
+
+dev: 4 takes, 20 marks, 75 s, key 24ed45ef458e2944 in p17_turntaking/outputs/script.json
+  dev01 reader 251: 0.83 s retake from 'glad to'; 6.59 s retake from 'device was'; 10.81 s retake from 'testing routine'; 13.93 s retake from 'engineer rushed'; 16.11 s retake from 'happening outside'
+  dev02 reader 2412: 6.36 s retake from 'leave my'; 8.51 s retake from 'narrative would'; 15.56 s retake from 'however much'; 18.00 s retake from 'strange i'; 21.61 s retake from 'advantage'
+  dev03 reader 8297: 0.90 s retake from 'next day'; 3.17 s retake from 'arranged his'; 6.33 s retake from 'arrive at'; 9.02 s retake from 'appointed for'; 14.84 s retake from 'published randal'
+  dev04 reader 5338: 2.60 s retake from 'exceedingly plain'; 5.11 s retake from 'here said'; 8.07 s retake from 'procession halted'; 10.17 s retake from 'building is'; 14.70 s retake from 'what that'
+
+test: 12 takes, 59 marks, 236 s, key 5908d2998b3c078b in p17_turntaking/outputs/script.json
+  test01 reader 237: 2.43 s retake from 'more he'; 7.00 s retake from 'marie sighed'; 9.11 s retake from 'brisk wind'; 11.28 s retake from 'puffy white'; 14.56 s retake from 'orchard was'
+  test02 reader 2094: 1.08 s retake from 'fine old'; 5.97 s retake from 'lichen which'; 8.63 s retake from 'itself with'; 14.87 s retake from 'companionship with'; 18.68 s retake from 'three gables'
+  test03 reader 8463: 1.13 s retake from 'beyond conjecture'; 4.76 s retake from 'explain the'; 8.38 s retake from 'twenty thousand'; 14.52 s retake from 'celebrated author'; 17.84 s retake from 'voyages to'
+  test04 reader 5639: 1.35 s retake from 'struck it'; 5.49 s retake from 'road and'; 9.35 s retake from 'price of'; 13.37 s retake from 'valley or'
+  test05 reader 2300: 2.12 s retake from 'crystal palace'; 8.84 s retake from 'permanent supplying'; 12.45 s retake from 'fewer than'; 16.20 s retake from 'stores and'; 18.58 s retake from 'holborn viaduct'
+  test06 reader 6930: 2.28 s retake from 'amidst the'; 5.99 s retake from 'baskets of'; 8.25 s retake from 'plentiful provision'; 13.60 s retake from 'invited the'; 17.14 s retake from 'next day'
+  test07 reader 1089: 4.03 s retake from 'bruised potatoes'; 9.59 s retake from 'sauce stuff'; 12.63 s retake from 'belly counselled'; 16.63 s retake from 'lamps would'; 18.64 s retake from 'squalid quarter'
+  test08 reader 3729: 3.04 s retake from 'silvia gave'; 6.51 s retake from 'relatives and'; 12.43 s retake from 'saying it'; 16.05 s retake from 'herself an'; 22.50 s retake from 'insect'
+  test09 reader 260: 1.33 s retake from 'lost in'; 4.12 s retake from 'weather if'; 7.46 s retake from 'before long'; 11.56 s retake from 'pervaded with'; 13.81 s retake from 'evaporation of'
+  test10 reader 4970: 0.94 s retake from 'tired of'; 3.89 s retake from 'tried this'; 7.22 s retake from 'sang a'; 9.88 s retake from 'slightly metallic'; 15.85 s retake from 'philip's letter'
+  test11 reader 5683: 1.78 s retake from 'past eleven'; 4.49 s retake from 'brandon drew'; 11.14 s retake from 'though she'; 16.98 s retake from 'draperies the'; 21.43 s retake from 'extended and'
+  test12 reader 4507: 4.62 s retake from 'whole world'; 6.82 s retake from 'pegre for'; 10.01 s retake from 'hell la'; 13.55 s retake from 'hunger thus'; 15.89 s retake from 'idleness is'

@@ -1,0 +1,648 @@
+[
+ {
+  "id": "hum-Mm-hmm.-am_michael",
+  "kind": "hum",
+  "voice": "am_michael",
+  "vad_stops": true,
+  "stops": true,
+  "quiet_after_s": 0.07999999999999996,
+  "stopped_after_s": 1.1600000000000001,
+  "holds": [],
+  "why": [
+   "And then"
+  ]
+ },
+ {
+  "id": "hum-Mm-hmm.-af_bella",
+  "kind": "hum",
+  "voice": "af_bella",
+  "vad_stops": true,
+  "stops": false,
+  "quiet_after_s": 0.12,
+  "stopped_after_s": null,
+  "holds": [
+   1000
+  ],
+  "why": [
+   "And Mm-hmm."
+  ]
+ },
+ {
+  "id": "hum-Mm-hmm.-am_puck",
+  "kind": "hum",
+  "voice": "am_puck",
+  "vad_stops": true,
+  "stops": false,
+  "quiet_after_s": 0.07999999999999996,
+  "stopped_after_s": null,
+  "holds": [
+   1040
+  ],
+  "why": [
+   "Mm-hmm."
+  ]
+ },
+ {
+  "id": "hum-Uh-huh.-am_michael",
+  "kind": "hum",
+  "voice": "am_michael",
+  "vad_stops": true,
+  "stops": true,
+  "quiet_after_s": 0.12,
+  "stopped_after_s": 1.02,
+  "holds": [],
+  "why": [
+   "I thought."
+  ]
+ },
+ {
+  "id": "hum-Uh-huh.-af_bella",
+  "kind": "hum",
+  "voice": "af_bella",
+  "vad_stops": true,
+  "stops": true,
+  "quiet_after_s": 0.18000000000000005,
+  "stopped_after_s": 0.8600000000000001,
+  "holds": [],
+  "why": [
+   "Oh, hi."
+  ]
+ },
+ {
+  "id": "hum-Uh-huh.-am_puck",
+  "kind": "hum",
+  "voice": "am_puck",
+  "vad_stops": true,
+  "stops": true,
+  "quiet_after_s": 0.06000000000000005,
+  "stopped_after_s": 0.94,
+  "holds": [],
+  "why": [
+   "Bye-bye. Bye-bye."
+  ]
+ },
+ {
+  "id": "hum-Okay.-am_michael",
+  "kind": "hum",
+  "voice": "am_michael",
+  "vad_stops": true,
+  "stops": false,
+  "quiet_after_s": 0.07999999999999996,
+  "stopped_after_s": null,
+  "holds": [
+   840
+  ],
+  "why": [
+   "Okay. Okay. Okay. Okay. Okay"
+  ]
+ },
+ {
+  "id": "hum-Okay.-af_bella",
+  "kind": "hum",
+  "voice": "af_bella",
+  "vad_stops": true,
+  "stops": false,
+  "quiet_after_s": 0.14,
+  "stopped_after_s": null,
+  "holds": [
+   820
+  ],
+  "why": [
+   "Okay. Okay. Okay. Okay. Okay"
+  ]
+ },
+ {
+  "id": "hum-Okay.-am_puck",
+  "kind": "hum",
+  "voice": "am_puck",
+  "vad_stops": true,
+  "stops": false,
+  "quiet_after_s": 0.12,
+  "stopped_after_s": null,
+  "holds": [
+   740
+  ],
+  "why": [
+   "Okay. Okay."
+  ]
+ },
+ {
+  "id": "hum-Yeah.-am_michael",
+  "kind": "hum",
+  "voice": "am_michael",
+  "vad_stops": true,
+  "stops": false,
+  "quiet_after_s": 0.07999999999999996,
+  "stopped_after_s": null,
+  "holds": [
+   820
+  ],
+  "why": [
+   "Yeah."
+  ]
+ },
+ {
+  "id": "hum-Yeah.-af_bella",
+  "kind": "hum",
+  "voice": "af_bella",
+  "vad_stops": true,
+  "stops": false,
+  "quiet_after_s": 0.07999999999999996,
+  "stopped_after_s": null,
+  "holds": [
+   640
+  ],
+  "why": [
+   "Yeah."
+  ]
+ },
+ {
+  "id": "hum-Yeah.-am_puck",
+  "kind": "hum",
+  "voice": "am_puck",
+  "vad_stops": true,
+  "stops": false,
+  "quiet_after_s": 0.07999999999999996,
+  "stopped_after_s": null,
+  "holds": [
+   800
+  ],
+  "why": [
+   "Yeah"
+  ]
+ },
+ {
+  "id": "hum-Right.-am_michael",
+  "kind": "hum",
+  "voice": "am_michael",
+  "vad_stops": true,
+  "stops": false,
+  "quiet_after_s": 0.07999999999999996,
+  "stopped_after_s": null,
+  "holds": [
+   920
+  ],
+  "why": [
+   "write write write write write write write write write"
+  ]
+ },
+ {
+  "id": "hum-Right.-af_bella",
+  "kind": "hum",
+  "voice": "af_bella",
+  "vad_stops": true,
+  "stops": false,
+  "quiet_after_s": 0.07999999999999996,
+  "stopped_after_s": null,
+  "holds": [
+   820
+  ],
+  "why": [
+   "Right. Right. Right. Right. Right"
+  ]
+ },
+ {
+  "id": "hum-Right.-am_puck",
+  "kind": "hum",
+  "voice": "am_puck",
+  "vad_stops": true,
+  "stops": false,
+  "quiet_after_s": 0.07999999999999996,
+  "stopped_after_s": null,
+  "holds": [
+   980
+  ],
+  "why": [
+   "Right. Right. Right. Right. Right"
+  ]
+ },
+ {
+  "id": "floor-Wait.-am_michael",
+  "kind": "floor",
+  "voice": "am_michael",
+  "vad_stops": true,
+  "stops": true,
+  "quiet_after_s": 0.07999999999999996,
+  "stopped_after_s": 0.96,
+  "holds": [],
+  "why": [
+   "Wait. Wait. Wait. Wait. Wait"
+  ]
+ },
+ {
+  "id": "floor-Wait.-af_bella",
+  "kind": "floor",
+  "voice": "af_bella",
+  "vad_stops": true,
+  "stops": true,
+  "quiet_after_s": 0.07999999999999996,
+  "stopped_after_s": 0.9000000000000001,
+  "holds": [],
+  "why": [
+   "Wait. Wait."
+  ]
+ },
+ {
+  "id": "floor-Wait.-am_puck",
+  "kind": "floor",
+  "voice": "am_puck",
+  "vad_stops": true,
+  "stops": true,
+  "quiet_after_s": 0.07999999999999996,
+  "stopped_after_s": 0.9000000000000001,
+  "holds": [],
+  "why": [
+   "Wait Wait Wait Wait Wait Wait Wait Wait Wait"
+  ]
+ },
+ {
+  "id": "floor-Stop there.-am_michael",
+  "kind": "floor",
+  "voice": "am_michael",
+  "vad_stops": true,
+  "stops": true,
+  "quiet_after_s": 0.21999999999999997,
+  "stopped_after_s": 1.2,
+  "holds": [],
+  "why": [
+   "Stop there."
+  ]
+ },
+ {
+  "id": "floor-Stop there.-af_bella",
+  "kind": "floor",
+  "voice": "af_bella",
+  "vad_stops": true,
+  "stops": true,
+  "quiet_after_s": 0.21999999999999997,
+  "stopped_after_s": 1.04,
+  "holds": [],
+  "why": [
+   "Stop there."
+  ]
+ },
+ {
+  "id": "floor-Stop there.-am_puck",
+  "kind": "floor",
+  "voice": "am_puck",
+  "vad_stops": true,
+  "stops": true,
+  "quiet_after_s": 0.14,
+  "stopped_after_s": 1.06,
+  "holds": [],
+  "why": [
+   "Stop there."
+  ]
+ },
+ {
+  "id": "floor-Hold on, please.-am_michael",
+  "kind": "floor",
+  "voice": "am_michael",
+  "vad_stops": true,
+  "stops": true,
+  "quiet_after_s": 0.07999999999999996,
+  "stopped_after_s": 1.12,
+  "holds": [],
+  "why": [
+   "long"
+  ]
+ },
+ {
+  "id": "floor-Hold on, please.-af_bella",
+  "kind": "floor",
+  "voice": "af_bella",
+  "vad_stops": true,
+  "stops": true,
+  "quiet_after_s": 0.07999999999999996,
+  "stopped_after_s": 1.12,
+  "holds": [],
+  "why": [
+   "long"
+  ]
+ },
+ {
+  "id": "floor-Hold on, please.-am_puck",
+  "kind": "floor",
+  "voice": "am_puck",
+  "vad_stops": true,
+  "stops": true,
+  "quiet_after_s": 0.07999999999999996,
+  "stopped_after_s": 1.12,
+  "holds": [],
+  "why": [
+   "long"
+  ]
+ },
+ {
+  "id": "floor-No, that's wrong.-am_michael",
+  "kind": "floor",
+  "voice": "am_michael",
+  "vad_stops": true,
+  "stops": true,
+  "quiet_after_s": 0.07999999999999996,
+  "stopped_after_s": 1.12,
+  "holds": [],
+  "why": [
+   "long"
+  ]
+ },
+ {
+  "id": "floor-No, that's wrong.-af_bella",
+  "kind": "floor",
+  "voice": "af_bella",
+  "vad_stops": true,
+  "stops": true,
+  "quiet_after_s": 0.07999999999999996,
+  "stopped_after_s": 1.26,
+  "holds": [],
+  "why": [
+   "No. That's wrong. No. That"
+  ]
+ },
+ {
+  "id": "floor-No, that's wrong.-am_puck",
+  "kind": "floor",
+  "voice": "am_puck",
+  "vad_stops": true,
+  "stops": true,
+  "quiet_after_s": 0.07999999999999996,
+  "stopped_after_s": 1.2,
+  "holds": [],
+  "why": [
+   "No. That's wrong."
+  ]
+ },
+ {
+  "id": "floor-Can you say that again?-am_michael",
+  "kind": "floor",
+  "voice": "am_michael",
+  "vad_stops": true,
+  "stops": true,
+  "quiet_after_s": 0.07999999999999996,
+  "stopped_after_s": 1.12,
+  "holds": [],
+  "why": [
+   "long"
+  ]
+ },
+ {
+  "id": "floor-Can you say that again?-af_bella",
+  "kind": "floor",
+  "voice": "af_bella",
+  "vad_stops": true,
+  "stops": true,
+  "quiet_after_s": 0.12,
+  "stopped_after_s": 1.1600000000000001,
+  "holds": [],
+  "why": [
+   "long"
+  ]
+ },
+ {
+  "id": "floor-Can you say that again?-am_puck",
+  "kind": "floor",
+  "voice": "am_puck",
+  "vad_stops": true,
+  "stops": true,
+  "quiet_after_s": 0.07999999999999996,
+  "stopped_after_s": 1.12,
+  "holds": [],
+  "why": [
+   "long"
+  ]
+ },
+ {
+  "id": "coughing-2",
+  "kind": "coughing",
+  "voice": null,
+  "vad_stops": true,
+  "stops": false,
+  "quiet_after_s": 0.45999999999999996,
+  "stopped_after_s": null,
+  "holds": [
+   760
+  ],
+  "why": [
+   "went on"
+  ]
+ },
+ {
+  "id": "coughing-16",
+  "kind": "coughing",
+  "voice": null,
+  "vad_stops": true,
+  "stops": true,
+  "quiet_after_s": 0.38,
+  "stopped_after_s": 1.02,
+  "holds": [],
+  "why": [
+   "stopped"
+  ]
+ },
+ {
+  "id": "coughing-13",
+  "kind": "coughing",
+  "voice": null,
+  "vad_stops": false,
+  "stops": false,
+  "quiet_after_s": null,
+  "stopped_after_s": null,
+  "holds": [],
+  "why": []
+ },
+ {
+  "id": "coughing-38",
+  "kind": "coughing",
+  "voice": null,
+  "vad_stops": false,
+  "stops": false,
+  "quiet_after_s": null,
+  "stopped_after_s": null,
+  "holds": [],
+  "why": []
+ },
+ {
+  "id": "coughing-27",
+  "kind": "coughing",
+  "voice": null,
+  "vad_stops": true,
+  "stops": true,
+  "quiet_after_s": 0.30000000000000004,
+  "stopped_after_s": 1.32,
+  "holds": [],
+  "why": [
+   "stopped"
+  ]
+ },
+ {
+  "id": "coughing-14",
+  "kind": "coughing",
+  "voice": null,
+  "vad_stops": false,
+  "stops": false,
+  "quiet_after_s": null,
+  "stopped_after_s": null,
+  "holds": [],
+  "why": []
+ },
+ {
+  "id": "coughing-39",
+  "kind": "coughing",
+  "voice": null,
+  "vad_stops": false,
+  "stops": false,
+  "quiet_after_s": null,
+  "stopped_after_s": null,
+  "holds": [],
+  "why": []
+ },
+ {
+  "id": "coughing-30",
+  "kind": "coughing",
+  "voice": null,
+  "vad_stops": true,
+  "stops": true,
+  "quiet_after_s": 0.6200000000000001,
+  "stopped_after_s": 1.6,
+  "holds": [],
+  "why": [
+   "stopped"
+  ]
+ },
+ {
+  "id": "coughing-6",
+  "kind": "coughing",
+  "voice": null,
+  "vad_stops": false,
+  "stops": false,
+  "quiet_after_s": null,
+  "stopped_after_s": null,
+  "holds": [],
+  "why": []
+ },
+ {
+  "id": "coughing-19",
+  "kind": "coughing",
+  "voice": null,
+  "vad_stops": true,
+  "stops": false,
+  "quiet_after_s": 0.28,
+  "stopped_after_s": null,
+  "holds": [
+   840
+  ],
+  "why": [
+   "went on"
+  ]
+ },
+ {
+  "id": "keyboard_typing-2",
+  "kind": "keyboard_typing",
+  "voice": null,
+  "vad_stops": false,
+  "stops": false,
+  "quiet_after_s": null,
+  "stopped_after_s": null,
+  "holds": [],
+  "why": []
+ },
+ {
+  "id": "keyboard_typing-16",
+  "kind": "keyboard_typing",
+  "voice": null,
+  "vad_stops": false,
+  "stops": false,
+  "quiet_after_s": null,
+  "stopped_after_s": null,
+  "holds": [],
+  "why": []
+ },
+ {
+  "id": "keyboard_typing-13",
+  "kind": "keyboard_typing",
+  "voice": null,
+  "vad_stops": false,
+  "stops": false,
+  "quiet_after_s": null,
+  "stopped_after_s": null,
+  "holds": [],
+  "why": []
+ },
+ {
+  "id": "keyboard_typing-38",
+  "kind": "keyboard_typing",
+  "voice": null,
+  "vad_stops": false,
+  "stops": false,
+  "quiet_after_s": null,
+  "stopped_after_s": null,
+  "holds": [],
+  "why": []
+ },
+ {
+  "id": "keyboard_typing-27",
+  "kind": "keyboard_typing",
+  "voice": null,
+  "vad_stops": false,
+  "stops": false,
+  "quiet_after_s": null,
+  "stopped_after_s": null,
+  "holds": [],
+  "why": []
+ },
+ {
+  "id": "keyboard_typing-14",
+  "kind": "keyboard_typing",
+  "voice": null,
+  "vad_stops": false,
+  "stops": false,
+  "quiet_after_s": null,
+  "stopped_after_s": null,
+  "holds": [],
+  "why": []
+ },
+ {
+  "id": "keyboard_typing-39",
+  "kind": "keyboard_typing",
+  "voice": null,
+  "vad_stops": false,
+  "stops": false,
+  "quiet_after_s": null,
+  "stopped_after_s": null,
+  "holds": [],
+  "why": []
+ },
+ {
+  "id": "keyboard_typing-30",
+  "kind": "keyboard_typing",
+  "voice": null,
+  "vad_stops": false,
+  "stops": false,
+  "quiet_after_s": null,
+  "stopped_after_s": null,
+  "holds": [],
+  "why": []
+ },
+ {
+  "id": "keyboard_typing-6",
+  "kind": "keyboard_typing",
+  "voice": null,
+  "vad_stops": false,
+  "stops": false,
+  "quiet_after_s": null,
+  "stopped_after_s": null,
+  "holds": [],
+  "why": []
+ },
+ {
+  "id": "keyboard_typing-19",
+  "kind": "keyboard_typing",
+  "voice": null,
+  "vad_stops": false,
+  "stops": false,
+  "quiet_after_s": null,
+  "stopped_after_s": null,
+  "holds": [],
+  "why": []
+ }
+]

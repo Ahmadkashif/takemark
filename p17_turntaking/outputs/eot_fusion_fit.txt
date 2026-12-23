@@ -1,0 +1,12 @@
+fitted on 397 held-back clips. Weights, each for one standard deviation:
+  audio + words           audio +2.96, words +1.49
+  audio + pitch           audio +3.42, pitch slope +0.10, pitch drop -0.13, no pitch +0.22
+  audio + words + pitch   audio +2.96, words +1.50, pitch slope +0.03, pitch drop -0.06, no pitch +0.23, speech seconds -0.08
+
+the same held-back clips, so the mixes have seen the answers:
+judge                               clips   right      95% interval   cut in   missed
+audio                                 397   91.7%     88.9% to 94.2%    8.7%     7.9%
+words                                 397   80.9%     77.1% to 84.6%   27.2%    10.5%
+audio + words                         397   92.9%     90.2% to 95.5%    7.8%     6.3%
+audio + pitch                         397   91.7%     88.9% to 94.2%    9.2%     7.3%
+audio + words + pitch                 397   92.9%     90.2% to 95.5%    8.3%     5.8%

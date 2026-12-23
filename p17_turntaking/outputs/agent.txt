@@ -1,0 +1,30 @@
+clean, WebRTC, hold, t01: 4 answers
+clean, WebSocket, hold, t01: 4 answers
+loss 2%, WebRTC, hold, t01: 4 answers
+loss 2%, WebSocket, hold, t01: 4 answers
+clean, WebRTC, hold, t02: 6 answers
+clean, WebSocket, hold, t02: 6 answers
+loss 2%, WebRTC, hold, t02: 6 answers
+loss 2%, WebSocket, hold, t02: 6 answers
+clean, WebRTC, hold, t03: 4 answers
+clean, WebSocket, hold, t03: 4 answers
+loss 2%, WebRTC, hold, t03: 4 answers
+loss 2%, WebSocket, hold, t03: 4 answers
+clean, WebRTC, hold, t04: 5 answers
+clean, WebSocket, hold, t04: 5 answers
+loss 2%, WebRTC, hold, t04: 5 answers
+loss 2%, WebSocket, hold, t04: 5 answers
+condition   transport   ears     calls  answers   wait p50      p95    worst   clock late over 40 ms
+clean       WebRTC      hold         4       19     3.11 s   5.86 s  11.49 s                1 calls
+clean       WebSocket   hold         4       19     3.22 s   6.21 s   6.82 s                1 calls
+loss 2%     WebRTC      hold         4       19     3.19 s   5.58 s   5.86 s                2 calls
+loss 2%     WebSocket   hold         4       19     2.98 s   5.21 s   6.32 s                1 calls
+interrupted, WebRTC, clean: quiet after 240 ms at the agent, 422 ms in the caller's ear
+interrupted, WebSocket, clean: quiet after 82 ms at the agent, 181 ms in the caller's ear
+interrupted, WebRTC, loss 2%: quiet after 240 ms at the agent, 441 ms in the caller's ear
+interrupted, WebSocket, loss 2%: quiet after 82 ms at the agent, 181 ms in the caller's ear
+interrupted, WebRTC, clean: quiet after 239 ms at the agent, 422 ms in the caller's ear
+interrupted, WebSocket, clean: quiet after 101 ms at the agent, 200 ms in the caller's ear
+interrupted, WebRTC, loss 2%: quiet after 260 ms at the agent, 422 ms in the caller's ear
+interrupted, WebSocket, loss 2%: quiet after 132 ms at the agent, 420 ms in the caller's ear
+wait: the caller's last sample to the answer's first sound in the caller's ear. WebSocket loss is modelled, without congestion control.

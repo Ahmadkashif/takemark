@@ -1,0 +1,54 @@
+condition             calls used      stamp        marks   median   |p50|   |p95|   worst  on word  lost  unheard   delivery p50 / p95 / worst
+                                                               ms      ms      ms      ms   of all
+clean                 first try, 4    audio time      20      0.7     0.8     2.0     9.7     100%     0        0   1 / 4 / 5 ms
+                                      wall clock            131.1   131.1   134.2   134.5     100%
+                                      arrival               132.0   132.0   136.4   139.4     100%
+                      steady, 4       audio time      20      0.7     0.8     2.0     9.7     100%     0        0   1 / 4 / 5 ms
+                                      wall clock            131.1   131.1   134.2   134.5     100%
+                                      arrival               132.0   132.0   136.4   139.4     100%
+loss 2%               first try, 4    audio time      20      0.5     0.5     3.5     3.8     100%     0        0   1 / 5 / 5 ms
+                                      wall clock            133.1   133.1   135.4   153.0     100%
+                                      arrival               134.5   134.5   140.0   156.9     100%
+                      steady, 4       audio time      20      0.5     0.6     1.6     3.8     100%     0        0   1 / 3 / 5 ms
+                                      wall clock            131.9   131.9   134.3   134.4     100%
+                                      arrival               132.9   132.9   137.1   139.1     100%
+loss 5%               first try, 4    audio time      20      0.8     1.0     4.0    13.5     100%     0        0   2 / 23 / 49 ms
+                                      wall clock            139.3   139.3   145.6   152.7     100%
+                                      arrival               143.5   143.5   167.4   185.4     100%
+                      steady, 4       audio time      20      0.6     0.7     1.3     1.5     100%     0        0   1 / 22 / 43 ms
+                                      wall clock            132.8   132.8   145.0   145.2     100%
+                                      arrival               133.7   133.7   167.0   178.1     100%
+jitter 50 ms          first try, 4    audio time      20      0.7     0.9     7.9     9.8     100%     0        0   60 / 89 / 89 ms
+                                      wall clock            146.4   146.4   167.6   167.9     100%
+                                      arrival               205.0   205.0   239.1   242.3      95%
+                      steady, 4       audio time      20      0.8     0.8     7.9     9.8     100%     0        0   62 / 89 / 89 ms
+                                      wall clock            146.4   146.4   169.7   169.7     100%
+                                      arrival               209.8   209.8   239.1   241.9      95%
+RTT +150 ms           first try, 4    audio time      20      0.5     0.7     5.5     7.9     100%     0        0   77 / 78 / 79 ms
+                                      wall clock            205.5   205.5   210.9   211.1     100%
+                                      arrival               282.7   282.7   289.1   289.1      85%
+                      steady, 4       audio time      20      0.5     0.7     5.5     7.9     100%     0        0   77 / 78 / 79 ms
+                                      wall clock            205.5   205.5   210.9   211.1     100%
+                                      arrival               282.7   282.7   289.1   289.1      85%
+loss 2%, RTT +150 ms  first try, 4    audio time      20      0.8     0.9     6.6     8.2     100%     0        0   77 / 78 / 80 ms
+                                      wall clock            206.8   206.8   209.5   209.6      95%
+                                      arrival               283.7   283.7   286.8   287.0      85%
+                      steady, 4       audio time      20      0.8     0.9     6.6     8.2     100%     0        0   77 / 78 / 80 ms
+                                      wall clock            206.8   206.8   209.5   209.6      95%
+                                      arrival               283.7   283.7   286.8   287.0      85%
+loss 5%, jitter, RTT  first try, 4    audio time      20      0.4     0.5     1.9     6.3     100%     0        0   124 / 165 / 176 ms
+                                      wall clock            238.7   238.7   268.2   268.6      90%
+                                      arrival               354.4   354.4   432.8   444.7      65%
+                      steady, 4       audio time      20      0.4     0.5     1.9     6.3     100%     0        0   124 / 165 / 176 ms
+                                      wall clock            238.7   238.7   268.2   268.6      90%
+                                      arrival               354.4   354.4   432.8   444.7      65%
+
+first try: every planned call once, stalled or not. steady: calls where this machine's own clocks never ran over 40 ms late.
+Stalled calls, among first tries and among all calls made:
+  clean                   0 of 4        0 of 4   
+  loss 2%                 1 of 4        1 of 5   
+  loss 5%                 3 of 4        3 of 7   
+  jitter 50 ms            1 of 4        1 of 5   
+  RTT +150 ms             0 of 4        0 of 4   
+  loss 2%, RTT +150 ms    0 of 4        0 of 4   
+  loss 5%, jitter, RTT    0 of 4        0 of 4   

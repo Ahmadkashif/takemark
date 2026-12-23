@@ -1,0 +1,630 @@
+{"kind": "WebRTC", "condition": "clean", "round": 0, "answered": true, "reply_ms": 677.3, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 11.8, "steady": true}
+{"kind": "WebRTC", "condition": "clean", "round": 1, "answered": true, "reply_ms": 1417.3, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1240, "clock_late_ms": 393.2, "steady": false}
+{"kind": "WebRTC", "condition": "clean", "round": 2, "answered": true, "reply_ms": 657.3, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 5.1, "steady": true}
+{"kind": "WebRTC", "condition": "clean", "round": 3, "answered": true, "reply_ms": 637.3, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 3.8, "steady": true}
+{"kind": "WebRTC", "condition": "clean", "round": 4, "answered": true, "reply_ms": 637.3, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 6.3, "steady": true}
+{"kind": "WebRTC", "condition": "clean", "round": 5, "answered": true, "reply_ms": 637.3, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 6.5, "steady": true}
+{"kind": "WebRTC", "condition": "clean", "round": 6, "answered": true, "reply_ms": 657.3, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 5.1, "steady": true}
+{"kind": "WebRTC", "condition": "clean", "round": 7, "answered": true, "reply_ms": 637.3, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 18.0, "steady": true}
+{"kind": "WebRTC", "condition": "clean", "round": 8, "answered": true, "reply_ms": 657.3, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 6.3, "steady": true}
+{"kind": "WebRTC", "condition": "clean", "round": 9, "answered": true, "reply_ms": 637.3, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2020, "clock_late_ms": 38.7, "steady": true}
+{"kind": "WebRTC", "condition": "clean", "round": 10, "answered": true, "reply_ms": 637.3, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 75.7, "steady": false}
+{"kind": "WebRTC", "condition": "clean", "round": 11, "answered": true, "reply_ms": 637.3, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 5.7, "steady": true}
+{"kind": "WebRTC", "condition": "clean", "round": 12, "answered": true, "reply_ms": 657.3, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 3.7, "steady": true}
+{"kind": "WebRTC", "condition": "clean", "round": 13, "answered": true, "reply_ms": 657.3, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 25.0, "steady": true}
+{"kind": "WebRTC", "condition": "clean", "round": 14, "answered": true, "reply_ms": 637.3, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 3.3, "steady": true}
+{"kind": "WebRTC", "condition": "clean", "round": 15, "answered": true, "reply_ms": 657.3, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 4.7, "steady": true}
+{"kind": "WebRTC", "condition": "clean", "round": 16, "answered": true, "reply_ms": 637.3, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 9.7, "steady": true}
+{"kind": "WebRTC", "condition": "clean", "round": 17, "answered": true, "reply_ms": 637.3, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 5.6, "steady": true}
+{"kind": "WebRTC", "condition": "clean", "round": 18, "answered": true, "reply_ms": 637.3, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 6.2, "steady": true}
+{"kind": "WebRTC", "condition": "clean", "round": 19, "answered": true, "reply_ms": 637.3, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 10.9, "steady": true}
+{"kind": "WebRTC", "condition": "clean", "round": 20, "answered": true, "reply_ms": 657.3, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 4.9, "steady": true}
+{"kind": "WebRTC", "condition": "clean", "round": 21, "answered": true, "reply_ms": 637.3, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 2.4, "steady": true}
+{"kind": "WebRTC", "condition": "clean", "round": 22, "answered": true, "reply_ms": 637.3, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 4.9, "steady": true}
+{"kind": "WebRTC", "condition": "clean", "round": 23, "answered": true, "reply_ms": 637.3, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 9.8, "steady": true}
+{"kind": "WebRTC", "condition": "clean", "round": 24, "answered": true, "reply_ms": 637.3, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 3.5, "steady": true}
+{"kind": "WebRTC", "condition": "clean", "round": 25, "answered": true, "reply_ms": 637.3, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 13.2, "steady": true}
+{"kind": "WebRTC", "condition": "clean", "round": 26, "answered": true, "reply_ms": 657.3, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 2.4, "steady": true}
+{"kind": "WebRTC", "condition": "clean", "round": 27, "answered": true, "reply_ms": 677.3, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 49.8, "steady": false}
+{"kind": "WebRTC", "condition": "clean", "round": 28, "answered": true, "reply_ms": 637.3, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 4.6, "steady": true}
+{"kind": "WebRTC", "condition": "clean", "round": 29, "answered": true, "reply_ms": 677.3, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 2.7, "steady": true}
+{"kind": "WebSocket", "condition": "clean", "round": 0, "answered": true, "reply_ms": 440.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 6.9, "steady": true}
+{"kind": "WebSocket", "condition": "clean", "round": 1, "answered": true, "reply_ms": 440.1, "holes_ms": 40, "longest_hole_ms": 40, "heard_ms": 2040, "clock_late_ms": 272.8, "steady": false}
+{"kind": "WebSocket", "condition": "clean", "round": 2, "answered": true, "reply_ms": 440.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 13.3, "steady": true}
+{"kind": "WebSocket", "condition": "clean", "round": 3, "answered": true, "reply_ms": 440.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 8.9, "steady": true}
+{"kind": "WebSocket", "condition": "clean", "round": 4, "answered": true, "reply_ms": 440.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 3.9, "steady": true}
+{"kind": "WebSocket", "condition": "clean", "round": 5, "answered": true, "reply_ms": 440.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 25.6, "steady": true}
+{"kind": "WebSocket", "condition": "clean", "round": 6, "answered": true, "reply_ms": 440.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 4.9, "steady": true}
+{"kind": "WebSocket", "condition": "clean", "round": 7, "answered": true, "reply_ms": 440.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 3.7, "steady": true}
+{"kind": "WebSocket", "condition": "clean", "round": 8, "answered": true, "reply_ms": 440.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 19.5, "steady": true}
+{"kind": "WebSocket", "condition": "clean", "round": 9, "answered": true, "reply_ms": 440.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 8.9, "steady": true}
+{"kind": "WebSocket", "condition": "clean", "round": 10, "answered": true, "reply_ms": 440.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 18.2, "steady": true}
+{"kind": "WebSocket", "condition": "clean", "round": 11, "answered": true, "reply_ms": 440.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 72.3, "steady": false}
+{"kind": "WebSocket", "condition": "clean", "round": 12, "answered": true, "reply_ms": 440.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 12.8, "steady": true}
+{"kind": "WebSocket", "condition": "clean", "round": 13, "answered": true, "reply_ms": 440.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 3.5, "steady": true}
+{"kind": "WebSocket", "condition": "clean", "round": 14, "answered": true, "reply_ms": 440.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 23.9, "steady": true}
+{"kind": "WebSocket", "condition": "clean", "round": 15, "answered": true, "reply_ms": 440.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 3.9, "steady": true}
+{"kind": "WebSocket", "condition": "clean", "round": 16, "answered": true, "reply_ms": 440.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 3.8, "steady": true}
+{"kind": "WebSocket", "condition": "clean", "round": 17, "answered": true, "reply_ms": 440.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 10.1, "steady": true}
+{"kind": "WebSocket", "condition": "clean", "round": 18, "answered": true, "reply_ms": 440.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 3.2, "steady": true}
+{"kind": "WebSocket", "condition": "clean", "round": 19, "answered": true, "reply_ms": 440.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 7.2, "steady": true}
+{"kind": "WebSocket", "condition": "clean", "round": 20, "answered": true, "reply_ms": 440.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 3.7, "steady": true}
+{"kind": "WebSocket", "condition": "clean", "round": 21, "answered": true, "reply_ms": 440.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 3.1, "steady": true}
+{"kind": "WebSocket", "condition": "clean", "round": 22, "answered": true, "reply_ms": 440.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 3.1, "steady": true}
+{"kind": "WebSocket", "condition": "clean", "round": 23, "answered": true, "reply_ms": 440.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 3.4, "steady": true}
+{"kind": "WebSocket", "condition": "clean", "round": 24, "answered": true, "reply_ms": 440.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 3.1, "steady": true}
+{"kind": "WebSocket", "condition": "clean", "round": 25, "answered": true, "reply_ms": 440.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 5.5, "steady": true}
+{"kind": "WebSocket", "condition": "clean", "round": 26, "answered": true, "reply_ms": 440.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 4.4, "steady": true}
+{"kind": "WebSocket", "condition": "clean", "round": 27, "answered": true, "reply_ms": 440.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 18.9, "steady": true}
+{"kind": "WebSocket", "condition": "clean", "round": 28, "answered": true, "reply_ms": 440.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 3.8, "steady": true}
+{"kind": "WebSocket", "condition": "clean", "round": 29, "answered": true, "reply_ms": 440.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 11.6, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "clean", "round": 0, "answered": true, "reply_ms": 836.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 12.3, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "clean", "round": 1, "answered": true, "reply_ms": 976.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 407.0, "steady": false}
+{"kind": "WebRTC, library buffer", "condition": "clean", "round": 2, "answered": true, "reply_ms": 1476.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 5.5, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "clean", "round": 3, "answered": true, "reply_ms": 1476.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 11.4, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "clean", "round": 4, "answered": true, "reply_ms": 1476.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 28.3, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "clean", "round": 5, "answered": true, "reply_ms": 1476.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 5.0, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "clean", "round": 6, "answered": true, "reply_ms": 1476.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 24.2, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "clean", "round": 7, "answered": true, "reply_ms": 1476.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 7.2, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "clean", "round": 8, "answered": true, "reply_ms": 1476.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 44.5, "steady": false}
+{"kind": "WebRTC, library buffer", "condition": "clean", "round": 9, "answered": true, "reply_ms": 1456.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 75.9, "steady": false}
+{"kind": "WebRTC, library buffer", "condition": "clean", "round": 10, "answered": true, "reply_ms": 1476.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 5.8, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "clean", "round": 11, "answered": true, "reply_ms": 1476.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 27.1, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "clean", "round": 12, "answered": true, "reply_ms": 1476.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 6.1, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "clean", "round": 13, "answered": true, "reply_ms": 1476.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 5.3, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "clean", "round": 14, "answered": true, "reply_ms": 1476.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 4.8, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "clean", "round": 15, "answered": true, "reply_ms": 1476.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 7.9, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "clean", "round": 16, "answered": true, "reply_ms": 1476.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 11.5, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "clean", "round": 17, "answered": true, "reply_ms": 1476.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 5.4, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "clean", "round": 18, "answered": true, "reply_ms": 1476.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 5.3, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "clean", "round": 19, "answered": true, "reply_ms": 1476.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 10.1, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "clean", "round": 20, "answered": true, "reply_ms": 1476.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 5.0, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "clean", "round": 21, "answered": true, "reply_ms": 1476.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 13.6, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "clean", "round": 22, "answered": true, "reply_ms": 1476.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 6.1, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "clean", "round": 23, "answered": true, "reply_ms": 1476.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 39.2, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "clean", "round": 24, "answered": true, "reply_ms": 1476.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 3.6, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "clean", "round": 25, "answered": true, "reply_ms": 1476.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 16.1, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "clean", "round": 26, "answered": true, "reply_ms": 1476.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 5.0, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "clean", "round": 27, "answered": true, "reply_ms": 1476.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 49.1, "steady": false}
+{"kind": "WebRTC, library buffer", "condition": "clean", "round": 28, "answered": true, "reply_ms": 1476.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 5.7, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "clean", "round": 29, "answered": true, "reply_ms": 1476.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 2.8, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%", "round": 0, "answered": true, "reply_ms": 680.0, "holes_ms": 80, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 23.8, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%", "round": 1, "answered": true, "reply_ms": 680.0, "holes_ms": 100, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 4.7, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%", "round": 2, "answered": true, "reply_ms": 640.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 7.0, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%", "round": 3, "answered": true, "reply_ms": 660.0, "holes_ms": 100, "longest_hole_ms": 60, "heard_ms": 2020, "clock_late_ms": 4.6, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%", "round": 4, "answered": true, "reply_ms": 640.0, "holes_ms": 80, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 7.0, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%", "round": 5, "answered": true, "reply_ms": 660.0, "holes_ms": 60, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 3.0, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%", "round": 6, "answered": true, "reply_ms": 640.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 3.6, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%", "round": 7, "answered": true, "reply_ms": 660.0, "holes_ms": 60, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 4.6, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%", "round": 8, "answered": true, "reply_ms": 640.0, "holes_ms": 40, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 3.2, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%", "round": 9, "answered": true, "reply_ms": 640.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 3.4, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%", "round": 10, "answered": true, "reply_ms": 640.0, "holes_ms": 40, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 3.1, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%", "round": 11, "answered": true, "reply_ms": 640.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 5.1, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%", "round": 12, "answered": true, "reply_ms": 640.0, "holes_ms": 80, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 13.9, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%", "round": 13, "answered": true, "reply_ms": 680.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 2.9, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%", "round": 14, "answered": true, "reply_ms": 640.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 3.1, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%", "round": 15, "answered": true, "reply_ms": 660.0, "holes_ms": 40, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 4.0, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%", "round": 16, "answered": true, "reply_ms": 680.0, "holes_ms": 100, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 14.6, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%", "round": 17, "answered": true, "reply_ms": 660.0, "holes_ms": 100, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 5.1, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%", "round": 18, "answered": true, "reply_ms": 680.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 2.6, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%", "round": 19, "answered": true, "reply_ms": 660.0, "holes_ms": 20, "longest_hole_ms": 20, "heard_ms": 2020, "clock_late_ms": 5.3, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%", "round": 20, "answered": true, "reply_ms": 680.0, "holes_ms": 80, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 6.0, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%", "round": 21, "answered": true, "reply_ms": 680.0, "holes_ms": 40, "longest_hole_ms": 20, "heard_ms": 2020, "clock_late_ms": 3.1, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%", "round": 22, "answered": true, "reply_ms": 640.0, "holes_ms": 40, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 4.1, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%", "round": 23, "answered": true, "reply_ms": 680.0, "holes_ms": 40, "longest_hole_ms": 40, "heard_ms": 2000, "clock_late_ms": 7.1, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%", "round": 24, "answered": true, "reply_ms": 680.0, "holes_ms": 60, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 2.3, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%", "round": 25, "answered": true, "reply_ms": 640.0, "holes_ms": 80, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 5.9, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%", "round": 26, "answered": true, "reply_ms": 640.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 9.2, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%", "round": 27, "answered": true, "reply_ms": 660.0, "holes_ms": 40, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 3.3, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%", "round": 28, "answered": true, "reply_ms": 640.0, "holes_ms": 120, "longest_hole_ms": 60, "heard_ms": 2020, "clock_late_ms": 2.3, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%", "round": 29, "answered": true, "reply_ms": 640.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 5.0, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%", "round": 0, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 19.1, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%", "round": 1, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 5.2, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%", "round": 2, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 6.4, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%", "round": 3, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 8.5, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%", "round": 4, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 5.1, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%", "round": 5, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 10.2, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%", "round": 6, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 4.9, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%", "round": 7, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 6.9, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%", "round": 8, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 5.1, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%", "round": 9, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 4.2, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%", "round": 10, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 4.1, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%", "round": 11, "answered": true, "reply_ms": 440.0, "holes_ms": 180, "longest_hole_ms": 180, "heard_ms": 2140, "clock_late_ms": 4.0, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%", "round": 12, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 7.2, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%", "round": 13, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 8.3, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%", "round": 14, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 14.6, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%", "round": 15, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 4.1, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%", "round": 16, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 5.1, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%", "round": 17, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 5.7, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%", "round": 18, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 4.3, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%", "round": 19, "answered": true, "reply_ms": 460.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 5.7, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%", "round": 20, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 4.0, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%", "round": 21, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 4.4, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%", "round": 22, "answered": true, "reply_ms": 460.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 7.6, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%", "round": 23, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 5.6, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%", "round": 24, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 5.6, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%", "round": 25, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 5.2, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%", "round": 26, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 5.3, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%", "round": 27, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 4.8, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%", "round": 28, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 5.8, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%", "round": 29, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 5.5, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%", "round": 0, "answered": true, "reply_ms": 1136.5, "holes_ms": 100, "longest_hole_ms": 40, "heard_ms": 2000, "clock_late_ms": 27.0, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%", "round": 1, "answered": true, "reply_ms": 1096.5, "holes_ms": 220, "longest_hole_ms": 60, "heard_ms": 2000, "clock_late_ms": 7.0, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%", "round": 2, "answered": true, "reply_ms": 1116.5, "holes_ms": 20, "longest_hole_ms": 20, "heard_ms": 1960, "clock_late_ms": 9.9, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%", "round": 3, "answered": true, "reply_ms": 1056.5, "holes_ms": 100, "longest_hole_ms": 40, "heard_ms": 2000, "clock_late_ms": 10.4, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%", "round": 4, "answered": true, "reply_ms": 1036.5, "holes_ms": 140, "longest_hole_ms": 80, "heard_ms": 2040, "clock_late_ms": 6.9, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%", "round": 5, "answered": true, "reply_ms": 1056.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 6.7, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%", "round": 6, "answered": true, "reply_ms": 1056.5, "holes_ms": 140, "longest_hole_ms": 60, "heard_ms": 2040, "clock_late_ms": 5.8, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%", "round": 7, "answered": true, "reply_ms": 1056.5, "holes_ms": 80, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 8.1, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%", "round": 8, "answered": true, "reply_ms": 1076.5, "holes_ms": 100, "longest_hole_ms": 60, "heard_ms": 2000, "clock_late_ms": 7.3, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%", "round": 9, "answered": true, "reply_ms": 1056.5, "holes_ms": 80, "longest_hole_ms": 60, "heard_ms": 2020, "clock_late_ms": 8.9, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%", "round": 10, "answered": true, "reply_ms": 1076.5, "holes_ms": 40, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 27.8, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%", "round": 11, "answered": true, "reply_ms": 1076.5, "holes_ms": 140, "longest_hole_ms": 60, "heard_ms": 2000, "clock_late_ms": 8.4, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%", "round": 12, "answered": true, "reply_ms": 1116.5, "holes_ms": 20, "longest_hole_ms": 20, "heard_ms": 1980, "clock_late_ms": 6.2, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%", "round": 13, "answered": true, "reply_ms": 1036.5, "holes_ms": 140, "longest_hole_ms": 60, "heard_ms": 2080, "clock_late_ms": 15.2, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%", "round": 14, "answered": true, "reply_ms": 1116.5, "holes_ms": 180, "longest_hole_ms": 60, "heard_ms": 2000, "clock_late_ms": 5.9, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%", "round": 15, "answered": true, "reply_ms": 1056.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 6.1, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%", "round": 16, "answered": true, "reply_ms": 1076.5, "holes_ms": 120, "longest_hole_ms": 60, "heard_ms": 2020, "clock_late_ms": 7.5, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%", "round": 17, "answered": true, "reply_ms": 1056.5, "holes_ms": 80, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 8.4, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%", "round": 18, "answered": true, "reply_ms": 1056.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 11.1, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%", "round": 19, "answered": true, "reply_ms": 1096.5, "holes_ms": 40, "longest_hole_ms": 40, "heard_ms": 2000, "clock_late_ms": 8.0, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%", "round": 20, "answered": true, "reply_ms": 1056.5, "holes_ms": 80, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 6.1, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%", "round": 21, "answered": true, "reply_ms": 1076.5, "holes_ms": 120, "longest_hole_ms": 40, "heard_ms": 2000, "clock_late_ms": 9.8, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%", "round": 22, "answered": true, "reply_ms": 1056.5, "holes_ms": 20, "longest_hole_ms": 20, "heard_ms": 2000, "clock_late_ms": 5.1, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%", "round": 23, "answered": true, "reply_ms": 1076.5, "holes_ms": 60, "longest_hole_ms": 40, "heard_ms": 2000, "clock_late_ms": 6.4, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%", "round": 24, "answered": true, "reply_ms": 1056.5, "holes_ms": 40, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 4.3, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%", "round": 25, "answered": true, "reply_ms": 1076.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 7.4, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%", "round": 26, "answered": true, "reply_ms": 1076.5, "holes_ms": 80, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 4.5, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%", "round": 27, "answered": true, "reply_ms": 1056.5, "holes_ms": 180, "longest_hole_ms": 60, "heard_ms": 2040, "clock_late_ms": 3.1, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%", "round": 28, "answered": true, "reply_ms": 1056.5, "holes_ms": 120, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 5.4, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%", "round": 29, "answered": true, "reply_ms": 1016.5, "holes_ms": 40, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 12.5, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%", "round": 0, "answered": true, "reply_ms": 682.4, "holes_ms": 40, "longest_hole_ms": 40, "heard_ms": 2000, "clock_late_ms": 2.3, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%", "round": 1, "answered": true, "reply_ms": 642.4, "holes_ms": 120, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 59.4, "steady": false}
+{"kind": "WebRTC", "condition": "loss 5%", "round": 2, "answered": true, "reply_ms": 682.4, "holes_ms": 100, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 3.7, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%", "round": 3, "answered": true, "reply_ms": 642.4, "holes_ms": 120, "longest_hole_ms": 40, "heard_ms": 2000, "clock_late_ms": 2.8, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%", "round": 4, "answered": true, "reply_ms": 662.4, "holes_ms": 160, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 5.1, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%", "round": 5, "answered": true, "reply_ms": 662.4, "holes_ms": 160, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 2.6, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%", "round": 6, "answered": true, "reply_ms": 662.4, "holes_ms": 240, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 3.7, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%", "round": 7, "answered": true, "reply_ms": 642.4, "holes_ms": 120, "longest_hole_ms": 60, "heard_ms": 2020, "clock_late_ms": 2.8, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%", "round": 8, "answered": true, "reply_ms": 642.4, "holes_ms": 120, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 2.9, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%", "round": 9, "answered": true, "reply_ms": 642.4, "holes_ms": 60, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 2.5, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%", "round": 10, "answered": true, "reply_ms": 682.4, "holes_ms": 120, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 2.5, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%", "round": 11, "answered": true, "reply_ms": 642.4, "holes_ms": 60, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 2.6, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%", "round": 12, "answered": true, "reply_ms": 642.4, "holes_ms": 80, "longest_hole_ms": 60, "heard_ms": 2020, "clock_late_ms": 3.5, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%", "round": 13, "answered": true, "reply_ms": 662.4, "holes_ms": 140, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 2.5, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%", "round": 14, "answered": true, "reply_ms": 682.4, "holes_ms": 20, "longest_hole_ms": 20, "heard_ms": 1980, "clock_late_ms": 2.5, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%", "round": 15, "answered": true, "reply_ms": 662.4, "holes_ms": 40, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 2.6, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%", "round": 16, "answered": true, "reply_ms": 662.4, "holes_ms": 160, "longest_hole_ms": 80, "heard_ms": 2020, "clock_late_ms": 2.9, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%", "round": 17, "answered": true, "reply_ms": 642.4, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 3.6, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%", "round": 18, "answered": true, "reply_ms": 642.4, "holes_ms": 120, "longest_hole_ms": 60, "heard_ms": 2040, "clock_late_ms": 3.9, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%", "round": 19, "answered": true, "reply_ms": 662.4, "holes_ms": 40, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 10.3, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%", "round": 20, "answered": true, "reply_ms": 702.4, "holes_ms": 100, "longest_hole_ms": 40, "heard_ms": 2000, "clock_late_ms": 4.7, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%", "round": 21, "answered": true, "reply_ms": 662.4, "holes_ms": 20, "longest_hole_ms": 20, "heard_ms": 2020, "clock_late_ms": 2.8, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%", "round": 22, "answered": true, "reply_ms": 662.4, "holes_ms": 40, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 2.6, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%", "round": 23, "answered": true, "reply_ms": 642.4, "holes_ms": 120, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 3.7, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%", "round": 24, "answered": true, "reply_ms": 662.4, "holes_ms": 100, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 3.1, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%", "round": 25, "answered": true, "reply_ms": 642.4, "holes_ms": 20, "longest_hole_ms": 20, "heard_ms": 2000, "clock_late_ms": 3.5, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%", "round": 26, "answered": true, "reply_ms": 682.4, "holes_ms": 120, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 2.7, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%", "round": 27, "answered": true, "reply_ms": 662.4, "holes_ms": 120, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 4.5, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%", "round": 28, "answered": true, "reply_ms": 662.4, "holes_ms": 160, "longest_hole_ms": 60, "heard_ms": 2020, "clock_late_ms": 2.7, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%", "round": 29, "answered": true, "reply_ms": 682.4, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 2.4, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%", "round": 0, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 3.3, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%", "round": 1, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 33.5, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%", "round": 2, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 5.5, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%", "round": 3, "answered": true, "reply_ms": 460.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 6.5, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%", "round": 4, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 4.3, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%", "round": 5, "answered": true, "reply_ms": 480.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 3.2, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%", "round": 6, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 3.1, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%", "round": 7, "answered": true, "reply_ms": 440.0, "holes_ms": 180, "longest_hole_ms": 180, "heard_ms": 2140, "clock_late_ms": 5.0, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%", "round": 8, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 5.7, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%", "round": 9, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 5.6, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%", "round": 10, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 4.9, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%", "round": 11, "answered": true, "reply_ms": 1060.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 5.4, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%", "round": 12, "answered": true, "reply_ms": 460.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 4.1, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%", "round": 13, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 3.3, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%", "round": 14, "answered": true, "reply_ms": 500.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 3.1, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%", "round": 15, "answered": true, "reply_ms": 440.0, "holes_ms": 180, "longest_hole_ms": 180, "heard_ms": 2140, "clock_late_ms": 4.2, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%", "round": 16, "answered": true, "reply_ms": 460.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 6.5, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%", "round": 17, "answered": true, "reply_ms": 440.0, "holes_ms": 180, "longest_hole_ms": 180, "heard_ms": 2140, "clock_late_ms": 6.8, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%", "round": 18, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 3.2, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%", "round": 19, "answered": true, "reply_ms": 500.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 3.7, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%", "round": 20, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 3.3, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%", "round": 21, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 3.5, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%", "round": 22, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 5.3, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%", "round": 23, "answered": true, "reply_ms": 480.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 47.2, "steady": false}
+{"kind": "WebSocket", "condition": "loss 5%", "round": 24, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 6.7, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%", "round": 25, "answered": true, "reply_ms": 500.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 4.7, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%", "round": 26, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 4.4, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%", "round": 27, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 6.3, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%", "round": 28, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 5.9, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%", "round": 29, "answered": true, "reply_ms": 440.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 4.5, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%", "round": 0, "answered": true, "reply_ms": 1058.5, "holes_ms": 140, "longest_hole_ms": 40, "heard_ms": 2000, "clock_late_ms": 3.6, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%", "round": 1, "answered": true, "reply_ms": 1078.5, "holes_ms": 60, "longest_hole_ms": 40, "heard_ms": 2000, "clock_late_ms": 58.6, "steady": false}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%", "round": 2, "answered": true, "reply_ms": 1098.5, "holes_ms": 280, "longest_hole_ms": 60, "heard_ms": 2000, "clock_late_ms": 4.6, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%", "round": 3, "answered": true, "reply_ms": 1098.5, "holes_ms": 180, "longest_hole_ms": 40, "heard_ms": 2000, "clock_late_ms": 6.2, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%", "round": 4, "answered": true, "reply_ms": 1118.5, "holes_ms": 120, "longest_hole_ms": 40, "heard_ms": 1980, "clock_late_ms": 3.6, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%", "round": 5, "answered": true, "reply_ms": 1118.5, "holes_ms": 320, "longest_hole_ms": 100, "heard_ms": 1980, "clock_late_ms": 3.9, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%", "round": 6, "answered": true, "reply_ms": 1078.5, "holes_ms": 260, "longest_hole_ms": 80, "heard_ms": 2020, "clock_late_ms": 3.3, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%", "round": 7, "answered": true, "reply_ms": 1058.5, "holes_ms": 220, "longest_hole_ms": 60, "heard_ms": 2000, "clock_late_ms": 4.1, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%", "round": 8, "answered": true, "reply_ms": 1178.5, "holes_ms": 80, "longest_hole_ms": 40, "heard_ms": 1920, "clock_late_ms": 3.8, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%", "round": 9, "answered": true, "reply_ms": 1058.5, "holes_ms": 140, "longest_hole_ms": 40, "heard_ms": 2040, "clock_late_ms": 5.3, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%", "round": 10, "answered": true, "reply_ms": 1078.5, "holes_ms": 200, "longest_hole_ms": 60, "heard_ms": 2060, "clock_late_ms": 3.5, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%", "round": 11, "answered": true, "reply_ms": 1078.5, "holes_ms": 120, "longest_hole_ms": 60, "heard_ms": 2020, "clock_late_ms": 4.1, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%", "round": 12, "answered": true, "reply_ms": 1238.5, "holes_ms": 120, "longest_hole_ms": 60, "heard_ms": 1880, "clock_late_ms": 3.1, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%", "round": 13, "answered": true, "reply_ms": 1098.5, "holes_ms": 160, "longest_hole_ms": 60, "heard_ms": 2020, "clock_late_ms": 3.3, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%", "round": 14, "answered": true, "reply_ms": 1118.5, "holes_ms": 220, "longest_hole_ms": 60, "heard_ms": 2000, "clock_late_ms": 4.3, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%", "round": 15, "answered": true, "reply_ms": 1058.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 5.3, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%", "round": 16, "answered": true, "reply_ms": 1098.5, "holes_ms": 280, "longest_hole_ms": 100, "heard_ms": 2060, "clock_late_ms": 41.0, "steady": false}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%", "round": 17, "answered": true, "reply_ms": 1238.5, "holes_ms": 160, "longest_hole_ms": 40, "heard_ms": 1880, "clock_late_ms": 5.9, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%", "round": 18, "answered": true, "reply_ms": 1038.5, "holes_ms": 220, "longest_hole_ms": 80, "heard_ms": 2060, "clock_late_ms": 4.0, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%", "round": 19, "answered": true, "reply_ms": 1078.5, "holes_ms": 200, "longest_hole_ms": 60, "heard_ms": 2060, "clock_late_ms": 3.7, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%", "round": 20, "answered": true, "reply_ms": 1078.5, "holes_ms": 200, "longest_hole_ms": 80, "heard_ms": 2020, "clock_late_ms": 4.7, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%", "round": 21, "answered": true, "reply_ms": 1078.5, "holes_ms": 160, "longest_hole_ms": 40, "heard_ms": 2000, "clock_late_ms": 3.9, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%", "round": 22, "answered": true, "reply_ms": 1038.5, "holes_ms": 140, "longest_hole_ms": 40, "heard_ms": 2040, "clock_late_ms": 3.9, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%", "round": 23, "answered": true, "reply_ms": 1118.5, "holes_ms": 260, "longest_hole_ms": 60, "heard_ms": 2020, "clock_late_ms": 5.7, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%", "round": 24, "answered": true, "reply_ms": 1158.5, "holes_ms": 240, "longest_hole_ms": 60, "heard_ms": 1980, "clock_late_ms": 3.3, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%", "round": 25, "answered": true, "reply_ms": 1058.5, "holes_ms": 140, "longest_hole_ms": 60, "heard_ms": 2080, "clock_late_ms": 3.6, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%", "round": 26, "answered": true, "reply_ms": 1058.5, "holes_ms": 80, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 3.8, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%", "round": 27, "answered": true, "reply_ms": 1118.5, "holes_ms": 200, "longest_hole_ms": 60, "heard_ms": 1940, "clock_late_ms": 3.1, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%", "round": 28, "answered": true, "reply_ms": 1078.5, "holes_ms": 240, "longest_hole_ms": 60, "heard_ms": 2080, "clock_late_ms": 3.2, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%", "round": 29, "answered": true, "reply_ms": 1098.5, "holes_ms": 240, "longest_hole_ms": 60, "heard_ms": 2000, "clock_late_ms": 3.1, "steady": true}
+{"kind": "WebRTC", "condition": "jitter 50 ms", "round": 0, "answered": true, "reply_ms": 749.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 3.4, "steady": true}
+{"kind": "WebRTC", "condition": "jitter 50 ms", "round": 1, "answered": true, "reply_ms": 749.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 3.9, "steady": true}
+{"kind": "WebRTC", "condition": "jitter 50 ms", "round": 2, "answered": true, "reply_ms": 769.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 3.7, "steady": true}
+{"kind": "WebRTC", "condition": "jitter 50 ms", "round": 3, "answered": true, "reply_ms": 769.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 4.7, "steady": true}
+{"kind": "WebRTC", "condition": "jitter 50 ms", "round": 4, "answered": true, "reply_ms": 769.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 3.9, "steady": true}
+{"kind": "WebRTC", "condition": "jitter 50 ms", "round": 5, "answered": true, "reply_ms": 749.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 3.3, "steady": true}
+{"kind": "WebRTC", "condition": "jitter 50 ms", "round": 6, "answered": true, "reply_ms": 769.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 9.0, "steady": true}
+{"kind": "WebRTC", "condition": "jitter 50 ms", "round": 7, "answered": true, "reply_ms": 789.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 18.3, "steady": true}
+{"kind": "WebRTC", "condition": "jitter 50 ms", "round": 8, "answered": true, "reply_ms": 769.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 4.3, "steady": true}
+{"kind": "WebRTC", "condition": "jitter 50 ms", "round": 9, "answered": true, "reply_ms": 769.1, "holes_ms": 40, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 100.8, "steady": false}
+{"kind": "WebRTC", "condition": "jitter 50 ms", "round": 10, "answered": true, "reply_ms": 749.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 7.2, "steady": true}
+{"kind": "WebRTC", "condition": "jitter 50 ms", "round": 11, "answered": true, "reply_ms": 749.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 5.8, "steady": true}
+{"kind": "WebRTC", "condition": "jitter 50 ms", "round": 12, "answered": true, "reply_ms": 769.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 3.7, "steady": true}
+{"kind": "WebRTC", "condition": "jitter 50 ms", "round": 13, "answered": true, "reply_ms": 789.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2020, "clock_late_ms": 5.5, "steady": true}
+{"kind": "WebRTC", "condition": "jitter 50 ms", "round": 14, "answered": true, "reply_ms": 789.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 5.1, "steady": true}
+{"kind": "WebRTC", "condition": "jitter 50 ms", "round": 15, "answered": true, "reply_ms": 769.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 5.7, "steady": true}
+{"kind": "WebRTC", "condition": "jitter 50 ms", "round": 16, "answered": true, "reply_ms": 749.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 5.8, "steady": true}
+{"kind": "WebRTC", "condition": "jitter 50 ms", "round": 17, "answered": true, "reply_ms": 769.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 4.6, "steady": true}
+{"kind": "WebRTC", "condition": "jitter 50 ms", "round": 18, "answered": true, "reply_ms": 769.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 5.0, "steady": true}
+{"kind": "WebRTC", "condition": "jitter 50 ms", "round": 19, "answered": true, "reply_ms": 769.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 4.0, "steady": true}
+{"kind": "WebRTC", "condition": "jitter 50 ms", "round": 20, "answered": true, "reply_ms": 749.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 3.8, "steady": true}
+{"kind": "WebRTC", "condition": "jitter 50 ms", "round": 21, "answered": true, "reply_ms": 749.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 5.6, "steady": true}
+{"kind": "WebRTC", "condition": "jitter 50 ms", "round": 22, "answered": true, "reply_ms": 769.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 3.1, "steady": true}
+{"kind": "WebRTC", "condition": "jitter 50 ms", "round": 23, "answered": true, "reply_ms": 789.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2020, "clock_late_ms": 10.3, "steady": true}
+{"kind": "WebRTC", "condition": "jitter 50 ms", "round": 24, "answered": true, "reply_ms": 789.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 6.2, "steady": true}
+{"kind": "WebRTC", "condition": "jitter 50 ms", "round": 25, "answered": true, "reply_ms": 749.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 5.6, "steady": true}
+{"kind": "WebRTC", "condition": "jitter 50 ms", "round": 26, "answered": true, "reply_ms": 749.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 5.8, "steady": true}
+{"kind": "WebRTC", "condition": "jitter 50 ms", "round": 27, "answered": true, "reply_ms": 749.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 9.3, "steady": true}
+{"kind": "WebRTC", "condition": "jitter 50 ms", "round": 28, "answered": true, "reply_ms": 749.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 4.8, "steady": true}
+{"kind": "WebRTC", "condition": "jitter 50 ms", "round": 29, "answered": true, "reply_ms": 769.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 3.1, "steady": true}
+{"kind": "WebSocket", "condition": "jitter 50 ms", "round": 0, "answered": true, "reply_ms": 580.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 3.6, "steady": true}
+{"kind": "WebSocket", "condition": "jitter 50 ms", "round": 1, "answered": true, "reply_ms": 560.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 3.3, "steady": true}
+{"kind": "WebSocket", "condition": "jitter 50 ms", "round": 2, "answered": true, "reply_ms": 560.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 2.9, "steady": true}
+{"kind": "WebSocket", "condition": "jitter 50 ms", "round": 3, "answered": true, "reply_ms": 560.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 4.5, "steady": true}
+{"kind": "WebSocket", "condition": "jitter 50 ms", "round": 4, "answered": true, "reply_ms": 580.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 5.8, "steady": true}
+{"kind": "WebSocket", "condition": "jitter 50 ms", "round": 5, "answered": true, "reply_ms": 560.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 3.5, "steady": true}
+{"kind": "WebSocket", "condition": "jitter 50 ms", "round": 6, "answered": true, "reply_ms": 600.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 5.3, "steady": true}
+{"kind": "WebSocket", "condition": "jitter 50 ms", "round": 7, "answered": true, "reply_ms": 500.0, "holes_ms": 20, "longest_hole_ms": 20, "heard_ms": 2020, "clock_late_ms": 6.7, "steady": true}
+{"kind": "WebSocket", "condition": "jitter 50 ms", "round": 8, "answered": true, "reply_ms": 480.0, "holes_ms": 20, "longest_hole_ms": 20, "heard_ms": 1980, "clock_late_ms": 16.3, "steady": true}
+{"kind": "WebSocket", "condition": "jitter 50 ms", "round": 9, "answered": true, "reply_ms": 580.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 3.4, "steady": true}
+{"kind": "WebSocket", "condition": "jitter 50 ms", "round": 10, "answered": true, "reply_ms": 580.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 72.2, "steady": false}
+{"kind": "WebSocket", "condition": "jitter 50 ms", "round": 11, "answered": true, "reply_ms": 540.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 6.1, "steady": true}
+{"kind": "WebSocket", "condition": "jitter 50 ms", "round": 12, "answered": true, "reply_ms": 580.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 3.0, "steady": true}
+{"kind": "WebSocket", "condition": "jitter 50 ms", "round": 13, "answered": true, "reply_ms": 560.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 3.2, "steady": true}
+{"kind": "WebSocket", "condition": "jitter 50 ms", "round": 14, "answered": true, "reply_ms": 540.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 4.6, "steady": true}
+{"kind": "WebSocket", "condition": "jitter 50 ms", "round": 15, "answered": true, "reply_ms": 580.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 5.8, "steady": true}
+{"kind": "WebSocket", "condition": "jitter 50 ms", "round": 16, "answered": true, "reply_ms": 600.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 6.7, "steady": true}
+{"kind": "WebSocket", "condition": "jitter 50 ms", "round": 17, "answered": true, "reply_ms": 560.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 6.8, "steady": true}
+{"kind": "WebSocket", "condition": "jitter 50 ms", "round": 18, "answered": true, "reply_ms": 540.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 3.7, "steady": true}
+{"kind": "WebSocket", "condition": "jitter 50 ms", "round": 19, "answered": true, "reply_ms": 540.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 2.5, "steady": true}
+{"kind": "WebSocket", "condition": "jitter 50 ms", "round": 20, "answered": true, "reply_ms": 540.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 3.6, "steady": true}
+{"kind": "WebSocket", "condition": "jitter 50 ms", "round": 21, "answered": true, "reply_ms": 500.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 3.4, "steady": true}
+{"kind": "WebSocket", "condition": "jitter 50 ms", "round": 22, "answered": true, "reply_ms": 560.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 3.2, "steady": true}
+{"kind": "WebSocket", "condition": "jitter 50 ms", "round": 23, "answered": true, "reply_ms": 560.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 3.5, "steady": true}
+{"kind": "WebSocket", "condition": "jitter 50 ms", "round": 24, "answered": true, "reply_ms": 580.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 10.6, "steady": true}
+{"kind": "WebSocket", "condition": "jitter 50 ms", "round": 25, "answered": true, "reply_ms": 580.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 6.4, "steady": true}
+{"kind": "WebSocket", "condition": "jitter 50 ms", "round": 26, "answered": true, "reply_ms": 480.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 4.5, "steady": true}
+{"kind": "WebSocket", "condition": "jitter 50 ms", "round": 27, "answered": true, "reply_ms": 540.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 6.3, "steady": true}
+{"kind": "WebSocket", "condition": "jitter 50 ms", "round": 28, "answered": true, "reply_ms": 560.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 10.1, "steady": true}
+{"kind": "WebSocket", "condition": "jitter 50 ms", "round": 29, "answered": true, "reply_ms": 540.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 4.6, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "jitter 50 ms", "round": 0, "answered": true, "reply_ms": 883.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 4.0, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "jitter 50 ms", "round": 1, "answered": true, "reply_ms": 883.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 4.1, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "jitter 50 ms", "round": 2, "answered": true, "reply_ms": 883.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 6.4, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "jitter 50 ms", "round": 3, "answered": true, "reply_ms": 883.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 7.3, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "jitter 50 ms", "round": 4, "answered": true, "reply_ms": 883.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 6.6, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "jitter 50 ms", "round": 5, "answered": true, "reply_ms": 883.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 5.7, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "jitter 50 ms", "round": 6, "answered": true, "reply_ms": 883.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 12.8, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "jitter 50 ms", "round": 7, "answered": true, "reply_ms": 883.7, "holes_ms": 20, "longest_hole_ms": 20, "heard_ms": 1980, "clock_late_ms": 18.8, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "jitter 50 ms", "round": 8, "answered": true, "reply_ms": 903.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 5.2, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "jitter 50 ms", "round": 9, "answered": true, "reply_ms": 943.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 100.2, "steady": false}
+{"kind": "WebRTC, library buffer", "condition": "jitter 50 ms", "round": 10, "answered": true, "reply_ms": 1083.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 8.9, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "jitter 50 ms", "round": 11, "answered": true, "reply_ms": 1083.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 7.6, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "jitter 50 ms", "round": 12, "answered": true, "reply_ms": 1083.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 5.8, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "jitter 50 ms", "round": 13, "answered": true, "reply_ms": 1083.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 7.6, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "jitter 50 ms", "round": 14, "answered": true, "reply_ms": 1083.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 14.8, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "jitter 50 ms", "round": 15, "answered": true, "reply_ms": 1083.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 4.5, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "jitter 50 ms", "round": 16, "answered": true, "reply_ms": 1083.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 6.0, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "jitter 50 ms", "round": 17, "answered": true, "reply_ms": 1083.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 3.9, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "jitter 50 ms", "round": 18, "answered": true, "reply_ms": 1083.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 5.7, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "jitter 50 ms", "round": 19, "answered": true, "reply_ms": 1083.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 4.8, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "jitter 50 ms", "round": 20, "answered": true, "reply_ms": 1083.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 6.2, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "jitter 50 ms", "round": 21, "answered": true, "reply_ms": 1083.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 6.3, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "jitter 50 ms", "round": 22, "answered": true, "reply_ms": 1083.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 10.6, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "jitter 50 ms", "round": 23, "answered": true, "reply_ms": 1083.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 7.8, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "jitter 50 ms", "round": 24, "answered": true, "reply_ms": 1083.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 6.5, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "jitter 50 ms", "round": 25, "answered": true, "reply_ms": 1083.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 10.1, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "jitter 50 ms", "round": 26, "answered": true, "reply_ms": 1083.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 4.8, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "jitter 50 ms", "round": 27, "answered": true, "reply_ms": 1083.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 3.6, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "jitter 50 ms", "round": 28, "answered": true, "reply_ms": 1083.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 6.2, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "jitter 50 ms", "round": 29, "answered": true, "reply_ms": 1083.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 3.2, "steady": true}
+{"kind": "WebRTC", "condition": "RTT +150 ms", "round": 0, "answered": true, "reply_ms": 802.6, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 63.6, "steady": false}
+{"kind": "WebRTC", "condition": "RTT +150 ms", "round": 1, "answered": true, "reply_ms": 822.6, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 5.8, "steady": true}
+{"kind": "WebRTC", "condition": "RTT +150 ms", "round": 2, "answered": true, "reply_ms": 782.6, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 10.1, "steady": true}
+{"kind": "WebRTC", "condition": "RTT +150 ms", "round": 3, "answered": true, "reply_ms": 822.6, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 6.6, "steady": true}
+{"kind": "WebRTC", "condition": "RTT +150 ms", "round": 4, "answered": true, "reply_ms": 822.6, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 8.0, "steady": true}
+{"kind": "WebRTC", "condition": "RTT +150 ms", "round": 5, "answered": true, "reply_ms": 822.6, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 6.1, "steady": true}
+{"kind": "WebRTC", "condition": "RTT +150 ms", "round": 6, "answered": true, "reply_ms": 822.6, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 8.5, "steady": true}
+{"kind": "WebRTC", "condition": "RTT +150 ms", "round": 7, "answered": true, "reply_ms": 822.6, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 7.6, "steady": true}
+{"kind": "WebRTC", "condition": "RTT +150 ms", "round": 8, "answered": true, "reply_ms": 822.6, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 5.8, "steady": true}
+{"kind": "WebRTC", "condition": "RTT +150 ms", "round": 9, "answered": true, "reply_ms": 822.6, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 8.6, "steady": true}
+{"kind": "WebRTC", "condition": "RTT +150 ms", "round": 10, "answered": true, "reply_ms": 822.6, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 10.0, "steady": true}
+{"kind": "WebRTC", "condition": "RTT +150 ms", "round": 11, "answered": true, "reply_ms": 822.6, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 7.5, "steady": true}
+{"kind": "WebRTC", "condition": "RTT +150 ms", "round": 12, "answered": true, "reply_ms": 782.6, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 6.8, "steady": true}
+{"kind": "WebRTC", "condition": "RTT +150 ms", "round": 13, "answered": true, "reply_ms": 822.6, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2020, "clock_late_ms": 6.4, "steady": true}
+{"kind": "WebRTC", "condition": "RTT +150 ms", "round": 14, "answered": true, "reply_ms": 802.6, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 10.7, "steady": true}
+{"kind": "WebRTC", "condition": "RTT +150 ms", "round": 15, "answered": true, "reply_ms": 802.6, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 5.7, "steady": true}
+{"kind": "WebRTC", "condition": "RTT +150 ms", "round": 16, "answered": true, "reply_ms": 802.6, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 12.0, "steady": true}
+{"kind": "WebRTC", "condition": "RTT +150 ms", "round": 17, "answered": true, "reply_ms": 822.6, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 6.1, "steady": true}
+{"kind": "WebRTC", "condition": "RTT +150 ms", "round": 18, "answered": true, "reply_ms": 822.6, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 5.4, "steady": true}
+{"kind": "WebRTC", "condition": "RTT +150 ms", "round": 19, "answered": true, "reply_ms": 802.6, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 7.5, "steady": true}
+{"kind": "WebRTC", "condition": "RTT +150 ms", "round": 20, "answered": true, "reply_ms": 822.6, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 6.9, "steady": true}
+{"kind": "WebRTC", "condition": "RTT +150 ms", "round": 21, "answered": true, "reply_ms": 822.6, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 7.6, "steady": true}
+{"kind": "WebRTC", "condition": "RTT +150 ms", "round": 22, "answered": true, "reply_ms": 822.6, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 7.4, "steady": true}
+{"kind": "WebRTC", "condition": "RTT +150 ms", "round": 23, "answered": true, "reply_ms": 822.6, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 5.6, "steady": true}
+{"kind": "WebRTC", "condition": "RTT +150 ms", "round": 24, "answered": true, "reply_ms": 802.6, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 9.6, "steady": true}
+{"kind": "WebRTC", "condition": "RTT +150 ms", "round": 25, "answered": true, "reply_ms": 802.6, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 5.9, "steady": true}
+{"kind": "WebRTC", "condition": "RTT +150 ms", "round": 26, "answered": true, "reply_ms": 802.6, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 5.6, "steady": true}
+{"kind": "WebRTC", "condition": "RTT +150 ms", "round": 27, "answered": true, "reply_ms": 822.6, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 5.6, "steady": true}
+{"kind": "WebRTC", "condition": "RTT +150 ms", "round": 28, "answered": true, "reply_ms": 802.6, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 7.6, "steady": true}
+{"kind": "WebRTC", "condition": "RTT +150 ms", "round": 29, "answered": true, "reply_ms": 822.6, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 6.1, "steady": true}
+{"kind": "WebSocket", "condition": "RTT +150 ms", "round": 0, "answered": true, "reply_ms": 640.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 44.0, "steady": false}
+{"kind": "WebSocket", "condition": "RTT +150 ms", "round": 1, "answered": true, "reply_ms": 560.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 8.4, "steady": true}
+{"kind": "WebSocket", "condition": "RTT +150 ms", "round": 2, "answered": true, "reply_ms": 600.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 12.4, "steady": true}
+{"kind": "WebSocket", "condition": "RTT +150 ms", "round": 3, "answered": true, "reply_ms": 600.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 7.5, "steady": true}
+{"kind": "WebSocket", "condition": "RTT +150 ms", "round": 4, "answered": true, "reply_ms": 560.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 7.0, "steady": true}
+{"kind": "WebSocket", "condition": "RTT +150 ms", "round": 5, "answered": true, "reply_ms": 580.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 9.2, "steady": true}
+{"kind": "WebSocket", "condition": "RTT +150 ms", "round": 6, "answered": true, "reply_ms": 580.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 8.4, "steady": true}
+{"kind": "WebSocket", "condition": "RTT +150 ms", "round": 7, "answered": true, "reply_ms": 580.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 10.5, "steady": true}
+{"kind": "WebSocket", "condition": "RTT +150 ms", "round": 8, "answered": true, "reply_ms": 580.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 8.0, "steady": true}
+{"kind": "WebSocket", "condition": "RTT +150 ms", "round": 9, "answered": true, "reply_ms": 580.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 9.5, "steady": true}
+{"kind": "WebSocket", "condition": "RTT +150 ms", "round": 10, "answered": true, "reply_ms": 580.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 9.6, "steady": true}
+{"kind": "WebSocket", "condition": "RTT +150 ms", "round": 11, "answered": true, "reply_ms": 580.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 9.0, "steady": true}
+{"kind": "WebSocket", "condition": "RTT +150 ms", "round": 12, "answered": true, "reply_ms": 580.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 7.1, "steady": true}
+{"kind": "WebSocket", "condition": "RTT +150 ms", "round": 13, "answered": true, "reply_ms": 560.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 10.7, "steady": true}
+{"kind": "WebSocket", "condition": "RTT +150 ms", "round": 14, "answered": true, "reply_ms": 580.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 10.9, "steady": true}
+{"kind": "WebSocket", "condition": "RTT +150 ms", "round": 15, "answered": true, "reply_ms": 600.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 11.0, "steady": true}
+{"kind": "WebSocket", "condition": "RTT +150 ms", "round": 16, "answered": true, "reply_ms": 580.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 10.1, "steady": true}
+{"kind": "WebSocket", "condition": "RTT +150 ms", "round": 17, "answered": true, "reply_ms": 580.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 10.4, "steady": true}
+{"kind": "WebSocket", "condition": "RTT +150 ms", "round": 18, "answered": true, "reply_ms": 600.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 7.6, "steady": true}
+{"kind": "WebSocket", "condition": "RTT +150 ms", "round": 19, "answered": true, "reply_ms": 580.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 6.9, "steady": true}
+{"kind": "WebSocket", "condition": "RTT +150 ms", "round": 20, "answered": true, "reply_ms": 580.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 7.6, "steady": true}
+{"kind": "WebSocket", "condition": "RTT +150 ms", "round": 21, "answered": true, "reply_ms": 580.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 13.3, "steady": true}
+{"kind": "WebSocket", "condition": "RTT +150 ms", "round": 22, "answered": true, "reply_ms": 580.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 6.5, "steady": true}
+{"kind": "WebSocket", "condition": "RTT +150 ms", "round": 23, "answered": true, "reply_ms": 560.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 8.4, "steady": true}
+{"kind": "WebSocket", "condition": "RTT +150 ms", "round": 24, "answered": true, "reply_ms": 580.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 10.6, "steady": true}
+{"kind": "WebSocket", "condition": "RTT +150 ms", "round": 25, "answered": true, "reply_ms": 600.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 10.3, "steady": true}
+{"kind": "WebSocket", "condition": "RTT +150 ms", "round": 26, "answered": true, "reply_ms": 600.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 12.4, "steady": true}
+{"kind": "WebSocket", "condition": "RTT +150 ms", "round": 27, "answered": true, "reply_ms": 580.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 7.6, "steady": true}
+{"kind": "WebSocket", "condition": "RTT +150 ms", "round": 28, "answered": true, "reply_ms": 580.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 10.8, "steady": true}
+{"kind": "WebSocket", "condition": "RTT +150 ms", "round": 29, "answered": true, "reply_ms": 600.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 11.0, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "RTT +150 ms", "round": 0, "answered": true, "reply_ms": 999.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 63.8, "steady": false}
+{"kind": "WebRTC, library buffer", "condition": "RTT +150 ms", "round": 1, "answered": true, "reply_ms": 999.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 6.2, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "RTT +150 ms", "round": 2, "answered": true, "reply_ms": 999.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 9.1, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "RTT +150 ms", "round": 3, "answered": true, "reply_ms": 999.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 5.9, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "RTT +150 ms", "round": 4, "answered": true, "reply_ms": 999.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 8.8, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "RTT +150 ms", "round": 5, "answered": true, "reply_ms": 999.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 6.0, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "RTT +150 ms", "round": 6, "answered": true, "reply_ms": 999.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 10.4, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "RTT +150 ms", "round": 7, "answered": true, "reply_ms": 999.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 9.9, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "RTT +150 ms", "round": 8, "answered": true, "reply_ms": 999.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 9.1, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "RTT +150 ms", "round": 9, "answered": true, "reply_ms": 999.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 10.3, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "RTT +150 ms", "round": 10, "answered": true, "reply_ms": 999.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 8.3, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "RTT +150 ms", "round": 11, "answered": true, "reply_ms": 999.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 7.8, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "RTT +150 ms", "round": 12, "answered": true, "reply_ms": 999.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 6.8, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "RTT +150 ms", "round": 13, "answered": true, "reply_ms": 999.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 11.1, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "RTT +150 ms", "round": 14, "answered": true, "reply_ms": 999.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 9.3, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "RTT +150 ms", "round": 15, "answered": true, "reply_ms": 999.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 12.6, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "RTT +150 ms", "round": 16, "answered": true, "reply_ms": 999.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 7.0, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "RTT +150 ms", "round": 17, "answered": true, "reply_ms": 999.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 5.8, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "RTT +150 ms", "round": 18, "answered": true, "reply_ms": 999.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 7.7, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "RTT +150 ms", "round": 19, "answered": true, "reply_ms": 999.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 7.5, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "RTT +150 ms", "round": 20, "answered": true, "reply_ms": 999.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 7.8, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "RTT +150 ms", "round": 21, "answered": true, "reply_ms": 999.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 9.5, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "RTT +150 ms", "round": 22, "answered": true, "reply_ms": 999.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 5.8, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "RTT +150 ms", "round": 23, "answered": true, "reply_ms": 999.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 11.0, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "RTT +150 ms", "round": 24, "answered": true, "reply_ms": 999.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 7.2, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "RTT +150 ms", "round": 25, "answered": true, "reply_ms": 999.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 5.9, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "RTT +150 ms", "round": 26, "answered": true, "reply_ms": 979.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 5.8, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "RTT +150 ms", "round": 27, "answered": true, "reply_ms": 979.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 6.3, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "RTT +150 ms", "round": 28, "answered": true, "reply_ms": 999.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 7.2, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "RTT +150 ms", "round": 29, "answered": true, "reply_ms": 999.5, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 4.0, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%, RTT +150 ms", "round": 0, "answered": true, "reply_ms": 799.7, "holes_ms": 40, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 8.9, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%, RTT +150 ms", "round": 1, "answered": true, "reply_ms": 799.7, "holes_ms": 40, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 9.0, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%, RTT +150 ms", "round": 2, "answered": true, "reply_ms": 819.7, "holes_ms": 80, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 7.7, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%, RTT +150 ms", "round": 3, "answered": true, "reply_ms": 799.7, "holes_ms": 60, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 13.1, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%, RTT +150 ms", "round": 4, "answered": true, "reply_ms": 799.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 188.8, "steady": false}
+{"kind": "WebRTC", "condition": "loss 2%, RTT +150 ms", "round": 5, "answered": true, "reply_ms": 819.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 9.0, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%, RTT +150 ms", "round": 6, "answered": true, "reply_ms": 799.7, "holes_ms": 40, "longest_hole_ms": 20, "heard_ms": 2020, "clock_late_ms": 9.3, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%, RTT +150 ms", "round": 7, "answered": true, "reply_ms": 799.7, "holes_ms": 20, "longest_hole_ms": 20, "heard_ms": 2020, "clock_late_ms": 83.3, "steady": false}
+{"kind": "WebRTC", "condition": "loss 2%, RTT +150 ms", "round": 8, "answered": true, "reply_ms": 819.7, "holes_ms": 60, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 7.5, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%, RTT +150 ms", "round": 9, "answered": true, "reply_ms": 819.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 9.7, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%, RTT +150 ms", "round": 10, "answered": true, "reply_ms": 799.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 9.5, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%, RTT +150 ms", "round": 11, "answered": true, "reply_ms": 819.7, "holes_ms": 80, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 8.0, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%, RTT +150 ms", "round": 12, "answered": true, "reply_ms": 799.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 8.2, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%, RTT +150 ms", "round": 13, "answered": true, "reply_ms": 819.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 128.9, "steady": false}
+{"kind": "WebRTC", "condition": "loss 2%, RTT +150 ms", "round": 14, "answered": true, "reply_ms": 819.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 7.5, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%, RTT +150 ms", "round": 15, "answered": true, "reply_ms": 819.7, "holes_ms": 60, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 11.8, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%, RTT +150 ms", "round": 16, "answered": true, "reply_ms": 819.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 8.2, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%, RTT +150 ms", "round": 17, "answered": true, "reply_ms": 799.7, "holes_ms": 20, "longest_hole_ms": 20, "heard_ms": 1980, "clock_late_ms": 14.2, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%, RTT +150 ms", "round": 18, "answered": true, "reply_ms": 799.7, "holes_ms": 40, "longest_hole_ms": 40, "heard_ms": 2000, "clock_late_ms": 8.9, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%, RTT +150 ms", "round": 19, "answered": true, "reply_ms": 819.7, "holes_ms": 100, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 25.0, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%, RTT +150 ms", "round": 20, "answered": true, "reply_ms": 819.7, "holes_ms": 60, "longest_hole_ms": 20, "heard_ms": 2020, "clock_late_ms": 16.6, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%, RTT +150 ms", "round": 21, "answered": true, "reply_ms": 819.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 24.3, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%, RTT +150 ms", "round": 22, "answered": true, "reply_ms": 819.7, "holes_ms": 40, "longest_hole_ms": 20, "heard_ms": 2020, "clock_late_ms": 57.3, "steady": false}
+{"kind": "WebRTC", "condition": "loss 2%, RTT +150 ms", "round": 23, "answered": true, "reply_ms": 819.7, "holes_ms": 100, "longest_hole_ms": 40, "heard_ms": 2000, "clock_late_ms": 18.1, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%, RTT +150 ms", "round": 24, "answered": true, "reply_ms": 819.7, "holes_ms": 60, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 13.4, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%, RTT +150 ms", "round": 25, "answered": true, "reply_ms": 819.7, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 91.7, "steady": false}
+{"kind": "WebRTC", "condition": "loss 2%, RTT +150 ms", "round": 26, "answered": true, "reply_ms": 799.7, "holes_ms": 40, "longest_hole_ms": 40, "heard_ms": 2000, "clock_late_ms": 8.5, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%, RTT +150 ms", "round": 27, "answered": true, "reply_ms": 819.7, "holes_ms": 80, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 6.5, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%, RTT +150 ms", "round": 28, "answered": true, "reply_ms": 799.7, "holes_ms": 60, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 10.5, "steady": true}
+{"kind": "WebRTC", "condition": "loss 2%, RTT +150 ms", "round": 29, "answered": true, "reply_ms": 839.7, "holes_ms": 40, "longest_hole_ms": 20, "heard_ms": 2000, "clock_late_ms": 7.7, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%, RTT +150 ms", "round": 0, "answered": true, "reply_ms": 720.0, "holes_ms": 480, "longest_hole_ms": 340, "heard_ms": 2460, "clock_late_ms": 13.0, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%, RTT +150 ms", "round": 1, "answered": true, "reply_ms": 560.0, "holes_ms": 140, "longest_hole_ms": 140, "heard_ms": 2100, "clock_late_ms": 6.9, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%, RTT +150 ms", "round": 2, "answered": true, "reply_ms": 760.0, "holes_ms": 140, "longest_hole_ms": 140, "heard_ms": 2100, "clock_late_ms": 7.1, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%, RTT +150 ms", "round": 3, "answered": true, "reply_ms": 560.0, "holes_ms": 140, "longest_hole_ms": 140, "heard_ms": 2140, "clock_late_ms": 5.5, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%, RTT +150 ms", "round": 4, "answered": true, "reply_ms": 640.0, "holes_ms": 40, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 113.7, "steady": false}
+{"kind": "WebSocket", "condition": "loss 2%, RTT +150 ms", "round": 5, "answered": true, "reply_ms": 800.0, "holes_ms": 120, "longest_hole_ms": 120, "heard_ms": 2080, "clock_late_ms": 6.2, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%, RTT +150 ms", "round": 6, "answered": true, "reply_ms": 760.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 8.8, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%, RTT +150 ms", "round": 7, "answered": true, "reply_ms": 560.0, "holes_ms": 140, "longest_hole_ms": 140, "heard_ms": 2100, "clock_late_ms": 64.1, "steady": false}
+{"kind": "WebSocket", "condition": "loss 2%, RTT +150 ms", "round": 8, "answered": true, "reply_ms": 600.0, "holes_ms": 120, "longest_hole_ms": 120, "heard_ms": 2100, "clock_late_ms": 6.8, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%, RTT +150 ms", "round": 9, "answered": true, "reply_ms": 1000.0, "holes_ms": 140, "longest_hole_ms": 140, "heard_ms": 2100, "clock_late_ms": 4.9, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%, RTT +150 ms", "round": 10, "answered": true, "reply_ms": 580.0, "holes_ms": 120, "longest_hole_ms": 120, "heard_ms": 2080, "clock_late_ms": 19.6, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%, RTT +150 ms", "round": 11, "answered": true, "reply_ms": 580.0, "holes_ms": 140, "longest_hole_ms": 140, "heard_ms": 2140, "clock_late_ms": 7.3, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%, RTT +150 ms", "round": 12, "answered": true, "reply_ms": 560.0, "holes_ms": 140, "longest_hole_ms": 140, "heard_ms": 2100, "clock_late_ms": 5.6, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%, RTT +150 ms", "round": 13, "answered": true, "reply_ms": 700.0, "holes_ms": 240, "longest_hole_ms": 140, "heard_ms": 2200, "clock_late_ms": 82.0, "steady": false}
+{"kind": "WebSocket", "condition": "loss 2%, RTT +150 ms", "round": 14, "answered": true, "reply_ms": 580.0, "holes_ms": 140, "longest_hole_ms": 140, "heard_ms": 2120, "clock_late_ms": 6.3, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%, RTT +150 ms", "round": 15, "answered": true, "reply_ms": 580.0, "holes_ms": 140, "longest_hole_ms": 140, "heard_ms": 2120, "clock_late_ms": 6.9, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%, RTT +150 ms", "round": 16, "answered": true, "reply_ms": 600.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 8.6, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%, RTT +150 ms", "round": 17, "answered": true, "reply_ms": 560.0, "holes_ms": 140, "longest_hole_ms": 140, "heard_ms": 2100, "clock_late_ms": 7.2, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%, RTT +150 ms", "round": 18, "answered": true, "reply_ms": 620.0, "holes_ms": 140, "longest_hole_ms": 140, "heard_ms": 2120, "clock_late_ms": 9.9, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%, RTT +150 ms", "round": 19, "answered": true, "reply_ms": 680.0, "holes_ms": 140, "longest_hole_ms": 140, "heard_ms": 2140, "clock_late_ms": 6.3, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%, RTT +150 ms", "round": 20, "answered": true, "reply_ms": 580.0, "holes_ms": 140, "longest_hole_ms": 140, "heard_ms": 2140, "clock_late_ms": 20.2, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%, RTT +150 ms", "round": 21, "answered": true, "reply_ms": 720.0, "holes_ms": 140, "longest_hole_ms": 140, "heard_ms": 2120, "clock_late_ms": 9.6, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%, RTT +150 ms", "round": 22, "answered": true, "reply_ms": 560.0, "holes_ms": 140, "longest_hole_ms": 140, "heard_ms": 2140, "clock_late_ms": 18.6, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%, RTT +150 ms", "round": 23, "answered": true, "reply_ms": 560.0, "holes_ms": 140, "longest_hole_ms": 140, "heard_ms": 2120, "clock_late_ms": 43.8, "steady": false}
+{"kind": "WebSocket", "condition": "loss 2%, RTT +150 ms", "round": 24, "answered": true, "reply_ms": 1280.0, "holes_ms": 460, "longest_hole_ms": 460, "heard_ms": 2460, "clock_late_ms": 14.6, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%, RTT +150 ms", "round": 25, "answered": true, "reply_ms": 580.0, "holes_ms": 140, "longest_hole_ms": 140, "heard_ms": 2140, "clock_late_ms": 7.9, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%, RTT +150 ms", "round": 26, "answered": true, "reply_ms": 660.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 63.2, "steady": false}
+{"kind": "WebSocket", "condition": "loss 2%, RTT +150 ms", "round": 27, "answered": true, "reply_ms": 580.0, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 7.0, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%, RTT +150 ms", "round": 28, "answered": true, "reply_ms": 760.0, "holes_ms": 140, "longest_hole_ms": 140, "heard_ms": 2100, "clock_late_ms": 8.1, "steady": true}
+{"kind": "WebSocket", "condition": "loss 2%, RTT +150 ms", "round": 29, "answered": true, "reply_ms": 560.0, "holes_ms": 140, "longest_hole_ms": 140, "heard_ms": 2100, "clock_late_ms": 12.6, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%, RTT +150 ms", "round": 0, "answered": true, "reply_ms": 1259.4, "holes_ms": 120, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 16.2, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%, RTT +150 ms", "round": 1, "answered": true, "reply_ms": 1239.4, "holes_ms": 40, "longest_hole_ms": 20, "heard_ms": 2020, "clock_late_ms": 9.2, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%, RTT +150 ms", "round": 2, "answered": true, "reply_ms": 1219.4, "holes_ms": 40, "longest_hole_ms": 40, "heard_ms": 2000, "clock_late_ms": 8.6, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%, RTT +150 ms", "round": 3, "answered": true, "reply_ms": 1219.4, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 186.4, "steady": false}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%, RTT +150 ms", "round": 4, "answered": true, "reply_ms": 1239.4, "holes_ms": 60, "longest_hole_ms": 20, "heard_ms": 2000, "clock_late_ms": 9.4, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%, RTT +150 ms", "round": 5, "answered": true, "reply_ms": 1219.4, "holes_ms": 220, "longest_hole_ms": 60, "heard_ms": 2040, "clock_late_ms": 9.5, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%, RTT +150 ms", "round": 6, "answered": true, "reply_ms": 1159.4, "holes_ms": 60, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 83.4, "steady": false}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%, RTT +150 ms", "round": 7, "answered": true, "reply_ms": 1299.4, "holes_ms": 100, "longest_hole_ms": 60, "heard_ms": 2000, "clock_late_ms": 8.4, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%, RTT +150 ms", "round": 8, "answered": true, "reply_ms": 1219.4, "holes_ms": 80, "longest_hole_ms": 60, "heard_ms": 2020, "clock_late_ms": 10.0, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%, RTT +150 ms", "round": 9, "answered": true, "reply_ms": 1199.4, "holes_ms": 60, "longest_hole_ms": 60, "heard_ms": 2040, "clock_late_ms": 8.3, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%, RTT +150 ms", "round": 10, "answered": true, "reply_ms": 1239.4, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 2000, "clock_late_ms": 8.4, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%, RTT +150 ms", "round": 11, "answered": true, "reply_ms": 1419.4, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 133.2, "steady": false}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%, RTT +150 ms", "round": 12, "answered": true, "reply_ms": 1259.4, "holes_ms": 100, "longest_hole_ms": 60, "heard_ms": 2040, "clock_late_ms": 8.1, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%, RTT +150 ms", "round": 13, "answered": true, "reply_ms": 1219.4, "holes_ms": 60, "longest_hole_ms": 40, "heard_ms": 2040, "clock_late_ms": 12.1, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%, RTT +150 ms", "round": 14, "answered": true, "reply_ms": 1219.4, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 8.9, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%, RTT +150 ms", "round": 15, "answered": true, "reply_ms": 1279.4, "holes_ms": 140, "longest_hole_ms": 40, "heard_ms": 2000, "clock_late_ms": 14.4, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%, RTT +150 ms", "round": 16, "answered": true, "reply_ms": 1279.4, "holes_ms": 100, "longest_hole_ms": 40, "heard_ms": 1960, "clock_late_ms": 25.4, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%, RTT +150 ms", "round": 17, "answered": true, "reply_ms": 1259.4, "holes_ms": 60, "longest_hole_ms": 40, "heard_ms": 1960, "clock_late_ms": 17.2, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%, RTT +150 ms", "round": 18, "answered": true, "reply_ms": 1239.4, "holes_ms": 120, "longest_hole_ms": 60, "heard_ms": 2060, "clock_late_ms": 56.4, "steady": false}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%, RTT +150 ms", "round": 19, "answered": true, "reply_ms": 1199.4, "holes_ms": 180, "longest_hole_ms": 60, "heard_ms": 2080, "clock_late_ms": 18.3, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%, RTT +150 ms", "round": 20, "answered": true, "reply_ms": 1279.4, "holes_ms": 20, "longest_hole_ms": 20, "heard_ms": 1960, "clock_late_ms": 91.9, "steady": false}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%, RTT +150 ms", "round": 21, "answered": true, "reply_ms": 1199.4, "holes_ms": 160, "longest_hole_ms": 60, "heard_ms": 2020, "clock_late_ms": 9.2, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%, RTT +150 ms", "round": 22, "answered": true, "reply_ms": 1379.4, "holes_ms": 160, "longest_hole_ms": 60, "heard_ms": 1880, "clock_late_ms": 11.9, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%, RTT +150 ms", "round": 23, "answered": true, "reply_ms": 1279.4, "holes_ms": 120, "longest_hole_ms": 40, "heard_ms": 1980, "clock_late_ms": 11.7, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%, RTT +150 ms", "round": 24, "answered": true, "reply_ms": 1199.4, "holes_ms": 60, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 9.2, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%, RTT +150 ms", "round": 25, "answered": true, "reply_ms": 1199.4, "holes_ms": 40, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 7.3, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%, RTT +150 ms", "round": 26, "answered": true, "reply_ms": 1219.4, "holes_ms": 80, "longest_hole_ms": 40, "heard_ms": 2000, "clock_late_ms": 4.2, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%, RTT +150 ms", "round": 27, "answered": true, "reply_ms": 1279.4, "holes_ms": 80, "longest_hole_ms": 40, "heard_ms": 2000, "clock_late_ms": 4.9, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%, RTT +150 ms", "round": 28, "answered": true, "reply_ms": 1199.4, "holes_ms": 120, "longest_hole_ms": 60, "heard_ms": 2020, "clock_late_ms": 3.5, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 2%, RTT +150 ms", "round": 29, "answered": true, "reply_ms": 1219.4, "holes_ms": 140, "longest_hole_ms": 60, "heard_ms": 2040, "clock_late_ms": 16.1, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%, jitter, RTT", "round": 0, "answered": true, "reply_ms": 884.6, "holes_ms": 40, "longest_hole_ms": 40, "heard_ms": 2000, "clock_late_ms": 2.9, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%, jitter, RTT", "round": 1, "answered": true, "reply_ms": 824.6, "holes_ms": 40, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 9.0, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%, jitter, RTT", "round": 2, "answered": true, "reply_ms": 844.6, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 3.8, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%, jitter, RTT", "round": 3, "answered": true, "reply_ms": 844.6, "holes_ms": 80, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 3.0, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%, jitter, RTT", "round": 4, "answered": true, "reply_ms": 824.6, "holes_ms": 80, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 4.1, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%, jitter, RTT", "round": 5, "answered": true, "reply_ms": 844.6, "holes_ms": 100, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 5.4, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%, jitter, RTT", "round": 6, "answered": true, "reply_ms": 844.6, "holes_ms": 140, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 3.7, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%, jitter, RTT", "round": 7, "answered": true, "reply_ms": 824.6, "holes_ms": 140, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 2.6, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%, jitter, RTT", "round": 8, "answered": true, "reply_ms": 844.6, "holes_ms": 160, "longest_hole_ms": 60, "heard_ms": 2020, "clock_late_ms": 5.8, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%, jitter, RTT", "round": 9, "answered": true, "reply_ms": 844.6, "holes_ms": 140, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 3.2, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%, jitter, RTT", "round": 10, "answered": true, "reply_ms": 824.6, "holes_ms": 100, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 2.9, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%, jitter, RTT", "round": 11, "answered": true, "reply_ms": 844.6, "holes_ms": 100, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 6.5, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%, jitter, RTT", "round": 12, "answered": true, "reply_ms": 844.6, "holes_ms": 80, "longest_hole_ms": 80, "heard_ms": 2020, "clock_late_ms": 14.1, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%, jitter, RTT", "round": 13, "answered": true, "reply_ms": 824.6, "holes_ms": 80, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 3.8, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%, jitter, RTT", "round": 14, "answered": true, "reply_ms": 844.6, "holes_ms": 160, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 4.7, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%, jitter, RTT", "round": 15, "answered": true, "reply_ms": 844.6, "holes_ms": 100, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 4.2, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%, jitter, RTT", "round": 16, "answered": true, "reply_ms": 864.6, "holes_ms": 100, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 3.7, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%, jitter, RTT", "round": 17, "answered": true, "reply_ms": 844.6, "holes_ms": 100, "longest_hole_ms": 40, "heard_ms": 2000, "clock_late_ms": 5.2, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%, jitter, RTT", "round": 18, "answered": true, "reply_ms": 844.6, "holes_ms": 40, "longest_hole_ms": 20, "heard_ms": 2000, "clock_late_ms": 14.9, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%, jitter, RTT", "round": 19, "answered": true, "reply_ms": 824.6, "holes_ms": 180, "longest_hole_ms": 60, "heard_ms": 2040, "clock_late_ms": 3.8, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%, jitter, RTT", "round": 20, "answered": true, "reply_ms": 824.6, "holes_ms": 120, "longest_hole_ms": 40, "heard_ms": 2040, "clock_late_ms": 3.5, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%, jitter, RTT", "round": 21, "answered": true, "reply_ms": 824.6, "holes_ms": 100, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 4.7, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%, jitter, RTT", "round": 22, "answered": true, "reply_ms": 844.6, "holes_ms": 80, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 86.6, "steady": false}
+{"kind": "WebRTC", "condition": "loss 5%, jitter, RTT", "round": 23, "answered": true, "reply_ms": 844.6, "holes_ms": 60, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 10.3, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%, jitter, RTT", "round": 24, "answered": true, "reply_ms": 824.6, "holes_ms": 120, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 10.0, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%, jitter, RTT", "round": 25, "answered": true, "reply_ms": 844.6, "holes_ms": 180, "longest_hole_ms": 100, "heard_ms": 2020, "clock_late_ms": 4.0, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%, jitter, RTT", "round": 26, "answered": true, "reply_ms": 824.6, "holes_ms": 140, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 3.0, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%, jitter, RTT", "round": 27, "answered": true, "reply_ms": 824.6, "holes_ms": 40, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 3.0, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%, jitter, RTT", "round": 28, "answered": true, "reply_ms": 864.6, "holes_ms": 20, "longest_hole_ms": 20, "heard_ms": 1980, "clock_late_ms": 2.4, "steady": true}
+{"kind": "WebRTC", "condition": "loss 5%, jitter, RTT", "round": 29, "answered": true, "reply_ms": 824.6, "holes_ms": 80, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 2.5, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%, jitter, RTT", "round": 0, "answered": true, "reply_ms": 860.1, "holes_ms": 280, "longest_hole_ms": 240, "heard_ms": 2240, "clock_late_ms": 3.3, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%, jitter, RTT", "round": 1, "answered": true, "reply_ms": 1060.1, "holes_ms": 180, "longest_hole_ms": 160, "heard_ms": 2180, "clock_late_ms": 10.1, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%, jitter, RTT", "round": 2, "answered": true, "reply_ms": 820.1, "holes_ms": 260, "longest_hole_ms": 200, "heard_ms": 2260, "clock_late_ms": 3.3, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%, jitter, RTT", "round": 3, "answered": true, "reply_ms": 860.1, "holes_ms": 260, "longest_hole_ms": 260, "heard_ms": 2220, "clock_late_ms": 3.2, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%, jitter, RTT", "round": 4, "answered": true, "reply_ms": 800.1, "holes_ms": 680, "longest_hole_ms": 380, "heard_ms": 2640, "clock_late_ms": 3.6, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%, jitter, RTT", "round": 5, "answered": true, "reply_ms": 680.1, "holes_ms": 240, "longest_hole_ms": 240, "heard_ms": 2200, "clock_late_ms": 3.4, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%, jitter, RTT", "round": 6, "answered": true, "reply_ms": 880.1, "holes_ms": 660, "longest_hole_ms": 440, "heard_ms": 2620, "clock_late_ms": 2.9, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%, jitter, RTT", "round": 7, "answered": true, "reply_ms": 900.1, "holes_ms": 400, "longest_hole_ms": 380, "heard_ms": 2380, "clock_late_ms": 3.0, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%, jitter, RTT", "round": 8, "answered": true, "reply_ms": 680.1, "holes_ms": 240, "longest_hole_ms": 240, "heard_ms": 2200, "clock_late_ms": 3.4, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%, jitter, RTT", "round": 9, "answered": true, "reply_ms": 940.1, "holes_ms": 460, "longest_hole_ms": 460, "heard_ms": 2460, "clock_late_ms": 6.2, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%, jitter, RTT", "round": 10, "answered": true, "reply_ms": 880.1, "holes_ms": 300, "longest_hole_ms": 260, "heard_ms": 2300, "clock_late_ms": 4.2, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%, jitter, RTT", "round": 11, "answered": true, "reply_ms": 860.1, "holes_ms": 220, "longest_hole_ms": 160, "heard_ms": 2220, "clock_late_ms": 3.2, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%, jitter, RTT", "round": 12, "answered": true, "reply_ms": 700.1, "holes_ms": 260, "longest_hole_ms": 180, "heard_ms": 2220, "clock_late_ms": 3.7, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%, jitter, RTT", "round": 13, "answered": true, "reply_ms": 920.1, "holes_ms": 40, "longest_hole_ms": 40, "heard_ms": 2000, "clock_late_ms": 10.6, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%, jitter, RTT", "round": 14, "answered": true, "reply_ms": 920.1, "holes_ms": 680, "longest_hole_ms": 480, "heard_ms": 2680, "clock_late_ms": 3.4, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%, jitter, RTT", "round": 15, "answered": true, "reply_ms": 800.1, "holes_ms": 300, "longest_hole_ms": 300, "heard_ms": 2280, "clock_late_ms": 3.2, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%, jitter, RTT", "round": 16, "answered": true, "reply_ms": 700.1, "holes_ms": 300, "longest_hole_ms": 280, "heard_ms": 2260, "clock_late_ms": 3.3, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%, jitter, RTT", "round": 17, "answered": true, "reply_ms": 980.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1960, "clock_late_ms": 3.0, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%, jitter, RTT", "round": 18, "answered": true, "reply_ms": 860.1, "holes_ms": 280, "longest_hole_ms": 200, "heard_ms": 2280, "clock_late_ms": 3.3, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%, jitter, RTT", "round": 19, "answered": true, "reply_ms": 700.1, "holes_ms": 720, "longest_hole_ms": 460, "heard_ms": 2680, "clock_late_ms": 3.8, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%, jitter, RTT", "round": 20, "answered": true, "reply_ms": 880.1, "holes_ms": 280, "longest_hole_ms": 280, "heard_ms": 2260, "clock_late_ms": 15.7, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%, jitter, RTT", "round": 21, "answered": true, "reply_ms": 960.1, "holes_ms": 0, "longest_hole_ms": 0, "heard_ms": 1980, "clock_late_ms": 3.6, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%, jitter, RTT", "round": 22, "answered": true, "reply_ms": 960.1, "holes_ms": 700, "longest_hole_ms": 400, "heard_ms": 2700, "clock_late_ms": 3.6, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%, jitter, RTT", "round": 23, "answered": true, "reply_ms": 940.1, "holes_ms": 20, "longest_hole_ms": 20, "heard_ms": 1980, "clock_late_ms": 3.4, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%, jitter, RTT", "round": 24, "answered": true, "reply_ms": 840.1, "holes_ms": 720, "longest_hole_ms": 420, "heard_ms": 2680, "clock_late_ms": 12.4, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%, jitter, RTT", "round": 25, "answered": true, "reply_ms": 920.1, "holes_ms": 220, "longest_hole_ms": 160, "heard_ms": 2180, "clock_late_ms": 52.0, "steady": false}
+{"kind": "WebSocket", "condition": "loss 5%, jitter, RTT", "round": 26, "answered": true, "reply_ms": 1680.1, "holes_ms": 20, "longest_hole_ms": 20, "heard_ms": 2020, "clock_late_ms": 7.7, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%, jitter, RTT", "round": 27, "answered": true, "reply_ms": 760.1, "holes_ms": 300, "longest_hole_ms": 280, "heard_ms": 2260, "clock_late_ms": 7.6, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%, jitter, RTT", "round": 28, "answered": true, "reply_ms": 980.1, "holes_ms": 260, "longest_hole_ms": 260, "heard_ms": 2240, "clock_late_ms": 4.5, "steady": true}
+{"kind": "WebSocket", "condition": "loss 5%, jitter, RTT", "round": 29, "answered": true, "reply_ms": 860.1, "holes_ms": 240, "longest_hole_ms": 240, "heard_ms": 2200, "clock_late_ms": 3.3, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%, jitter, RTT", "round": 0, "answered": true, "reply_ms": 1295.0, "holes_ms": 140, "longest_hole_ms": 100, "heard_ms": 2080, "clock_late_ms": 8.8, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%, jitter, RTT", "round": 1, "answered": true, "reply_ms": 1295.0, "holes_ms": 240, "longest_hole_ms": 100, "heard_ms": 2020, "clock_late_ms": 4.6, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%, jitter, RTT", "round": 2, "answered": true, "reply_ms": 1315.0, "holes_ms": 300, "longest_hole_ms": 80, "heard_ms": 2060, "clock_late_ms": 3.8, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%, jitter, RTT", "round": 3, "answered": true, "reply_ms": 1435.0, "holes_ms": 400, "longest_hole_ms": 80, "heard_ms": 1860, "clock_late_ms": 4.4, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%, jitter, RTT", "round": 4, "answered": true, "reply_ms": 1335.0, "holes_ms": 360, "longest_hole_ms": 100, "heard_ms": 2040, "clock_late_ms": 5.7, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%, jitter, RTT", "round": 5, "answered": true, "reply_ms": 1375.0, "holes_ms": 320, "longest_hole_ms": 80, "heard_ms": 2000, "clock_late_ms": 5.7, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%, jitter, RTT", "round": 6, "answered": true, "reply_ms": 1355.0, "holes_ms": 420, "longest_hole_ms": 100, "heard_ms": 2080, "clock_late_ms": 4.9, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%, jitter, RTT", "round": 7, "answered": true, "reply_ms": 1395.0, "holes_ms": 120, "longest_hole_ms": 80, "heard_ms": 1960, "clock_late_ms": 6.1, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%, jitter, RTT", "round": 8, "answered": true, "reply_ms": 1315.0, "holes_ms": 320, "longest_hole_ms": 100, "heard_ms": 2060, "clock_late_ms": 4.1, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%, jitter, RTT", "round": 9, "answered": true, "reply_ms": 1315.0, "holes_ms": 260, "longest_hole_ms": 60, "heard_ms": 2040, "clock_late_ms": 5.6, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%, jitter, RTT", "round": 10, "answered": true, "reply_ms": 1275.0, "holes_ms": 240, "longest_hole_ms": 100, "heard_ms": 2060, "clock_late_ms": 15.9, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%, jitter, RTT", "round": 11, "answered": true, "reply_ms": 1375.0, "holes_ms": 120, "longest_hole_ms": 100, "heard_ms": 1940, "clock_late_ms": 3.6, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%, jitter, RTT", "round": 12, "answered": true, "reply_ms": 1315.0, "holes_ms": 180, "longest_hole_ms": 60, "heard_ms": 2020, "clock_late_ms": 5.4, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%, jitter, RTT", "round": 13, "answered": true, "reply_ms": 1355.0, "holes_ms": 160, "longest_hole_ms": 80, "heard_ms": 1960, "clock_late_ms": 6.0, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%, jitter, RTT", "round": 14, "answered": true, "reply_ms": 1375.0, "holes_ms": 360, "longest_hole_ms": 60, "heard_ms": 2080, "clock_late_ms": 5.4, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%, jitter, RTT", "round": 15, "answered": true, "reply_ms": 1395.0, "holes_ms": 160, "longest_hole_ms": 100, "heard_ms": 1980, "clock_late_ms": 15.0, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%, jitter, RTT", "round": 16, "answered": true, "reply_ms": 1295.0, "holes_ms": 160, "longest_hole_ms": 60, "heard_ms": 2000, "clock_late_ms": 4.2, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%, jitter, RTT", "round": 17, "answered": true, "reply_ms": 1295.0, "holes_ms": 120, "longest_hole_ms": 80, "heard_ms": 2020, "clock_late_ms": 6.5, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%, jitter, RTT", "round": 18, "answered": true, "reply_ms": 1295.0, "holes_ms": 280, "longest_hole_ms": 60, "heard_ms": 2040, "clock_late_ms": 4.8, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%, jitter, RTT", "round": 19, "answered": true, "reply_ms": 1315.0, "holes_ms": 380, "longest_hole_ms": 60, "heard_ms": 2080, "clock_late_ms": 11.7, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%, jitter, RTT", "round": 20, "answered": true, "reply_ms": 1255.0, "holes_ms": 240, "longest_hole_ms": 100, "heard_ms": 2100, "clock_late_ms": 80.7, "steady": false}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%, jitter, RTT", "round": 21, "answered": true, "reply_ms": 1255.0, "holes_ms": 260, "longest_hole_ms": 80, "heard_ms": 2020, "clock_late_ms": 10.3, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%, jitter, RTT", "round": 22, "answered": true, "reply_ms": 1295.0, "holes_ms": 280, "longest_hole_ms": 80, "heard_ms": 2040, "clock_late_ms": 4.8, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%, jitter, RTT", "round": 23, "answered": true, "reply_ms": 1295.0, "holes_ms": 60, "longest_hole_ms": 60, "heard_ms": 2000, "clock_late_ms": 5.5, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%, jitter, RTT", "round": 24, "answered": true, "reply_ms": 1475.0, "holes_ms": 120, "longest_hole_ms": 40, "heard_ms": 1980, "clock_late_ms": 5.6, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%, jitter, RTT", "round": 25, "answered": true, "reply_ms": 1395.0, "holes_ms": 220, "longest_hole_ms": 60, "heard_ms": 1940, "clock_late_ms": 7.0, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%, jitter, RTT", "round": 26, "answered": true, "reply_ms": 1275.0, "holes_ms": 60, "longest_hole_ms": 40, "heard_ms": 2020, "clock_late_ms": 3.7, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%, jitter, RTT", "round": 27, "answered": true, "reply_ms": 1275.0, "holes_ms": 240, "longest_hole_ms": 60, "heard_ms": 2000, "clock_late_ms": 9.3, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%, jitter, RTT", "round": 28, "answered": true, "reply_ms": 1315.0, "holes_ms": 400, "longest_hole_ms": 80, "heard_ms": 2040, "clock_late_ms": 2.5, "steady": true}
+{"kind": "WebRTC, library buffer", "condition": "loss 5%, jitter, RTT", "round": 29, "answered": true, "reply_ms": 1295.0, "holes_ms": 180, "longest_hole_ms": 60, "heard_ms": 2040, "clock_late_ms": 2.3, "steady": true}

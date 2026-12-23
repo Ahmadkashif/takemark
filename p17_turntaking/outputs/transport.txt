@@ -1,0 +1,26 @@
+Caller's last sample to the answer's first sound, with a stand-in agent that takes 300 ms. WebSocket loss is modelled, without congestion control.
+
+condition             transport                  answers    p50    p95  worst ms  p95 vs clean   holes  longest  stalled
+clean                 WebRTC                       30/30    637    677   1417             +0%    0.0%     0 ms        3
+clean                 WebSocket                    30/30    440    440    440             +0%    0.1%    40 ms        2
+clean                 WebRTC, library buffer       30/30   1476   1476   1476             +0%    0.0%     0 ms        4
+loss 2%               WebRTC                       30/30    660    680    680             +0%    2.3%    60 ms        0
+loss 2%               WebSocket                    30/30    440    451    460             +2%    0.3%   180 ms        0
+loss 2%               WebRTC, library buffer       30/30   1056   1116   1136            -24%    4.1%    80 ms        0
+loss 5%               WebRTC                       30/30    662    682    702             +1%    4.7%    80 ms        1
+loss 5%               WebSocket                    30/30    440    500   1060            +14%    0.9%   180 ms        1
+loss 5%               WebRTC, library buffer       30/30   1078   1211   1238            -18%    8.9%   100 ms        2
+jitter 50 ms          WebRTC                       30/30    769    789    789            +17%    0.1%    40 ms        1
+jitter 50 ms          WebSocket                    30/30    560    591    600            +34%    0.1%    20 ms        1
+jitter 50 ms          WebRTC, library buffer       30/30   1084   1084   1084            -27%    0.0%    20 ms        1
+RTT +150 ms           WebRTC                       30/30    823    823    823            +21%    0.0%     0 ms        1
+RTT +150 ms           WebSocket                    30/30    580    600    640            +36%    0.0%     0 ms        1
+RTT +150 ms           WebRTC, library buffer       30/30   1000   1000   1000            -32%    0.0%     0 ms        1
+loss 2%, RTT +150 ms  WebRTC                       30/30    820    820    840            +21%    1.9%    40 ms        5
+loss 2%, RTT +150 ms  WebSocket                    30/30    590    910   1280           +107%    6.7%   460 ms        5
+loss 2%, RTT +150 ms  WebRTC, library buffer       30/30   1229   1343   1419             -9%    4.2%    60 ms        5
+loss 5%, jitter, RTT  WebRTC                       30/30    845    865    885            +28%    4.8%   100 ms        1
+loss 5%, jitter, RTT  WebSocket                    30/30    870   1024   1680           +133%   13.8%   480 ms        1
+loss 5%, jitter, RTT  WebRTC, library buffer       30/30   1315   1417   1475             -4%   11.7%   100 ms        1
+
+answers: the rest never came, or came before the question was over. holes: share of the answer that was silent or filled in. stalled: rounds where this machine's own clock ran over 40 ms late. They are kept in the figures.
